@@ -1,221 +1,227 @@
 {
-  "edition": "2026-11-04",
-  "asOf": "2026-11-04",
-  "updatedAt": "2026-11-04T07:36:22+08:00",
+  "edition": "2026-12-06",
+  "asOf": "2026-12-06",
+  "updatedAt": "2026-12-06T07:15:36+08:00",
   "title": "香港 AI 日報",
-  "weekday": "三",
-  "intro": "今日重點：OpenAI 稱 ChatGPT 搜尋量約等於 Google 兩成、Astra／GPT-6 落地實體工程、Google 學校關 AI 連 Search、Nvidia 口頭限制雲端中國業務、Netflix AI Discover；基建 Traefik 多 CVE、PostgreSQL Anonymizer 3.3、Harbor／Kubeflow／containerd；政治美中期選舉開票夜（未 call）、何永賢免職、何立峰撐港金融中心、李家超京滬行、丁薛祥出席進博會。",
+  "weekday": "日",
+  "intro": "今日重點：OpenAI 同 Anthropic 聯合聲明指未發布模型發現現有互聯網加密數學弱點、YouTube 全面 AI 歌唔再分訂閱分成、Google 開源 MedGemma 2 可離線查病歷、港府 AI 城市大腦小組首次開會、阿里開源 Qwen4-35B-A3B；基建 PostgreSQL 19 GA 同 11 月安全更新、Grafana 三條 CVE、Oracle 11 月 CSPU Rev 2、VeriMig Sybase 遷移驗證；政治民主黨眾院達 260 席、黃仁勳作供逐字稿、丁薛祥出席空中絲路論壇、李家超教育科技人才一體化、美國 Marshals 重申同港警合作。",
   "mustKnow": [
     {
-      "id": "mk-chatgpt-search-20pct",
-      "title": "OpenAI：ChatGPT 搜尋量約等於 Google 的 20%",
-      "summary": "11/3 產品負責人 Adam Fry 稱 ChatGPT 上會觸發網頁搜尋嘅查詢量約為 Google 搜尋量五分一；未交代 Google 基數來源。同期談 Intelligent UI／廣告（含贊助產品圖）。AI 聊天正分薄傳統搜尋；對標 Bing 多年約 3% 市佔，20% 已係規模級訊號，亦牽動出版商流量同廣告分成。",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search",
-      "published": "2026-11-03"
-    },
-    {
-      "id": "mk-openai-astra-physical",
-      "title": "OpenAI 推實體工程：Astra／GPT-6 做 CAD、PCB、模擬；Mazda、賽車隊合作",
-      "summary": "11/3 官方文——Astra 無人手直接改檔下設計語音裝置外殼／PCB／韌體；硬件團隊自 2 月起 token 用量增約 23 倍；BenchCAD 2.0 內部新模型平均 0.875 vs Astra 最高推理 0.594；擴 Chip Ganassi Racing、新 Mazda 氣動／碰撞合作。承認量產公差／裝配細節仍弱。Frontier 伸入機電一體設計，係真實工作流實驗。",
+      "id": "mk-openai-anthropic-crypto",
+      "title": "OpenAI 同 Anthropic 聯合聲明：未發布模型各自發現現有互聯網加密數學弱點",
+      "summary": "12/5 兩間公司發聯合聲明，指近月測試未發布模型時，分開發現部分現行互聯網加密背後數學弱點。聲明稱唔影響 NIST 後量子標準，亦唔構成對公眾即時威脅；已向美國政府通報。自身系統後量子遷移由「數年後」提前至 2027 年上半年（關鍵系統更早）。The Verge 指兩間公司承認自己就係 NSA 所稱 frontier SI companies；並引述 NSA 提醒，有人可能而家收集密文、遲啲先解密。前沿模型已用喺密碼學攻防測試；長保存嘅金融、政府、醫療資料仍要提前改加密。",
       "source": "OpenAI",
-      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-      "published": "2026-11-03"
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "published": "2026-12-05",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+      "imageAlt": "OpenAI 同 Anthropic 就密碼學發現發表聯合聲明嘅官方配圖"
     },
     {
-      "id": "mk-google-schools-search-ai",
-      "title": "Google：學校拒 AI 功能＝連 Search 一齊關",
-      "summary": "K-12 學生帳號上 Gemini、Notebook、Classroom Gemini 同 Google Search 預設全關，要管理員明確開啟；唔會俾「關 AI、留 Search」。教育 VP 稱 Search 同 AI 已深度整合；議員／市長批評「勒索」。教育市場把搜尋同生成式 AI 綁死，逼學區做政策取捨。",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1025411/google-turn-off-search-ai-features",
-      "published": "2026-11-03"
+      "id": "mk-youtube-ai-music-payouts",
+      "title": "YouTube：全面 AI 生成嘅歌唔再分訂閱分成",
+      "summary": "YouTube 12/4 官方網誌宣布，正陸續把「全面由 AI 生成」嘅曲目排除喺訂閱分成之外，理由係用家付嘅音樂訂閱費應惠及創作人。同時推出面向參與藝人嘅歌聲相似度偵測工具，發現模仿其聲音嘅 AI 內容後，可由藝人選擇要求下架或保留；亦會喺推薦中優先人類創作，並為 AI 佔重要部分嘅歌曲加上標籤。TechCrunch 指聲明未有提到切斷廣告分成，亦未將 AI 音樂全面移出平台。大型發行平台開始用分成而非全面封殺去區分全面生成同人機協作。",
+      "source": "YouTube",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "published": "2026-12-04",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-logo.width-1600.format-webp.max-1440x810.png",
+      "imageAlt": "YouTube 官方網誌標誌配圖"
     },
     {
-      "id": "mk-nvidia-cloud-china-51",
-      "title": "FT：Nvidia 口頭要求雲／數據中心客戶 ≥51% 服務賣俾非中國公司",
-      "summary": "知情人士稱 Nvidia 經銷售／地區團隊口頭要求新合約客戶至少一半業務來自非中國客戶；舊約唔追溯。公司未確認亦未否認。背景係美方收緊經雲端租算力繞過晶片出口管制。出口管制伸到雲算力最終用戶；亞太雲商合規同客戶結構會被重劃。",
-      "source": "FT／Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-tells-data-center-partners-to-limit-china-sales-ft-4993618",
-      "published": "2026-11-03"
+      "id": "mk-medgemma-2",
+      "title": "Google 發布 MedGemma 2：開源醫療模型，可查病歷、引用指引、離線運行",
+      "summary": "Google Research 12/3 發布 MedGemma 2（建基於 Gemma 4）。官方稱開發者可做臨床工具，協助查病歷、引用醫院指引，並可完全離線運行；強調要有臨床人員監督。原版 MedGemma 18 個月內下載逾 1,000 萬次、衍生模型逾 1,000 個。26B（MoE）推理只啟動 4B 參數；E4B 版本針對手機、平板、筆電設備端。能力包括用 FHIR 查電子病歷、喺開發者自有安全環境產生程式去計臨床分數、同引用 PubMed 或院內指引段落。模型可以喺資料落地嘅地方跑，仍然要本地驗證，唔等於自動診症。",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "published": "2026-12-03",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png",
+      "imageAlt": "Google 發布 MedGemma 2 開源醫療模型嘅官方配圖"
     },
     {
-      "id": "mk-netflix-ai-discover",
-      "title": "Netflix 推 AI Discover：情緒／場景主題搵片（美英語 TV 試用）",
-      "summary": "11/3 宣布 TV app 新 Discover 分頁；用主題（輕鬆、嚇親、家庭夜、短片等）導航，AI 即時調整推薦；先向少數美國英語用戶開放。大型消費平台把生成式推薦做成獨立入口。",
-      "source": "Netflix",
-      "url": "https://about.netflix.com/en/news/introducing-ai-discover",
-      "published": "2026-11-03"
+      "id": "mk-hk-ai-city-brain",
+      "title": "港府「AI 城市大腦」專責小組首次開會",
+      "summary": "政務司司長陳國基 12/4 主持「AI 城市大腦系統」專責小組首次會議（施政報告宣布成立）。目標係用 AI 同跨部門數據互通，加強城市管理同應急。第一階段以保安局緊急事故監察及支援中心為應用場景；政府目標 2027 年颱風季前推出「極端天氣」主要介面，2028 年第一季完成第一期系統，2028 年第三季前優先接駁 1823 緊急相關系統數據。跨部門數據互通同城市應急係港府 AI 落地嘅主戰場，亦涉及數據治理同關鍵基礎設施保安。",
+      "source": "政府新聞公報",
+      "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400470.htm",
+      "published": "2026-12-04",
+      "image": "https://gia.info.gov.hk/general/202612/04/P2026120400470_photo_1345414.jpg",
+      "imageAlt": "政務司司長主持 AI 城市大腦系統專責小組首次會議"
+    },
+    {
+      "id": "mk-qwen4-35b-a3b",
+      "title": "阿里 Qwen 團隊開源 Qwen4-35B-A3B",
+      "summary": "12/4 Hugging Face 網誌（同 Qwen 團隊合作）發布 Qwen4-35B-A3B：原生多模態 MoE，約 35B 主參數、每 token 約 3.8B 啟動，支援文字／圖像／視訊輸入、100 萬 token 上下文，授權 Apache-2.0。並提供 transformers、llama.cpp、vLLM、SGLang、MLX 等即日支援。開源權重、長上下文、可部署到本地／端側，會影響亞洲同企業私有部署選擇。",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/qwen4",
+      "published": "2026-12-04",
+      "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "imageAlt": "Qwen4-35B-A3B 開源發布配圖"
     }
   ],
   "tech": [
     {
-      "id": "tech-traefik-cve-119572",
-      "title": "Traefik CVE-2026-119572 · Ingress NGINX provider mTLS 靜默失效",
-      "summary": "同一 host 其他 Ingress 無匹配 auth-tls 時，client cert 要求可能靜默跌落 default TLS。即用：升 v3.7.15 或開 core.strictTLSOptions。與昨日 ssl-passthrough CVE-2026-114636 係不同洞。",
-      "source": "Traefik GHSA",
-      "url": "https://github.com/traefik/traefik/security/advisories/GHSA-p8wx-ph99-xgcr",
-      "published": "2026-11-03"
+      "id": "tech-pg19-ga",
+      "title": "PostgreSQL 19 正式推出",
+      "summary": "11/19 GA。新 REPACK (CONCURRENTLY) 可喺唔阻塞讀寫之下收回 bloat、按 index 重排資料；另有 pg_plan_advice 穩 plan、standby 用 WAIT FOR LSN 做 read-your-writes，同埋 INSERT ... ON CONFLICT DO SELECT。升級、邏輯複製、autovacuum 同 standby 讀寫一致性都有實用改動。",
+      "source": "PostgreSQL",
+      "url": "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
+      "published": "2026-11-19"
     },
     {
-      "id": "tech-traefik-cve-119574",
-      "title": "Traefik CVE-2026-119574 · FastProxy upgrade data race → panic",
-      "summary": "experimental.fastProxy + 重複 upgrade（WS/h2c）再 abort 可令 process panic。即用：升 3.7.15 或關閉 FastProxy。",
-      "source": "Traefik GHSA",
-      "url": "https://github.com/traefik/traefik/security/advisories/GHSA-ww7c-q3mv-xx22",
-      "published": "2026-11-03"
+      "id": "tech-pg-nov-minor-cves",
+      "title": "PostgreSQL 18.7／17.12／16.16／15.20／14.25 修 52 個安全漏洞（14 已 EOL）",
+      "summary": "11/12 更新修 52 個 CVE（多條 CVSS 8.8，類型混淆／UAF 可執行任意碼）同 140 幾個 bug。14.25 係 14 最後一版，已經 EOL。升級後視情況 REINDEX（可疑 GIN、gist_trgm_ops、無長度 bpchar 嘅 B-tree；讀表出現 missing chunk 就 REINDEX TABLE），用增量備份要先重新做一份 full backup。未跟 11/12 小版本嘅 production cluster 應盡快補；仲用 14 就要排 major upgrade。",
+      "source": "PostgreSQL",
+      "url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "published": "2026-11-12"
     },
     {
-      "id": "tech-pg-anonymizer-33",
-      "title": "PostgreSQL Anonymizer 3.3：Major Security Update（12 CVEs）",
-      "summary": "masked role 可讀真資料、salt 外洩、pg_stats 殘真值、privilege／DoS。即用：升 3.3；drop/recreate extension；遷移 anon.salt；禁 subquery masking rules。",
-      "source": "PostgreSQL.org",
-      "url": "https://www.postgresql.org/about/news/postgresql-anonymizer-33-major-security-update-3423/",
-      "published": "2026-11-03"
+      "id": "tech-grafana-nov-cves",
+      "title": "Grafana：11 月三條 CVE 已出正式公告",
+      "summary": "CVE-2026-107561（High 7.7）測試 contact point 可洩存倉憑證；CVE-2026-88960（Medium 5.9）未認證 login 頁可用 cookie 解密（例如從備份攞到嘅）Grafana secret；CVE-2026-88943（Medium 6.5）K8s 風格 snapshot API 刪除時跳過 dashboard 權限（官方名單 13.3 不受影響）。即用：升 13.3.2／13.2.7／13.1.11／13.0.14／12.4.16。補丁 11/24 已出，CVE 公告 12/1–12/3 先齊；有接觸過 alerting／contact point 憑證就考慮輪換。",
+      "source": "Grafana",
+      "url": "https://grafana.com/security/security-advisories/cve-2026-107561/",
+      "published": "2026-12-03"
     },
     {
-      "id": "tech-harbor-ghsa-27f2",
-      "title": "Harbor GHSA-27f2 · immutable tag multi-selector 只評第一條",
-      "summary": "多 selector 規則只評估第一條，其餘 tag 仍可覆寫／刪除。即用：升 2.13.6／2.14.5／2.15.3／2.16.0+ 或拆規則。",
-      "source": "Harbor GHSA",
-      "url": "https://github.com/goharbor/harbor/security/advisories/GHSA-27f2-qg57-2gwg",
-      "published": "2026-11-03"
+      "id": "tech-oracle-cspu-nov2026",
+      "title": "Oracle 2026 年 11 月 CSPU（Rev 2，12/4 更新）",
+      "summary": "成個 CSPU 643 個新補丁；Database Products 共 20 個（Database Server 7、APEX 2、AHF 3、ORDS 8）。Database Server 有 3 條 CVSS 9.9（CVE-2026-114819／114848 Oracle Text、CVE-2026-114822 RDBMS；需 Create Session，經 Oracle Net）；另有 3 條可未經認證遠端利用，包括 OpenSSL CVE-2026-72897（7.5）同 RDBMS Python CVE-2026-115557（7.4）。影響 19c／21c／23ai（各 CVE 版本範圍唔完全一樣）。下一個 CSPU：12/15。12/4 Rev 2 改過 RDBMS 版本範圍，唔好只睇 11/17 初版。",
+      "source": "Oracle",
+      "url": "https://www.oracle.com/security-alerts/cspunov2026.html",
+      "published": "2026-12-04"
     },
     {
-      "id": "tech-arxiv-airdb-smr",
-      "title": "arXiv 2611.01363：Serverless SMR／AirDB",
-      "summary": "command log + materialized state 放喺 disaggregated storage；冷啟動較 etcd／disagg SMR 快約 10×–45×。無伺服器共識／狀態機方向值得跟。",
+      "id": "tech-verimig-sybase",
+      "title": "arXiv 2612.04670：VeriMig（Sybase ASE → SQL Server 驗證閘）",
+      "summary": "12/4 論文（AISSA 2026 已接收）。用四道閘（部署、剩餘 ASE 語法 lint、同參考譯本差異執行、資料核對）檢查翻譯；強調編譯過唔等於語意一樣（例如 col = NULL、字串拼接 NULL）。最強本地模型對參考譯本一致率：純 prompt 53.0% → checklist 81.1% → 再加 repair loop 87.9%。直接相關 Sybase 遷移風險同點驗證結果。",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.01363",
-      "published": "2026-11-03"
+      "url": "https://arxiv.org/abs/2612.04670",
+      "published": "2026-12-04"
     }
   ],
   "skills": [
     {
-      "id": "sk-kfp-cve-118758",
-      "title": "Kubeflow Pipelines CVE-2026-118758 · artifacts path traversal",
-      "summary": "/artifacts/get?source=volume 可讀 volume 外檔（含憑證）；auth 關時可匿名。即用：所有 artifact serving 元件升 2.18.0（只升 UI 唔夠）。",
-      "source": "Kubeflow GHSA",
-      "url": "https://github.com/kubeflow/pipelines/security/advisories/GHSA-2fg9-fx2f-439r",
-      "published": "2026-11-03"
+      "id": "sk-pg19-ga",
+      "title": "PostgreSQL 19 GA（11/19）",
+      "summary": "REPACK (CONCURRENTLY) 可唔阻塞讀寫收回 bloat／按 index 重排；另有 pg_plan_advice、standby WAIT FOR LSN、INSERT ... ON CONFLICT DO SELECT。升級前先核兼容同邏輯複製；測試環境先試 19，再排 production major upgrade。",
+      "source": "PostgreSQL",
+      "url": "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
+      "published": "2026-11-19"
     },
     {
-      "id": "sk-containerd-cve-95837",
-      "title": "containerd CVE-2026-95837 · CRI checkpoint restore 繞過 security context",
-      "summary": "惡意 checkpoint 經 CreateContainer restore 可繞過 destination security context → root／full caps。即用：升 2.2.7／2.3.4（restore 預設關）；即使唔用都要升。",
-      "source": "GHSA",
-      "url": "https://github.com/advisories/GHSA-p7v4-vr35-mj6f",
-      "published": "2026-11-02"
+      "id": "sk-pg-nov-minor-cves",
+      "title": "PostgreSQL 18.7／17.12／16.16／15.20／14.25（52 CVE；14 已 EOL）",
+      "summary": "11/12 小版本修 52 個 CVE（多條 CVSS 8.8，類型混淆／UAF 可任意碼）；14.25 係 14 最後一版。production 儘快補；升完視情況 REINDEX（可疑 GIN、gist_trgm_ops、無長度 bpchar 嘅 B-tree；missing chunk 就 REINDEX TABLE）；增量備份先重做 full backup；仲用 14 就要排 major upgrade。",
+      "source": "PostgreSQL",
+      "url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+      "published": "2026-11-12"
     },
     {
-      "id": "sk-traefik-cve-114636",
-      "title": "Traefik CVE-2026-114636 · ssl-passthrough 認證繞過",
-      "summary": "v3.7.13 非 TLS entrypoint 對 ssl-passthrough Ingress 跳過 auth／IP allowlist。即用：升 ≥3.7.14；過渡期關 HTTP entrypoint 或強制 HTTPS upstream。",
-      "source": "Traefik GHSA",
-      "url": "https://github.com/traefik/traefik/security/advisories/GHSA-qvj7-gq9c-hp7q",
-      "published": "2026-11-02"
+      "id": "sk-grafana-nov-cves",
+      "title": "Grafana：11 月三條 CVE",
+      "summary": "CVE-2026-107561（High 7.7）測試 contact point 可洩存倉憑證；CVE-2026-88960 login 頁可解密 secret；CVE-2026-88943 snapshot 刪除跳過 dashboard 權限（13.3 不受影響）。即用：升 13.3.2／13.2.7／13.1.11／13.0.14／12.4.16；接觸過 alerting／contact point 憑證就考慮輪換。",
+      "source": "Grafana",
+      "url": "https://grafana.com/security/security-advisories/cve-2026-107561/",
+      "published": "2026-12-03"
     },
     {
-      "id": "sk-cursor-nested-agents-md",
-      "title": "Cursor：nested AGENTS.md 而家會喺子目錄編輯時套用",
-      "summary": "CLI 2026.10.22+ 當 agent 喺該子目錄編輯／新建檔時會載入 nested AGENTS.md（每對話每規則一次）。即用：放 package-level AGENTS.md；升 CLI 後改一檔確認載入。",
-      "source": "Cursor docs",
-      "url": "https://cursor.com/docs/cli/changelog",
-      "published": "2026-11-03"
+      "id": "sk-oracle-cspu-nov2026",
+      "title": "Oracle 2026 年 11 月 CSPU（Rev 2，12/4 更新）",
+      "summary": "Database Server 有 3 條 CVSS 9.9（Oracle Text／RDBMS，需 Create Session 經 Oracle Net）；另有未認證遠端項（OpenSSL CVE-2026-72897、RDBMS Python CVE-2026-115557）；影響 19c／21c／23ai。對過 11 月 CSPU，唔好只睇 11/17 初版；下一個 CSPU 12/15。",
+      "source": "Oracle",
+      "url": "https://www.oracle.com/security-alerts/cspunov2026.html",
+      "published": "2026-12-04"
     },
     {
-      "id": "sk-pg-anonymizer-33",
-      "title": "PostgreSQL Anonymizer 3.3 Major Security Update（12 CVEs）",
-      "summary": "masked role 可讀真資料、salt 外洩、pg_stats 殘真值、privilege／DoS；脫敏失效＝合規風險。即用：升 3.3；drop/recreate extension；轉 anon.salt；禁 subquery masking rules。",
-      "source": "PostgreSQL.org",
-      "url": "https://www.postgresql.org/about/news/postgresql-anonymizer-33-major-security-update-3423/",
-      "published": "2026-11-03"
+      "id": "sk-verimig-sybase",
+      "title": "VeriMig：Sybase ASE → SQL Server 驗證閘",
+      "summary": "編譯過唔等於語意一樣（例如 col = NULL、字串拼接 NULL）；四道閘檢查翻譯。遷移時用部署／剩餘 ASE 語法 lint／同參考譯本差異執行／資料核對；論文指 checklist + repair loop 可將一致率由純 prompt 53.0% 提到 87.9%。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.04670",
+      "published": "2026-12-04"
     }
   ],
   "politics": [
     {
-      "id": "pol-us-midterms-night",
+      "id": "pol-us-house-260",
       "region": "美國",
-      "title": "中期選舉開票夜開始；數據中心地方公投並行",
-      "what": "全國選眾院全數、35 個參院席、多州州長。AP 預告兩院控制權或需多日。同期 ≥41 項數據中心相關地方議題（Ballotpedia）；俄亥俄最多。Q2 已有約 45 個、合共約 US$680 億項目因地方反對受阻。Bloomberg／Ballotpedia 追蹤頁仍顯示眾／參院多數席位未 call——唔作已定結果報。",
-      "why": "國會易手會牽動關稅、出口管制、聯邦 AI 立法節奏；但總統否決權仍在。地方反數據中心係獨立於華府嘅算力供應風險。",
-      "hkImpact": "美政策同算力供應波動影響跨國雲／AI 服務定價同合規；港企跟供應鏈同金融定價宜等可靠 call，唔好炒預測。",
-      "published": "2026-11-04",
+      "title": "民主黨眾議院達 260 席（明尼蘇達重點後確認）",
+      "what": "中期選舉約一個月後，明尼蘇達第 1 選區重點確認民主黨 Jake Johnson 擊敗尋求連任嘅共和黨 Brad Finstad（CNA：超過 32 萬票之中只贏三百多票）。民主黨眾議院達到 260 席；《華盛頓郵報》指係 1990 年以來最多，CNA 指 1993 年以來首次達到或超過 260 席。兩院已由民主黨控制，參議院 56 席。路易斯安那仍有 2 席於 12 月 12 日決選，報道指共和黨較被看好。",
+      "why": "260 席強化眾院多數嘅立法算術同象徵意義；但總統否決權仍在，政策結果視兩黨同白宮博弈，唔等於即時扭轉關稅、出口管制或外交。未決選兩席唔改變已確立嘅眾院控制權，只會微調多數幅度。",
+      "hkImpact": "美國立法節奏（包括對華貿易、科技、出口管制）會影響跨國企業合規同供應鏈；宜跟正式立法同行政動作，唔好只跟席位數情緒。",
+      "published": "2026-12-04",
       "sources": [
         {
-          "name": "AP",
-          "url": "https://apnews.com/article/when-ap-calls-congress-control-9dae62cdd7d776a20a26eab6fbd9b12c"
+          "name": "華盛頓郵報",
+          "url": "https://www.washingtonpost.com/nation/2026/12/04/democrats-have-now-won-260-house-seats-most-since-1990/"
         },
         {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/graphics/2026-us-election-results/"
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-democrats-midterms-elections-house-seats-6605841"
+        }
+      ]
+    },
+    {
+      "id": "pol-us-huang-transcript",
+      "region": "美國",
+      "title": "眾議院公開 Nvidia 行政總裁黃仁勳閉門作供逐字稿",
+      "what": "12 月 4 日，眾議院外交事務委員會主席 Mast 同對中共特設委員會主席 Moolenaar 公布 12 月 1 日宣誓作供逐字稿。委員會新聞稿列出：作供期間說「I do not recall」138 次、「I don't know」122 次；兩位主席形容存在「willful blindness」，並呼籲國會年底前通過出口管制立法。NPR 報道，黃仁勳稱 Nvidia 向特朗普白宮宴會廳項目捐款 2,500 萬美元，同其後批准向中國出售 H200 晶片無關；並稱經常刪除訊息。以上係委員會同媒體對證詞嘅整理，最終解讀仍應以逐字稿同後續立法為準。",
+      "why": "事關中美晶片出口同國會監督。委員會批評同證人事實陳述要分開；行政部門已批准部分對華銷售，同部分國會議員要求收緊，政策方向未定。",
+      "hkImpact": "先進算力出口規則若再收緊或反覆，會影響亞太雲、科研同金融機構取得 GPU／模型服務嘅成本同合規。",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "眾議院外交事務委員會",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
         },
         {
-          "name": "Fortune",
-          "url": "https://fortune.com/2026/11/03/ai-is-on-the-ballot-data-centers-are-a-major-political-issue-in-the-midterms-but-the-implications-of-todays-vote-for-ai-go-much-further/"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
         }
       ]
     },
     {
-      "id": "pol-hk-winnie-ho-removed",
-      "region": "香港",
-      "title": "國務院免去何永賢房屋局局長職務",
-      "what": "11/3 新華社／中國政府網——國務院按基本法、依行政長官建議，免去何永賢香港特區政府房屋局局長職務；未同時公布繼任人。背景係大埔宏福苑大火後其請辭承擔政治責任。",
-      "why": "程序上係中央任免權落實；問責訊號清楚，但重建同問責調查進度仍視本地後續人事同政策。",
-      "hkImpact": "房屋／公屋政策銜接期；市民關注問責是否帶來制度改革，唔止換人。",
-      "published": "2026-11-03",
-      "sources": [
-        {
-          "name": "中國政府網／新華社",
-          "url": "https://english.www.gov.cn/news/202611/03/content_WS6ae9e748c6d00ca5f9a0e146.html"
-        },
-        {
-          "name": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/politics/article/3373076/beijing-removes-hong-kong-housing-chief-winnie-ho-after-tai-po-fire-resignation"
-        }
-      ]
-    },
-    {
-      "id": "pol-hk-he-lifeng-ifc",
-      "region": "香港",
-      "title": "何立峰視像出席金融領袖峰會：繼續撐港國際金融中心",
-      "what": "11/3 副總理何立峰視像主旨演講稱金融係「四個中心一個高地」最重要一環；中央會視需要推出額外措施鞏固香港國際金融中心地位。",
-      "why": "高層定調穩定市場預期；實際力度視後續政策細節同外資反應，唔等於即時流動性放水。",
-      "hkImpact": "金融峰會窗口期嘅信心敘事；銀行、資管、上市活動短期氣氛指標。",
-      "published": "2026-11-03",
-      "sources": [
-        {
-          "name": "SCMP",
-          "url": "https://www.scmp.com/business/article/3373105/vice-premier-he-lifeng-vows-support-hong-kong-international-financial-centre"
-        }
-      ]
-    },
-    {
-      "id": "pol-hk-cej-beijing-visit",
-      "region": "香港",
-      "title": "李家超展開北京行程：行政副中心考察＋晤尹力／尹勇",
-      "what": "11/3 訪北京城市副中心，對照北部都會區經驗；晤北京市委書記尹力、市長尹勇及港澳辦徐起舫。11/4 出席第 29 屆京港經合研討會開幕後赴滬。",
-      "why": "例行高訪＋區域對接；北都規劃借鏡係具體議程，成果視企業對接同項目落地。",
-      "hkImpact": "北都／專業服務「走出去」敘事加強；短期政務由署任班子處理。",
-      "published": "2026-11-03",
-      "sources": [
-        {
-          "name": "info.gov.hk",
-          "url": "https://www.info.gov.hk/gia/general/202611/03/P2026110300428.htm"
-        }
-      ]
-    },
-    {
-      "id": "pol-cn-ciee-ding",
+      "id": "pol-cn-air-silk-road",
       "region": "中國",
-      "title": "丁薛祥將出席第九屆進博會開幕式（11/5–10 上海）",
-      "what": "商務部宣布進博會 11/5–10 喺上海舉行；政治局常委、國務院副總理丁薛祥將出席開幕式並作主旨講話；多國領導人亦將出席。",
-      "why": "年度最大進口展係外貿同供應鏈窗口；看點在採購意向同場邊外交，唔止儀式。",
-      "hkImpact": "港企／專業服務拓內地同一帶一路渠道；李家超行程亦銜接上海段。",
-      "published": "2026-11-03",
+      "title": "丁薛祥出席鄭州－盧森堡「空中絲綢之路」論壇",
+      "what": "新華社報道，12 月 5 日中共中央政治局常委、國務院副總理丁薛祥在河南鄭州出席論壇並致辭。他提出三點：推進民航基礎設施「硬聯通」同規則標準「軟聯通」；加強運輸、貿易、產業聯動，推動航空物流與高端製造、金融服務、綠色低碳等融合；共同維護產業鏈嘅全球公共產品屬性。開幕式後會見盧森堡副首相貝泰爾；在鄭期間亦到國家超算互聯網核心節點等調研。",
+      "why": "係「一帶一路」同中歐供應鏈穩定嘅高層定調；實際航線、通關同產業項目要睇後續執行，唔等於即時打開新市場。",
+      "hkImpact": "香港作為航空同金融樞紐，會關注中歐航空物流同「空中絲路＋」金融／專業服務有冇角色；呢次論壇主場喺鄭州、對口盧森堡，唔好過度解讀為對港新政策。",
+      "published": "2026-12-05",
       "sources": [
         {
-          "name": "中國政府網／新華社",
-          "url": "https://www.gov.cn/yaowen/liebiao/202611/content_7084842.htm"
+          "name": "新華社",
+          "url": "https://www.news.cn/politics/leaders/20261205/c19d36ae8ada477199d6c5b2eaa06cc0/c.html"
+        }
+      ]
+    },
+    {
+      "id": "pol-hk-education-talent",
+      "region": "香港",
+      "title": "李家超：全力推動教育、科技與人才一體化",
+      "what": "港台 12 月 5 日報道，行政長官李家超在一丹獎頒獎典禮作視像致辭，指特區政府早前公布香港首個五年規劃，優質教育是規劃核心；本港正全力推動教育、科技與人才一體化，建設國際高端人才集聚高地。北部都會區將涵蓋三個大學城，總校園面積約 300 公頃，會納入超過 1,000 公頃用作科技、產業及社區發展嘅用地。資助研究院研究課程學額增加約 30%；「香港博士研究生獎學金計劃」由每年 400 個擴大至 550 個；並推「留學香港」品牌，同時增加政府獎學金名額。",
+      "why": "把北都、人才同科研學額講成具體數字，係政策執行訊號；成效仍視院校籌備、用地同產業是否同步。",
+      "hkImpact": "直接關乎科研人才供應同北都產業配套，對本地創科同專業服務中期有關。",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1880436-20261205.htm"
+        }
+      ]
+    },
+    {
+      "id": "pol-hk-us-marshals",
+      "region": "香港",
+      "title": "美國 Marshals 重申繼續同香港警方合作打跨國罪案",
+      "what": "SCMP 12 月 5 日獨家報道，國際刑警組織大會在港結束後，美國 Marshals Service 發言人星期五重申歡迎同香港警方喺嚴重罪案上保持有效合作，包括金融罪案、反毒同剝削兒童；副局長 Stephanie Creasy 向 SCMP 稱視香港為全球執法夥伴，並提到香港作為國際金融中心嘅責任。",
+      "why": "顯示至少呢個美國聯邦執法機構公開維持對港合作；呢係單一機構表態，唔等於整體美國對港政策轉向，亦唔取消現有制裁或法律限制。",
+      "hkImpact": "對國際金融中心執法合作同跨國案件協作係正面訊號，但企業同機構仍要按現行法律同合規框架行事。",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/politics/article/3376931/us-committed-engaging-hong-kong-fighting-transnational-crime-agency-says"
         }
       ]
     }
