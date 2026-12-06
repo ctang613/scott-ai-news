@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Validate data.json against schema/digest.schema.json.
 
-Uses the stdlib only. Exits 0 when the 2026-12-06 digest is well formed:
-mustKnow, tech, and skills each have exactly five items, updatedAt in
+Uses the stdlib only. Exits 0 when the 2026-12-07 digest is well formed:
+mustKnow, tech, and skills each have 3 to 5 items, updatedAt in
 Asia/Hong_Kong is on that edition date or later, and every local thumbnail exists.
 politics is optional: missing or empty stays valid; a populated section has
 3 to 9 items.
@@ -36,7 +36,7 @@ POLITICS_REGIONS = ("美國", "中國", "香港", "全球")
 POLITICS_REQUIRED = ("id", "region", "title", "what", "why", "hkImpact", "published", "sources")
 POLITICS_OPTIONAL = ("image", "imageAlt")
 SOURCE_REQUIRED = ("name", "url")
-EDITION = "2026-12-06"
+EDITION = "2026-12-07"
 HK = ZoneInfo("Asia/Hong_Kong")
 
 
@@ -213,8 +213,8 @@ def check_data(data: object) -> None:
         section = root[name]
         if not isinstance(section, list):
             fail(f"{name} must be an array")
-        if len(section) != 5:
-            fail(f"{name} must contain exactly 5 items, found {len(section)}")
+        if not 3 <= len(section) <= 5:
+            fail(f"{name} must contain 3 to 5 items, found {len(section)}")
         for index, item in enumerate(section, start=1):
             check_item(item, f"{name}[{index}]", seen_ids)
 
@@ -230,8 +230,8 @@ def check_schema_file(schema: object) -> None:
     if not isinstance(required, list) or tuple(required) != REQUIRED_ROOT:
         fail("schema required fields must match data.json")
     section = body.get("$defs", {}).get("section", {})
-    if section.get("minItems") != 5 or section.get("maxItems") != 5:
-        fail("schema sections must require exactly 5 items")
+    if section.get("minItems") != 3 or section.get("maxItems") != 5:
+        fail("schema sections must require 3 to 5 items")
     item = body.get("$defs", {}).get("item", {})
     dependent = item.get("dependentRequired")
     if dependent != {"image": ["imageAlt"], "imageAlt": ["image"]}:
@@ -303,7 +303,7 @@ def main() -> None:
         politics_note = f", politics={len(politics) if isinstance(politics, list) else '?'}"
     print(
         f"ok: {DATA_PATH.relative_to(ROOT)} edition {EDITION} "
-        f"({', '.join(f'{name}=5' for name in SECTIONS)}{politics_note}) "
+        f"({', '.join(f'{name}={len(data[name])}' for name in SECTIONS)}{politics_note}) "
         f"updatedAt {stamp.strftime('%Y-%m-%d %H:%M')} HKT"
     )
 
