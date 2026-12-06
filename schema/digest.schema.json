@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://ctang613.github.io/scott-ai-news/schema/digest.schema.json",
   "title": "Scott AI 新聞 digest",
-  "description": "Top-level data.json for one daily edition. mustKnow, tech, and skills each contain exactly five items. politics is optional so older archives stay valid: omit it, use an empty array, or include 3 to 9 items. updatedAt is an absolute timestamp; the page formats it in Asia/Hong_Kong.",
+  "description": "Top-level data.json for one daily edition. mustKnow, tech, and skills each contain 3 to 5 items. politics is optional so older archives stay valid: omit it, use an empty array, or include 3 to 9 items. updatedAt is an absolute timestamp; the page formats it in Asia/Hong_Kong.",
   "type": "object",
   "additionalProperties": false,
   "required": ["edition", "asOf", "updatedAt", "title", "weekday", "intro", "mustKnow", "tech", "skills"],
@@ -63,7 +63,7 @@
   "$defs": {
     "section": {
       "type": "array",
-      "minItems": 5,
+      "minItems": 3,
       "maxItems": 5,
       "items": {
         "$ref": "#/$defs/item"
