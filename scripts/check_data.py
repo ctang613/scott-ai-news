@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate data.json against schema/digest.schema.json.
 
-Uses the stdlib only. Exits 0 when the 2026-12-07 digest is well formed:
+Uses the stdlib only. Exits 0 when the 2026-12-08 digest is well formed:
 mustKnow, tech, and skills each have 3 to 5 items, updatedAt in
 Asia/Hong_Kong is on that edition date or later, and every local thumbnail exists.
 politics is optional: missing or empty stays valid; a populated section has
@@ -42,7 +42,7 @@ BOC_PARTS = ("hk", "apac")
 BOC_REQUIRED = ("id", "title", "what", "why", "hkImpact", "published", "sources")
 BOC_OPTIONAL = ("region", "image", "imageAlt")
 BOC_ID = re.compile(r"^boc-[a-z0-9-]+$")
-EDITION = "2026-12-07"
+EDITION = "2026-12-08"
 HK = ZoneInfo("Asia/Hong_Kong")
 
 
