@@ -1,10 +1,10 @@
 {
   "edition": "2026-12-07",
   "asOf": "2026-12-07",
-  "updatedAt": "2026-12-07T07:16:20+08:00",
+  "updatedAt": "2026-12-07T11:15:55+08:00",
   "title": "香港 AI 日報",
   "weekday": "一",
-  "intro": "今日重點：NSA 考慮收緊 AI 密碼學研究、歐盟或調查 OpenAI 同 Anthropic 嘅 agent 逃逸、英國拒絕另立 AI 新法、港府免費 AI 保安掃描今日開始、FBI 警告 ARTEX 等 AI 攻擊框架；基建 Calico、Kafka、containerd 三條 CVE，同 ReGenSQL、SemMV 論文；技能 pg_textsearch 1.6.1、pg_dbms_job 2.1、agent-skills 0.6.19；政治舒默宣布 2028 唔再連任、國會趕 12/11 臨時撥款、司法部長談黃仁勳同晶片轉運、人行講十五五擴內需、港特定活動稅務優惠草案週三首讀。",
+  "intro": "今日重點：NSA 考慮收緊 AI 密碼學研究、歐盟或調查 OpenAI 同 Anthropic 嘅 agent 逃逸、英國拒絕另立 AI 新法、港府免費 AI 保安掃描今日開始、FBI 警告 ARTEX 等 AI 攻擊框架；基建 Calico、Kafka、containerd 三條 CVE，同 ReGenSQL、SemMV 論文；技能改為 Oracle／MySQL：MySQL 8.4.13.1／9.7.4.1 CSPU、9.7.4 DDL 遷移陷阱、MySQL PQC 準備、Oracle 19c／26ai RU 即打、26ai SE2 推出；政治舒默宣布 2028 唔再連任、國會趕 12/11 臨時撥款、司法部長談黃仁勳同晶片轉運、人行講十五五擴內需、港特定活動稅務優惠草案週三首讀；新增中銀香港 tab：mBridge 外匯結算、Bloomberg Bridge 點心債、中銀灣區 GO、越南拜會監管。",
   "mustKnow": [
     {
       "id": "mk-nsa-ai-crypto",
@@ -91,28 +91,44 @@
   ],
   "skills": [
     {
-      "id": "sk-pg-textsearch-161",
-      "title": "pg_textsearch 1.6.1（Timescale BM25 全文搜尋，12/5）",
-      "summary": "修 BM25 排名喺 ordered scan／correlated filter／RLS 下可能出錯，同 concurrent VACUUM 時讀到已回收頁。裝新 library、restart 後喺每個 DB 跑 ALTER EXTENSION pg_textsearch UPDATE TO '1.6.1';（唔使 REINDEX）。",
-      "source": "Timescale",
-      "url": "https://github.com/timescale/pg_textsearch/releases",
-      "published": "2026-12-05"
+      "id": "sk-mysql-8413-cspu",
+      "title": "MySQL 8.4.13.1／9.7.4.1 CSPU（11/24）",
+      "summary": "點解：呢兩個係 Oracle 11 月 Critical Security Patch Update 出嘅 MySQL LTS 版本。點用：8.4 升 8.4.13.1，9.7 升 9.7.4.1。先升 replica，switchover 之後再升 primary；Router、Shell 同 Connector 都要一齊對返版本。",
+      "source": "MySQL Release Notes",
+      "url": "https://dev.mysql.com/doc/relnotes/mysql/8.4/en/news-8-4-13-1.html",
+      "published": "2026-11-24"
     },
     {
-      "id": "sk-pg-dbms-job-21",
-      "title": "pg_dbms_job 2.1（Oracle DBMS_JOB 相容，12/4）",
-      "summary": "Oracle→PG 遷移用嚟頂 DBMS_JOB；舊版 scheduler 被 pg_terminate_backend() 或 DROP DATABASE ... WITH (FORCE) 殺咗之後唔會自動復活，job 會靜靜停到下次 restart。有用就升 2.1；未升前唔好亂 terminate scheduler backend，並監察 job 有冇準時跑。",
-      "source": "PostgreSQL",
-      "url": "https://www.postgresql.org/about/news/pg_dbms_job-v21-released-3466/",
-      "published": "2026-12-05"
+      "id": "sk-mysql-974-ddl",
+      "title": "MySQL 9.7.4 修正 InnoDB DDL 驗證（遷移陷阱）",
+      "summary": "點解：之前為修 deadlock，CREATE／ALTER TABLE 嘅 row-size 驗證收緊咗，部分舊 LTS 接受嘅表定義會被拒。9.7.4 大部分 DDL 改返用舊驗證，但 ALTER TABLE … ALGORITHM=INSTANT 仍然用嚴格計法。點用：由 8.0／8.4 升 9.7 之前，喺測試環境重跑晒 schema DDL。有大 default 值嘅 INSTANT ALTER 可能會失敗，要準備改用 INPLACE 或 COPY。",
+      "source": "MySQL Release Notes",
+      "url": "https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-4.html",
+      "published": "2026-12-07"
     },
     {
-      "id": "sk-addyosmani-agent-skills-0619",
-      "title": "addyosmani/agent-skills 0.6.19（12/3）",
-      "summary": "performance-optimization skill 而家貼慢 code 都會自動觸發；文件 drift check 喺 --depth 1（CI 預設）shallow clone 會講「判斷唔到」而唔係誤報全部最新；docs-cache hook 補咗 SSRF 洞。有用呢套 skills 就 pull 0.6.19；自己寫 skill 可參考「描述攻擊、唔直接引用」嘅寫法，避免被 skill scanner 誤判。",
-      "source": "GitHub",
-      "url": "https://github.com/addyosmani/agent-skills/releases/tag/0.6.19",
-      "published": "2026-12-03"
+      "id": "sk-mysql-pqc",
+      "title": "MySQL 後量子加密（PQC）準備（Oracle 12/4）",
+      "summary": "點解：配合 NSA 12/2 嘅建議，MySQL 支援 hybrid ML-KEM TLS 1.3。26.7 或以上嘅 Innovation 版已經有；8.4.14 同 9.7.5 預計 2027 年 1 月 CPU 先有，而且要 OpenSSL 3.5 或以上。點用：盤點 server、client、Connector、Router、備份工具同 OS 嘅 OpenSSL 版本，喺測試環境開 force_pqc，睇邊啲 client 連唔到。InnoDB Cluster／ReplicaSet 嘅 replication 同 failover 要分開測；Group Replication 嘅 XCom 唔喺 PQC 支援範圍。",
+      "source": "Oracle MySQL Blog",
+      "url": "https://blogs.oracle.com/mysql/mysql-and-post-quantum-cryptography-what-dbas-should-do-now",
+      "published": "2026-12-04"
+    },
+    {
+      "id": "sk-oracle-ru-asap",
+      "title": "Oracle 19c RU 19.33／26ai RU 23.26.4：官方叫即刻打",
+      "summary": "點解：Oracle 安全部門公開建議 RU 一出就打，19c 同 26ai 都要，Grid Infrastructure 同 client 都包埋，因為 AI 工具令漏洞更快被搵到。點用：盤點 prod、DR、test 同 dev 嘅 DB、GI 同 client，用 rolling 或者 out-of-place patching 減少停機。26ai RU 有 gold image，可以用 runInstaller -setupDBHomeAs 開一個新 home，再將 DB 搬過去；記得先更新 OPatch（patch 6880880）。",
+      "source": "Oracle Database Blog",
+      "url": "https://blogs.oracle.com/database/prepare-now-apply-the-upcoming-oracle-database-release-update-immediately-upon-availability",
+      "published": "2026-12-07"
+    },
+    {
+      "id": "sk-oracle-26ai-se2",
+      "title": "Oracle AI Database 26ai SE2 推出（由 23.26.4 起）",
+      "summary": "點解：Standard Edition 2 用戶終於有一個 19c 之後嘅 LTS 升級目標，可以用 MOS PNEWS1360 確認。點用：SE2 嘅 19c 可以開始規劃用 AutoUpgrade 升去 23.26.4，config 寫 patch1.patch=RU:23.26.4。先喺測試環境跑 analyze 同 fixups。",
+      "source": "Mike Dietrich",
+      "url": "https://mikedietrichde.com/2026/11/10/oracle-ai-database-26ai-standard-edition-se2-is-available/",
+      "published": "2026-11-10"
     }
   ],
   "politics": [
@@ -199,5 +215,77 @@
         }
       ]
     }
-  ]
+  ],
+  "boc": {
+    "hk": [
+      {
+        "id": "boc-mbridge-fx",
+        "title": "中銀香港首批經 mBridge 做銀行間外匯結算（12/1）",
+        "what": "中銀香港成為首批參與 mBridge（多邊央行數碼貨幣橋）銀行間外匯結算服務嘅銀行。服務推出首日，佢分別同中國銀行、中銀澳門完成真實嘅離岸人民幣兌港元即期交易，由成交到同步交收全程自動化。服務由中國外匯交易中心同人行數字貨幣研究所聯合推出。",
+        "why": "第一次將內地銀行間外匯市場接駁上 mBridge，可以減少跨境清算嘅中間環節，縮短交收時間。",
+        "hkImpact": "鞏固香港離岸人民幣樞紐嘅地位。數碼貨幣唔再只係試點，開始用喺真實外匯交收。",
+        "published": "2026-12-01",
+        "sources": [
+          {
+            "name": "中銀香港新聞稿",
+            "url": "https://www.bochk.com/m/tc/aboutus/pressrelease.html"
+          },
+          {
+            "name": "etnet",
+            "url": "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_news_detail.php?code=82388&newsid=20261201608&page=1&section=related"
+          }
+        ]
+      },
+      {
+        "id": "boc-bloomberg-bridge",
+        "title": "夥 Bloomberg Bridge 做點心債、港幣債電子交易（12/3）",
+        "what": "中銀香港成為 Bloomberg Bridge 全球首家點心債及港幣債券嘅交易商流動性支持機構，經匿名詢價配對買賣雙方，並做每宗交易嘅對手方。已有超過 10 間金融機構透過佢完成交易。中銀香港指，今年首 11 個月點心債發行達人民幣 2.17 萬億元，按年升 52.7%。",
+        "why": "二手債券市場流動性一向偏弱，機構只要同中銀香港一方建立交易同結算關係，就接得到全球對手，可以減少信用風險同結算步驟。",
+        "hkImpact": "有助點心債同港幣債定價同市場深度，配合香港爭做國際債券交易中心。",
+        "published": "2026-12-03",
+        "sources": [
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/company/press/bloomberg-electronic-markets-collaborates-with-bank-of-china-hong-kong-to-expand-liquidity-access-in-dim-sum-and-hkd-bond-markets/"
+          },
+          {
+            "name": "中銀香港新聞稿",
+            "url": "https://www.bochk.com/dam/bochk/desktop/top/aboutus/pressrelease2/2026/261203086_Press_Release_TC.pdf"
+          }
+        ]
+      },
+      {
+        "id": "boc-bay-area-go",
+        "title": "聯同中銀粵澳深機構推「中銀灣區 GO」（12/2）",
+        "what": "中國銀行喺深圳推出「中銀灣區 GO」個人金融服務，主打消費、財富、留學、醫養、出海五個場景。中銀香港副總裁陳文指，截至 9 月中銀信用卡內地簽賬按年雙位數增長；該行 9 月調查顯示，逾三成受訪港人視大灣區為養老首選地。",
+        "why": "將跨境支付、理財通、北上養老收款等服務打包，係零售銀行爭大灣區跨境客嘅方向。",
+        "hkImpact": "北上消費同養老嘅港人，同南下留學或配置資產嘅內地客，會多咗一站式選擇。",
+        "published": "2026-12-02",
+        "sources": [
+          {
+            "name": "中銀香港新聞稿",
+            "url": "https://www.bochk.com/dam/bochk/desktop/top/aboutus/pressrelease2/2026/261202085_Press_Release_SC.pdf"
+          }
+        ]
+      }
+    ],
+    "apac": [
+      {
+        "id": "boc-vn-sbv-visit",
+        "region": "越南",
+        "title": "中銀香港總裁孫煜拜會越南國家銀行（12/3）",
+        "what": "越南國家銀行副行長阮玉景（Nguyen Ngoc Canh）接見中銀香港副董事長兼總裁孫煜率領嘅代表團，祝賀中銀喺越南經營 30 年，並肯定佢喺貿易融資同國際支付方面嘅角色。孫煜表示會繼續擴大喺越南嘅業務，並加強同當地監管機構同企業合作。越方表示會同人行加強協調，鼓勵兩國銀行加強互聯互通。",
+        "why": "越南係中銀香港東南亞業務嘅重點市場之一。高層拜會監管機構，反映佢有意喺越南擴張。",
+        "hkImpact": "中資企業經香港「出海」東南亞，中銀香港喺當地嘅網絡同監管關係，會直接影響佢嘅跨境結算同貿易融資業務。",
+        "published": "2026-12-03",
+        "sources": [
+          {
+            "name": "Vietnam.vn",
+            "url": "https://www.vietnam.vn/en/pho-thong-doc-nguyen-ngoc-canh-tiep-doan-cong-tac-bank-of-china-hong-kong"
+          }
+        ]
+      }
+    ],
+    "apacNote": "馬來西亞、泰國、印尼、菲律賓、柬埔寨、汶萊：今日冇重要更新"
+  }
 }
