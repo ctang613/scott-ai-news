@@ -51,6 +51,7 @@
       #tech { --section: #9ec0ea; }
       #skills { --section: #8ddec0; }
       #politics { --section: #e7c27a; }
+      #boc { --section: #f0b0b6; }
       .region-chip[data-region="美國"] { color: #f0a06a; background: color-mix(in srgb, #f0a06a 22%, var(--card)); }
       .region-chip[data-region="中國"] { color: #f0b0b6; background: color-mix(in srgb, #f0b0b6 18%, var(--card)); }
       .region-chip[data-region="香港"] { color: #8ddec0; background: color-mix(in srgb, #8ddec0 18%, var(--card)); }
@@ -200,6 +201,7 @@
     #tech { --section: #1d4e89; }
     #skills { --section: #0f6e56; }
     #politics { --section: #8a5a12; }
+    #boc { --section: #8f1d2c; }
     .section-head { margin-bottom: 14px; }
     .eyebrow {
       margin: 0;
@@ -216,6 +218,9 @@
       letter-spacing: -0.03em;
     }
     .section-note { margin: 0; color: var(--muted); }
+    .boc-part { margin: 0 0 22px; }
+    .boc-part > h3 { margin: 0 0 12px; }
+    .boc-note { margin-top: 12px; }
     .region-filters {
       display: flex;
       gap: 8px;
@@ -545,7 +550,19 @@
         rows.push(["politics", "🌏 全球政治", "美國、中國、香港同全球"]);
       }
       rows.push(BASE_SECTIONS[1], BASE_SECTIONS[2]);
+      if (bocVisible(data)) {
+        rows.push(["boc", "🏦 中銀香港", "香港區同亞太分區"]);
+      }
       return rows.map((section, index) => [...section, String(index + 1).padStart(2, "0")]);
+    }
+
+    function bocVisible(data) {
+      const boc = data && data.boc;
+      if (!boc || typeof boc !== "object" || Array.isArray(boc)) return false;
+      const hk = Array.isArray(boc.hk) ? boc.hk : [];
+      const apac = Array.isArray(boc.apac) ? boc.apac : [];
+      const note = (value) => typeof value === "string" && value.trim();
+      return hk.length > 0 || apac.length > 0 || Boolean(note(boc.hkNote) || note(boc.apacNote));
     }
     const LOGOS = {
       "Mashable": "assets/logos/mashable.jpg",
@@ -740,6 +757,59 @@
       return `<div class="region-filters" role="group" aria-label="按地區篩選">${filters}</div><div class="stories" id="politics-stories">${cards}</div>`;
     }
 
+    function renderBocItem(item, index) {
+      const sources = Array.isArray(item.sources) ? item.sources : [];
+      const primary = sources.find((source) => source && httpsUrl(source.url));
+      const title = esc(item.title || "");
+      const titleHtml = primary
+        ? `<a href="${esc(primary.url)}" target="_blank" rel="noopener noreferrer">${title}</a>`
+        : title;
+      const blocks = [
+        ["發生咩事", item.what],
+        ["點解重要", item.why],
+        ["對香港影響", item.hkImpact]
+      ].map(([label, text]) => `<div class="brief"><h4>${label}</h4><p>${esc(text || "")}</p></div>`).join("");
+      const links = sources.map((source) => {
+        const url = httpsUrl(source && source.url);
+        if (!url) return "";
+        return `<a class="more" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc((source && source.name) || url)}<span class="sr">：${title}</span></a>`;
+      }).join("");
+      const region = String(item.region || "").trim();
+      const regionHtml = region
+        ? `<span class="region-chip" data-region="${esc(region)}">${esc(region)}</span>`
+        : "";
+      const mediaSource = (primary && primary.name) || region || "";
+      const media = item.image ? mediaHtml({ ...item, source: mediaSource }, index === 0) : "";
+      const feature = index === 0 ? " feature" : "";
+      return `<article class="card politics-card${feature}" id="${esc(item.id || "")}">
+        ${media}
+        <div class="card-body">
+          <div class="meta">
+            ${regionHtml}
+            <time datetime="${esc(item.published || "")}">${esc(formatDay(item.published))}</time>
+          </div>
+          <h3>${titleHtml}</h3>
+          ${blocks}
+          <div class="source-links">${links}</div>
+        </div>
+      </article>`;
+    }
+
+    function renderBocPart(heading, items, note) {
+      const list = Array.isArray(items) ? items : [];
+      const cards = list.map((item, index) => renderBocItem(item, index)).join("");
+      const noteHtml = typeof note === "string" && note.trim()
+        ? `<p class="section-note boc-note">${esc(note)}</p>`
+        : "";
+      const stories = list.length ? `<div class="stories">${cards}</div>` : "";
+      return `<div class="boc-part"><h3>${esc(heading)}</h3>${stories}${noteHtml}</div>`;
+    }
+
+    function renderBoc(boc) {
+      const body = boc && typeof boc === "object" && !Array.isArray(boc) ? boc : {};
+      return renderBocPart("香港區", body.hk, body.hkNote) + renderBocPart("亞太分區", body.apac, body.apacNote);
+    }
+
     function renderSources(data) {
       const seen = new Set();
       const items = [];
@@ -754,6 +824,14 @@
       (Array.isArray(data.politics) ? data.politics : []).forEach((item) => {
         (item.sources || []).forEach((source) => push(source && source.name));
       });
+      const boc = data.boc;
+      if (boc && typeof boc === "object" && !Array.isArray(boc)) {
+        ["hk", "apac"].forEach((part) => {
+          (Array.isArray(boc[part]) ? boc[part] : []).forEach((item) => {
+            (item && item.sources || []).forEach((source) => push(source && source.name));
+          });
+        });
+      }
       document.getElementById("source-rail").innerHTML = items.join("");
     }
 
@@ -825,16 +903,24 @@
       sectionOrder = sectionsFor(data);
       const counts = {};
       document.getElementById("main").innerHTML = sectionOrder.map(([key, label, note, index]) => {
-        const items = Array.isArray(data[key]) ? data[key] : [];
-        counts[key] = items.length;
+        const bocBody = data.boc && typeof data.boc === "object" && !Array.isArray(data.boc) ? data.boc : {};
+        const bocCount = (Array.isArray(bocBody.hk) ? bocBody.hk.length : 0)
+          + (Array.isArray(bocBody.apac) ? bocBody.apac.length : 0);
+        const items = key === "boc"
+          ? []
+          : (Array.isArray(data[key]) ? data[key] : []);
+        counts[key] = key === "boc" ? bocCount : items.length;
+        const countLabel = key === "boc" ? bocCount : items.length;
         const body = key === "politics"
           ? renderPolitics(items)
-          : (items.length
-            ? `<div class="stories">${items.map((item, itemIndex) => renderItem(item, itemIndex)).join("")}</div>`
-            : `<p class="status">呢欄暫時未有新聞。</p>`);
+          : key === "boc"
+            ? renderBoc(bocBody)
+            : (items.length
+              ? `<div class="stories">${items.map((item, itemIndex) => renderItem(item, itemIndex)).join("")}</div>`
+              : `<p class="status">呢欄暫時未有新聞。</p>`);
         return `<section id="${esc(key)}" aria-labelledby="${esc(key)}-title">
           <header class="section-head">
-            <p class="eyebrow">${esc(index)} · ${items.length} 則</p>
+            <p class="eyebrow">${esc(index)} · ${countLabel} 則</p>
             <h2 id="${esc(key)}-title">${esc(label)}</h2>
             <p class="section-note">${esc(note)}</p>
           </header>
