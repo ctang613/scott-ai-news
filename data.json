@@ -1,197 +1,193 @@
 {
-  "edition": "2026-12-09",
-  "asOf": "2026-12-09",
-  "updatedAt": "2026-12-09T07:09:02+08:00",
+  "edition": "2026-12-10",
+  "asOf": "2026-12-10",
+  "updatedAt": "2026-12-10T07:09:43+08:00",
   "title": "香港 AI 日報",
-  "weekday": "三",
-  "intro": "今日重點：Anthropic 禁止用 Claude 破解現行加密、Google 推 Nano Banana 3、紐約時報告 SpaceX AI 部門指 Grok 侵權、英國諮詢將更多 AI chatbot 納入《網上安全法》、ChatGPT Dots 有自己嘅電郵；技術 Kubernetes kube-apiserver RCE 同垃圾回收器 token 外洩兩個 CVE、Redis 12/8 安全版、HypoPG 1.4.6、PredLock 靜態分析搵 deadlock 論文；技能 Oracle／MySQL：AutoUpgrade 19.33 RECOMMENDED 撞 OJVM 重複 patch、MySQL 四段版本號 VERSION_WITH_UPDATE()、pt-schema-diff；政治眾議院表決臨時撥款至 3 月 19 日、中國批首批鎵出口去美國、習近平見波蘭總理、行會批准巴士加價、立法會續議醫生註冊修訂同平台工人補償草案首讀；中銀香港：高盛降 2388 至「中性」、中銀承諾 5 年內向馬來西亞提供最少人民幣 1,200 億元融資、中國銀行（泰國）呵叻分行關閉。",
+  "weekday": "四",
+  "intro": "今日重點：Google Gemini 企業 agent 全球開放加「minis」、OpenAI 為 ChatGPT 加暴力風險早期干預、NIST 出 SI RMF 2.0 草稿、英國 AISI 指 Kimi K3.1 Pro 網攻能力追平 Claude Mythos 5、Exa 融資 5 億美元；技術 SQL Server replication RCE、MongoDB X.509 role 繞過限制、Grafana 12/8 安全版、ECK 3.6.0 Logstash 密碼明文、copy-on-write DB branch 做 TDD 論文；技能 Oracle／MySQL：AutoUpgrade N-1 gold image、HeatWave multi-source inbound replication、JSON_OVERLAPS()；政治眾議院通過臨時撥款、眾院通過禁中國汽車、Reuters 指中國秘密審訊美籍地震學家、五年規劃督導委員會首次會議、立法會通過基金家辦稅務優惠；中銀香港：警告欺詐網站偽冒網銀登入。",
   "mustKnow": [
     {
-      "id": "mk-anthropic-claude-crypto-ban",
-      "title": "Anthropic 禁止用 Claude 破解現行加密",
-      "summary": "Anthropic 12/8 擴大網絡安全防護同改 Usage Policy，唔再畀 Claude 幫手研究點樣破解現實系統廣泛使用嘅加密；修舊 cipher suite、按最佳做法更新代碼照做得。之前 OpenAI／Anthropic 聯合聲明話模型搵到部分互聯網加密有弱點，而家大廠開始用政策限住用途；做 DB／TLS／金鑰管理嘅團隊應該加快換後量子（PQC）算法。",
+      "id": "mk-gemini-agent-business-minis",
+      "title": "Google Gemini 企業 agent 全球開放，加「minis」AI 同事",
+      "summary": "12/9 Pichai 宣布 Gemini agent for business 全球推出（web＋手機），新增可自訂嘅「minis」agent，有自己公司電郵、日曆同 Drive，跨 Google Workspace、Microsoft 365、Slack 做重複協調工作；管理員仲可以揀 Anthropic 同 OpenAI 模型。企業 agent 由「答問題」變「做嘢」，而且唔再綁死自家模型；權限同數據存取要由 IT 嚴格設定。",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "published": "2026-12-08"
+      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+      "published": "2026-12-09"
     },
     {
-      "id": "mk-nano-banana-3",
-      "title": "Google 推 Nano Banana 3 圖像模型",
-      "summary": "12/8 發佈，可以揀圖入面任何物件單獨改、出透明背景、角色更一致、多輪修改都穩定；Gemini app、Google Search 同付費 Gemini API 用得。圖像生成由「出一張圖」變成可以逐步改稿嘅設計工具，直接同 Canva、Adobe 爭。",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "published": "2026-12-08"
+      "id": "mk-openai-violence-interventions",
+      "title": "OpenAI：ChatGPT 加暴力風險早期干預，可暫停帳戶",
+      "summary": "OpenAI 12/9 同網上安全機構 Moonshot 合作，推出對話內自動警告、終止相關對話，嚴重時暫時停用帳戶，配合原有拒答、停帳同轉介執法。之前加拿大校園襲擊案訴訟追問 ChatGPT 責任，大廠開始由「拒答」升級到行為層面干預；私隱同誤判點平衡會受關注。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "published": "2026-12-09"
     },
     {
-      "id": "mk-nyt-sues-spacex-grok",
-      "title": "《紐約時報》告 SpaceX AI 部門，指 Grok 侵權",
-      "summary": "NYT 喺加州北區聯邦法院入稟，指 Grok 用咗數以百萬計篇 NYT 文章訓練，而且即時檢索時照抄或者貼近摘要內容；要求賠償、禁制令，同埋銷毀侵權嘅模型同訓練數據。係美國新聞機構針對 Grok 嘅首批大型版權訴訟之一；「即時 grounding 摘要」算唔算侵權，會影響所有 AI 搜尋產品。",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit",
-      "published": "2026-12-08"
+      "id": "mk-nist-si-rmf-2-draft",
+      "title": "NIST 出 SI RMF 2.0 草稿，諮詢至 2027 年 2 月 8 日",
+      "summary": "美國 NIST 12/9 發佈更新版風險管理框架初稿，向後兼容 2023 年 AI RMF，保留 GOVERN／MAP／MEASURE／MANAGE 四大功能，新增 agentic 同生成式系統、生命周期同組織角色嘅指引。好多機構（包括醫療、金融）做 AI 管治都參考 NIST RMF；agent 上線前嘅風險評估要預早跟新版。",
+      "source": "NIST",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "published": "2026-12-09"
     },
     {
-      "id": "mk-uk-chatbots-online-safety-act",
-      "title": "英國諮詢：將更多 AI chatbot 納入《網上安全法》",
-      "summary": "英國政府 12/8 開展 7 個星期公眾諮詢，建議將更多獨立 AI chatbot 納入 Online Safety Act，等 Ofcom 可以調查同處罰未能阻止違法內容（例如兒童性剝削、鼓勵自殘）嘅服務。上星期英國先話唔另立 AI 新法，而家改用現有網安法監管 chatbot；喺英國有用戶嘅 AI 產品要預早準備合規。",
-      "source": "GOV.UK",
-      "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
-      "published": "2026-12-08"
+      "id": "mk-aisi-kimi-k31-pro-cyber",
+      "title": "英國 AISI：月之暗面 Kimi K3.1 Pro 網攻能力追平 Claude Mythos 5",
+      "summary": "英國 AI Security Institute 測試指，Moonshot AI 嘅 Kimi K3.1 Pro 喺模擬網絡攻擊表現同 Anthropic Claude Mythos 5 相若，係首個達到呢個水平嘅開放權重模型。開放權重模型可以自行下載同修改，用途限制好難執行；防守方（包括數據庫同內網系統）要假設攻擊者都有前沿級工具。",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find",
+      "published": "2026-12-09"
     },
     {
-      "id": "mk-chatgpt-dots-dotmail",
-      "title": "ChatGPT Dots 有自己嘅電郵（Dotmail）",
-      "summary": "OpenAI 12/8 推出，可以 email 任務、轉寄或者 CC 畀 Dot，佢會做完再用自己個 @dotmail.com 地址回覆；唔使連接你個 inbox。今日開放畀 Pro 同 Business 用戶，Enterprise 係預覽，Plus 遲啲有。AI agent 開始有自己嘅身份同通訊渠道；企業要諗清楚 agent 代發電郵嘅權限同審計。",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
-      "published": "2026-12-08"
+      "id": "mk-exa-series-d",
+      "title": "AI agent 搜尋引擎 Exa 融資 5 億美元，估值 70 億",
+      "summary": "Exa Labs 12/9 宣布 Menlo Ventures 領投 Series D，七個月前 C 輪估值只係 22 億；投資方指 Exa ARR 已超過 1 億美元。「專為 agent 而設嘅搜尋」成為新基建賽道，資金正湧向 agent 取數同檢索層。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "published": "2026-12-09"
     }
   ],
   "tech": [
     {
-      "id": "tech-k8s-cve-2026-124275",
-      "title": "Kubernetes CVE-2026-124275：kube-apiserver 可被 RCE",
-      "summary": "有權建立或更新 CRD、又讀得到該 custom resource 嘅已登入用戶，可以利用 additionalPrinterColumns 入面 JSONPath 嘅 range，觸發 data race，以 kube-apiserver 身份執行任意程式（CVSS 8.0）；同一問題亦可以令 apiserver 崩潰。控制面一旦被攞，成個 cluster 都失守。升 kube-apiserver 1.37.4／1.36.8／1.35.12；未升之前，可以用 admission policy 擋帶 range 嘅 printer column。用到 client-go jsonpath 嘅元件都要一齊升。",
-      "source": "Kubernetes GitHub issue",
-      "url": "https://github.com/kubernetes/kubernetes/issues/144789",
-      "published": "2026-12-09"
-    },
-    {
-      "id": "tech-k8s-cve-2026-126533",
-      "title": "Kubernetes CVE-2026-126533：垃圾回收器嘅 service account token 可被偷",
-      "summary": "可以建立資源、又控制到 Service、Pod 或 Node 嘅用戶，用特製 owner reference，令 kube-controller-manager 垃圾回收器嘅 token 外洩（CVSS 8.8）。呢個 token 可以讀寫成個 cluster，包括每個 namespace 嘅 Secret。kubeadm 預設開 --use-service-account-credentials=true，屬於常見配置。升 kube-controller-manager 到同一批修復版本；未升之前，用 admission policy 拒絕名入面有 / 或 % 嘅 owner reference。",
-      "source": "Kubernetes GitHub issue",
-      "url": "https://github.com/kubernetes/kubernetes/issues/144790",
-      "published": "2026-12-09"
-    },
-    {
-      "id": "tech-redis-security-release-2026-12-08",
-      "title": "Redis 12/8 安全版：Sentinel 設定注入可致 RCE，ACL 會跌返做 default user",
-      "summary": "Sentinel 收到 hello message 入面嘅 run ID 或地址時冇加引號就寫入 sentinel.conf，特製內容可以插入設定行，可能做到遠端執行程式。另外，用戶被刪或者認證被撤之後，仲排隊喺 MULTI／EXEC 嘅指令，或者被喚醒嘅 blocked command，會以 default user 身份執行。8.12.2 仲修埋 Lua debugger 跨 ACL 用戶同 use-after-free，以及 Vector Set 深層 JSON 令 server 崩潰。做 cache 或 session 嘅 Redis 要跟版本升：8.12.2、8.10.5、8.8.6、8.6.10、8.4.10、8.2.13。舊版本線今次只列咗 ACL 嗰項修正。",
-      "source": "Redis GitHub releases",
-      "url": "https://github.com/redis/redis/releases/tag/8.12.2",
+      "id": "tech-sqlserver-cve-2026-124234",
+      "title": "SQL Server 12 月安全更新：replication heap overflow 可遠端執行（CVE-2026-124234）",
+      "summary": "12/8 Patch Tuesday 修咗一大批 SQL Server 漏洞，最受注目係 CVE-2026-124234（CVSS 8.8）：攻擊者如果控制到一個 replication peer，可以經現有 replication 連線送特製資料，喺 SQL Server 進程執行程式。2017 至 2025 版都受影響。有做 transactional／merge replication，或者由 Sybase 遷去 SQL Server 嘅環境要排期打：2025 CU11（KB5133577）、2022 CU28（KB5133578）、2019 GDR（KB5136061）。",
+      "source": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-124234",
       "published": "2026-12-08"
     },
     {
-      "id": "tech-hypopg-146",
-      "title": "HypoPG 1.4.6：hypothetical index 可能露出受保護資料",
-      "summary": "12/7 發布。修正 hypothetical index 可能露出受保護資料，同埋估計 index 大小時 use after close；DISCARD ALL 而家會清走所有 hypothetical index。用 HypoPG 試 index 嘅環境，如果有 RLS 或者欄位權限，應該升級，避免試 index 時見到唔應該見嘅資料。",
-      "source": "PostgreSQL News",
-      "url": "https://www.postgresql.org/about/news/hypopg-146-is-out-3472/",
-      "published": "2026-12-07"
+      "id": "tech-mongodb-x509-roles-auth-restrictions",
+      "title": "MongoDB：X.509 憑證內嵌 role 會跳過 clientSource／serverAddress 限制",
+      "summary": "allowRolesFromX509Certificates 預設開啟。用憑證帶 role 登入時，role 設定嘅 authentication restrictions（例如只准某啲 IP 連入）唔會被執行；mongos 喺 8.0 同 7.0 都有同樣問題。靠 IP 限制保護高權限 role 嘅 cluster 要升 7.0.50、8.0.40、8.3.18 或 9.0.9；未升之前，冇用憑證帶 role 嘅話可以考慮關咗 allowRolesFromX509Certificates。",
+      "source": "MongoDB JIRA",
+      "url": "https://jira.mongodb.org/browse/SERVER-136662",
+      "published": "2026-12-09"
     },
     {
-      "id": "tech-predlock-deadlock-static-analysis",
-      "title": "arXiv 2612.07643 PredLock：喺 CI 用靜態分析搵資料庫 deadlock",
-      "summary": "由 source code、ORM mapping 同 schema 還原 transaction 邊界同背後 SQL，建立 statement-conflict graph，再用 SMT solver 檢查可能形成嘅 cycle。唔使 runtime trace，亦唔靠 unit test 覆蓋率。三個開源項目上，報告潛在 deadlock 嘅 precision 係 84.4%。deadlock 通常上咗線先發現。可以放入 CI，喺合併之前標出 ORM 交易入面鎖次序唔一致嘅路徑。",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.07643",
+      "id": "tech-grafana-security-release-2026-12-08",
+      "title": "Grafana 12/8 安全版：12.4.17／13.0.15／13.1.12／13.2.8／13.3.3／13.4.0",
+      "summary": "今次修 CVE-2026-111006、CVE-2026-88965 同 CVE-2026-89048。Grafana 未公開細節，加拿大網絡安全中心 12/9 已發 advisory 叫用戶更新。Grafana 每兩星期就有一批安全修正，未公開細節唔代表唔急。自建 Grafana 照版本線升，升完再對一對 advisory 頁出咗咩細節。",
+      "source": "Grafana GitHub releases",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.1.12",
+      "published": "2026-12-08"
+    },
+    {
+      "id": "tech-eck-360-cve-2026-72635",
+      "title": "Elastic Cloud on Kubernetes 3.6.0：Logstash API 密碼以明文落咗非 Secret 物件（CVE-2026-72635）",
+      "summary": "ECK 2.6.0 至 3.5.0 管理 Logstash 並開咗 API basic auth、而密碼引用 Kubernetes Secret 嘅話，operator 會將密碼寫入一個唔受 Secret 權限控制嘅物件。有權讀嗰個物件、但冇權讀 Secret 嘅人，可以攞到明文密碼（CVSS 6.5）。冇 workaround，要升 ECK 3.6.0。升完要換 Logstash API 密碼，並檢查邊啲 role 讀得到相關物件。",
+      "source": "Elastic Discuss",
+      "url": "https://discuss.elastic.co/t/elastic-cloud-on-kubernetes-3-6-0-security-update-esa-2026-82w4-jw7x/392330",
       "published": "2026-12-09"
+    },
+    {
+      "id": "tech-branched-database-tdd",
+      "title": "arXiv 2612.12223：用 copy-on-write DB branch 做 TDD",
+      "summary": "提出 Branched-Database TDD，每次 red／green／refactor 都喺一個近乎零成本、同 production 形狀一樣嘅 CoW 資料庫分支上跑，唔再靠 mock 或者合成 seed data；文中有每輪 setup 成本 benchmark，同埋一份 mock 捉唔到嘅數據相關缺陷分類。DB migration、schema 改動同複雜 SQL 最常喺假數據下「測試通過、上線出事」。有 snapshot 或 thin clone 能力（例如 PG 分支工具、存儲快照）嘅團隊可以參考呢套做法。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12223",
+      "published": "2026-12-10"
     }
   ],
   "skills": [
     {
-      "id": "sk-autoupgrade-1933-ojvm-recommended",
-      "title": "AutoUpgrade 落 19.33 RECOMMENDED 撞 \"Multiple patches found for OJVM\"",
-      "summary": "點解：MOS 而家同時有兩個 19.33 OJVM：40349516（WITH eMUDHRA FIX）同 39803650（正常版），所以 patch1.patch=RECOMMENDED 搵唔到唯一結果，download 會失敗。夜晚自動整 gold image 嘅 pipeline 會靜靜雞斷咗。點用：暫時唔好寫 RECOMMENDED，改用列明 patch：patch1.patch=RU,OPATCH,DPBP,MRP,AU,JDK,39803650，再跑 java -jar autoupgrade.jar -config <cfg> -mode download。RAC 要用 39803650，因為 eMUDHRA 版唔係 RAC rolling；非 RAC 可以揀 40349516，佢多修一個問題。Oracle 修好之後記得改返做 RECOMMENDED。",
+      "id": "sk-autoupgrade-n1-gold-image-critical",
+      "title": "AutoUpgrade 要落 N-1 gold image：加 gold_image.security_patch_level=CRITICAL",
+      "summary": "點解：OUA 預設會包晒 CVSS ≥ 7.0 嘅修正，所以你寫明 19.32，佢都會俾你 19.33 嘅 gold image，RU 同 image 唔夾。Mike Dietrich 提醒：19.32 比 19.33 少咗超過 800 個安全修正，唔好長期留喺舊 RU。點用：真係要 N-1（例如同現有環境對齊）先喺 config 加 db1932.patch=RECOMMENDED:19.32、db1932.gold_image=yes、db1932.gold_image.security_patch_level=CRITICAL，再跑 java -jar autoupgrade.jar -config <cfg> -mode download（AutoUpgrade 26.7.2）。CRITICAL＝只計 CVSS ≥ 9，即係攞返 N-1；HIGH（預設）／MEDIUM／LOW 都會俾你最新 N。官方文檔個對照表暫時有錯，以呢篇 blog 為準。",
       "source": "Mike Dietrich",
-      "url": "https://mikedietrichde.com/2026/12/08/download-issue-with-19-33-ojvm-or-recommended/",
-      "published": "2026-12-08"
+      "url": "https://mikedietrichde.com/2026/11/30/download-an-older-gold-image-from-oua-with-autoupgrade/",
+      "published": "2026-11-30"
     },
     {
-      "id": "sk-mysql-four-part-version",
-      "title": "MySQL 開始用四段版本號：用 VERSION_WITH_UPDATE() 核對 CSPU",
-      "summary": "點解：由 11 月 CSPU 開始，版本號變成 8.4.13.1、9.7.4.1、26.10.0.1。VERSION() 同 @@version 照舊只顯示三段（8.4.13），所以淨係睇 VERSION() 會分唔到邊部打咗 CSPU、邊部未打。點用：每部 server 跑 SELECT VERSION_WITH_UPDATE(); 或者 SELECT @@GLOBAL.version_with_update;；binary 可以用 mysqld --version-with-update 查。monitoring／inventory 加收呢個值，舊版冇呢個 function，script 要處理。datadir 入面嘅 mysql_upgrade_history 會記低每次 update。",
+      "id": "sk-heatwave-multi-source-inbound-replication",
+      "title": "MySQL HeatWave（OCI）inbound replication 支援 multi-source",
+      "summary": "點解：以前一個 HeatWave DB system 只可以有一條 inbound channel；而家最多 18 條，每條接一個唔同嘅 source，用嚟合併 shard、集中做報表或者 migration staging。點用：每個 source 開一條 channel，channel 名唔可以重複；GTID auto-position、binlog position、filter、replication delay 照用。要留意 MySQL multi-source 冇衝突偵測或衝突處理，每個 source 要負責唔同嘅 schema／table，或者用 channel filter 分清楚，唔好兩邊寫同一張表。",
       "source": "MySQL Blog",
-      "url": "https://blogs.oracle.com/mysql/mysql-four-part-version-numbers-introducing-the-update-component",
-      "published": "2026-12-09"
+      "url": "https://blogs.oracle.com/mysql/announcing-multi-source-inbound-replication-in-mysql-heatwave-on-oci",
+      "published": "2026-12-10"
     },
     {
-      "id": "sk-pt-schema-diff",
-      "title": "pt-schema-diff：ALTER 之前先比對 schema 同評估風險",
-      "summary": "點解：Percona Lab 出咗新工具（v0.1.0），會比較 prod 同 staging／新 replica 嘅 schema。每項改動都會標明會唔會掉數據、會唔會鎖寫（instant／online／copy），仲會識別改名，唔會當成 drop 再 add，跟住幫你寫好 ALTER script，涉及刪數據嘅部分預設 comment 咗。佢係單一 Go binary，帳戶只需要 SELECT 權限。點用：喺 GitHub releases 下載 pt-schema-diff-linux-amd64，用 SHA256SUMS 驗證。之後跑 pt-schema-diff h=db-prod,u=schema_audit,D=shop h=db-staging,D=shop --ask-pass。密碼唔好寫 p=，用 --ask-pass 或 --defaults-file。報告標 CRITICAL 嘅項目，先跑佢建議嘅 SELECT 檢查。暫時係 v0.1.0，先喺 staging 試。",
-      "source": "Percona",
-      "url": "https://www.percona.com/blog/know-before-you-alter-comparing-mysql-schemas-with-pt-schema-diff/",
-      "published": "2026-12-09"
+      "id": "sk-mysql-json-overlaps",
+      "title": "JSON_OVERLAPS()：JSON array「有任何一個相同」就 match",
+      "summary": "點解：JSON_CONTAINS() 要全部元素都有（AND），JSON_OVERLAPS() 係有一個相同就得（OR）。好多人用 LIKE 或者逐個 OR 去 query tags，又慢又容易漏。點用：SELECT JSON_OVERLAPS('[1,3,5,7]','[2,5,7]'); 會返 1。WHERE 用佢可以配 multi-valued index 加速。注意：只比較完整元素，[1,2] 同 [2,3] 部分相同唔算 match；資料類型都要一致，數字同字串唔好撈埋用。",
+      "source": "MySQL 8.4 Reference Manual",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/json-search-functions.html",
+      "published": "2026-12-10"
     }
   ],
   "politics": [
     {
-      "id": "pol-us-house-cr-mar19",
+      "id": "pol-us-house-passes-cr-344-74",
       "region": "美國",
-      "title": "眾議院今日（12/9）表決臨時撥款至 3 月 19 日",
-      "what": "議長約翰遜表示，眾議院週三表決將大部分政府撥款延至 3 月 19 日，趕喺週五（12/11）午夜限期前；參議院就仲喺度傾另一個方案。",
-      "why": "兩院共和黨未有共識，政府停擺風險未解除；民主黨話法案對佢哋嘅要求回應不足，共和黨就話短期延長最簡單。",
-      "hkImpact": "停擺會拖慢美國經濟數據發佈同部分監管程序，港股同美元利率預期或者會短期波動。",
-      "published": "2026-12-08",
+      "title": "眾議院 344:74 通過臨時撥款至 3 月 19 日",
+      "what": "12/9 眾議院以兩黨票數通過短期撥款，大部分部門撥款延至 2027 年 3 月 19 日，同時全年撥款畀立法機構、軍事建設同退伍軍人事務；參議院仲要喺 12/11 限期前通過自己版本。",
+      "why": "眾院一關過咗，但兩院方案未統一，停擺風險未完全解除；支持者話短期延長最穩陣，批評者話只係將問題推遲。",
+      "hkImpact": "如果最終避過停擺，美國數據發佈同監管程序照常，減少市場波動。",
+      "published": "2026-12-09",
       "sources": [
         {
-          "name": "Reuters（Investing.com）",
-          "url": "https://www.investing.com/news/economy-news/us-house-tees-up-wednesday-vote-to-extend-government-funding-and-avert-shutdown-5074409"
+          "name": "AP",
+          "url": "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b"
         }
       ]
     },
     {
-      "id": "pol-china-gallium-us-miami-summit",
+      "id": "pol-us-house-chinese-car-ban-2042",
       "region": "全球",
-      "title": "中國批出 2023 年以嚟首批鎵出口去美國；習特下週邁阿密會面",
-      "what": "Reuters 引述消息指，中國批咗一批少於 1 公噸嘅鎵運美；另外首 11 個月中國貿易順差達 1.16 萬億美元，習近平同特朗普預計下週喺邁阿密會面，貿易休戰 1 月 10 日到期。",
-      "why": "北京喺關鍵礦產出口上面放軟，可以理解為會前釋出善意；美方就關注產能過剩同出口依賴，雙方仍然有分歧。",
-      "hkImpact": "峰會結果會影響關稅同晶片出口管制前景，香港轉口貿易同科技供應鏈首當其衝。",
-      "published": "2026-12-08",
+      "title": "中美｜眾議院一致通過禁中國汽車至少到 2042 年",
+      "what": "12/9 眾議院以口頭表決通過法案，禁止中國汽車進入美國市場至少到 2042 年；參議院有兩黨議員想快速通過，但共和黨參議員 Rand Paul 反對，本屆國會休會前未必過到。",
+      "why": "支持者以就業同駕駛數據安全為理由；反對聲音關注市場競爭同立法限制貿易嘅先例。",
+      "hkImpact": "中美科技同貿易限制再收緊，香港相關車企供應鏈同轉口貿易要留意。",
+      "published": "2026-12-09",
       "sources": [
         {
-          "name": "Reuters（Investing.com）",
-          "url": "https://www.investing.com/news/economy-news/exclusivechina-approves-first-us-gallium-shipment-since-2023-sources-say-5072741"
-        },
-        {
-          "name": "Reuters（Investing.com）",
-          "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368"
+          "name": "Reuters（StreetInsider）",
+          "url": "https://www.streetinsider.com/Reuters/US+House+approves+Chinese+car+ban+bill+but+fate+is+uncertain+in+Senate/27457548.html"
         }
       ]
     },
     {
-      "id": "pol-xi-tusk-eu-differences-temporary",
-      "region": "中國",
-      "title": "習近平見波蘭總理圖斯克：中歐分歧屬「暫時」",
-      "what": "12/8 喺北京會面，習近平話中歐分歧係暫時；本週德國、法國外長都會訪華，烏克蘭戰事同貿易摩擦係主要議題。",
-      "why": "北京趁美歐關係有變，加強爭取歐洲；不過歐方對電動車、產能過剩等問題仍有保留。",
-      "hkImpact": "中歐關係如果回暖，有利香港做中歐貿易同融資中介。",
-      "published": "2026-12-08",
+      "id": "pol-china-us-seismologist-secret-trial",
+      "region": "全球",
+      "title": "中美｜Reuters：中國秘密審訊美籍地震學家陳友林",
+      "what": "兩名美國官員同家屬指，被控間諜罪嘅陳友林 10 月已受閉門審訊，結果未定；美方指特朗普今年兩度要求釋放，習特下週會面預計再提。美方考慮如果北京唔回應，會提升對華旅遊警示。",
+      "why": "屬美方消息來源，中方未有公開回應；個案可能成為峰會前嘅摩擦點，影響雙方互信。",
+      "hkImpact": "中美峰會氣氛會影響關稅、晶片管制前景，同港股情緒。",
+      "published": "2026-12-09",
       "sources": [
         {
-          "name": "CNA",
-          "url": "https://www.channelnewsasia.com/east-asia/xi-jinping-donald-tusk-china-europe-differences-temporary-6636871"
+          "name": "Reuters（CNBC）",
+          "url": "https://www.cnbc.com/2026/12/09/china-us-seismologist-trump-xi-meeting-.html"
         }
       ]
     },
     {
-      "id": "pol-hk-bus-fare-increase",
+      "id": "pol-hk-five-year-plan-steering-committee",
       "region": "香港",
-      "title": "行會批准巴士加價：九巴 7.3%、城巴 9%、新大嶼山 8.5%",
-      "what": "1 月 3 日起生效，龍運申請被拒；政府話 99.9% 通勤路線車程加幅 $2 或以下。",
-      "why": "政府指客量仲未回復到疫前水平，加上中東衝突令柴油價急升；不過市民負擔都要考慮，兩樣之間要平衡。",
-      "hkImpact": "直接影響市民交通開支；$2 計劃下大約一半通勤車程唔受影響。",
-      "published": "2026-12-08",
-      "sources": [
-        {
-          "name": "news.gov.hk",
-          "url": "https://www.news.gov.hk/eng/2026/12/20261208/20261208_150819_145.html"
-        }
-      ]
-    },
-    {
-      "id": "pol-hk-legco-doctors-platform-workers",
-      "region": "香港",
-      "title": "立法會今日：續議《醫生註冊修訂條例草案》，《數碼平台工人補償條例草案》首讀",
-      "what": "12/9 會議恢復二讀辯論醫生註冊修訂草案；平台工人工傷補償草案、商船註冊修訂、陸上集體運輸系統草案都會提交首讀同二讀。",
-      "why": "平台工人草案要求外賣同送貨平台營運者為工人買強制工傷保險，係零工經濟保障嘅重要一步；營運成本點分攤仲有爭議。",
-      "hkImpact": "外賣平台成本同收費或者會調整；醫生註冊修訂影響醫療人手同醫管局招聘。",
-      "published": "2026-12-07",
+      "title": "特首主持「五年規劃」督導委員會首次會議",
+      "what": "12/9 李家超主持首次會議，決定喺政制及內地事務局下設「香港五年規劃辦公室」，由局長任主任，統籌監察各局落實《香港首個五年規劃（2026–2030）》。",
+      "why": "政府話要加強跨部門統籌同問責；外界會睇規劃目標點量化、進度點公開。",
+      "hkImpact": "未來幾年政策資源分配（包括科技、醫療、北都）會以五年規劃為框架。",
+      "published": "2026-12-09",
       "sources": [
         {
           "name": "政府新聞公報",
-          "url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700586.htm"
+          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900711.htm"
+        }
+      ]
+    },
+    {
+      "id": "pol-hk-legco-fund-family-office-tax",
+      "region": "香港",
+      "title": "立法會通過基金、家族辦公室、附帶權益稅務優惠修訂",
+      "what": "12/9 立法會通過《稅務（修訂）（基金、家族投資控權工具及附帶權益的優惠稅制）條例草案》，擴大「基金」定義同合資格投資範圍等，由 2025/26 課稅年度起生效。",
+      "why": "政府話有助吸引基金同家辦落戶；亦有聲音關注稅務優惠對稅基嘅影響。",
+      "hkImpact": "鞏固香港資產管理中心定位，帶動金融、法律、會計相關職位。",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm"
         }
       ]
     }
@@ -199,49 +195,25 @@
   "boc": {
     "hk": [
       {
-        "id": "boc-goldman-downgrade-neutral",
-        "title": "高盛將中銀香港降至「中性」，股價半日跌 5.5%",
-        "what": "高盛將 2388 由「買入」降至「中性」，目標價由 56.6 元削至 50.6 元，主要理由係存款競爭壓息差、資金成本上升，同埋商業地產資產質素。12/7 半日收市 43.82 元，跌 5.48%，東亞亦挫近 8%。",
-        "why": "屬大行觀點，唔係中銀香港公告；反映市場擔心 2027 年港銀淨息差受壓。",
-        "hkImpact": "港銀股受壓，存款利率競爭可能持續，對存戶有利，但會擠壓銀行盈利。",
-        "published": "2026-12-07",
+        "id": "boc-phishing-site-warning",
+        "title": "中銀香港警告欺詐網站偽冒網銀登入，金管局 12/9 再提醒",
+        "what": "中銀香港 12/8 發聲明，指有欺詐網站偽冒該行，設客戶聲明、個人資料同網上銀行登入頁，企圖騙取姓名、身份證號碼、出生日期、電話、網銀用戶名同密碼；已向金管局同警方匯報。金管局 12/9 喺騙案通知再提醒公眾。",
+        "why": "偽冒網銀係本港主要詐騙手法之一；客戶應只經 bochk.com 或官方 App 登入，已輸入資料可致電該行熱線 3988 2388。",
+        "hkImpact": "提醒市民同企業加強防騙；銀行業持續加強反詐措施。",
+        "published": "2026-12-09",
         "sources": [
           {
-            "name": "AASTOCKS",
-            "url": "https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1558303/research-report/AAFN"
+            "name": "中銀香港聲明",
+            "url": "https://www.bochk.com/dam/bochk/desktop/top/aboutus/notice/2026/20261208_Statement_EN.pdf"
+          },
+          {
+            "name": "政府新聞公報（金管局）",
+            "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900592.htm"
           }
         ]
       }
     ],
-    "apac": [
-      {
-        "id": "boc-malaysia-rmb120bn-financing",
-        "title": "馬來西亞：中銀集團承諾 5 年內向馬來西亞提供最少人民幣 1,200 億元融資",
-        "what": "中銀香港副總裁李彤喺中國銀行（馬來西亞）25 週年活動（12/8）表示，資金會透過增資同擴大授信，重點投向能源轉型、產業升級同數字經濟。",
-        "why": "中銀香港負責統籌東南亞業務，馬來西亞係重點市場；佢喺當地嘅融資承諾有規模嘅擴張。",
-        "hkImpact": "鞏固香港作為集團東盟業務樞紐，跨境人民幣同項目融資業務都有機會增加。",
-        "published": "2026-12-08",
-        "sources": [
-          {
-            "name": "The Edge Malaysia",
-            "url": "https://theedgemalaysia.com/node/828990"
-          }
-        ]
-      },
-      {
-        "id": "boc-thailand-nakhon-ratchasima-closure",
-        "title": "泰國：中國銀行（泰國）宣布呵叻分行 2027 年 1 月 15 日關閉",
-        "what": "按渠道策略，呵叻（Nakhon Ratchasima）分行停止營業，賬戶轉到巴真武里分行，同時引導客戶用網上渠道。",
-        "why": "屬網點優化，規模細。",
-        "hkImpact": "有限。",
-        "published": "2026-12-09",
-        "sources": [
-          {
-            "name": "中國銀行（泰國）公告",
-            "url": "https://www.bankofchina.co.th/dam/sc-th/home/Announcement-termination-Nakhonratchasima-Branch-(EN-Combined)-15.Jan.2027-(Final).pdf"
-          }
-        ]
-      }
-    ]
+    "apac": [],
+    "apacNote": "今日冇重要更新（馬來西亞 1,200 億人民幣融資承諾已喺 12/9 報過）"
   }
 }
