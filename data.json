@@ -1,193 +1,217 @@
 {
-  "edition": "2026-12-10",
-  "asOf": "2026-12-10",
-  "updatedAt": "2026-12-10T07:09:43+08:00",
+  "edition": "2026-12-11",
+  "asOf": "2026-12-11",
+  "updatedAt": "2026-12-11T07:15:43+08:00",
   "title": "香港 AI 日報",
-  "weekday": "四",
-  "intro": "今日重點：Google Gemini 企業 agent 全球開放加「minis」、OpenAI 為 ChatGPT 加暴力風險早期干預、NIST 出 SI RMF 2.0 草稿、英國 AISI 指 Kimi K3.1 Pro 網攻能力追平 Claude Mythos 5、Exa 融資 5 億美元；技術 SQL Server replication RCE、MongoDB X.509 role 繞過限制、Grafana 12/8 安全版、ECK 3.6.0 Logstash 密碼明文、copy-on-write DB branch 做 TDD 論文；技能 Oracle／MySQL：AutoUpgrade N-1 gold image、HeatWave multi-source inbound replication、JSON_OVERLAPS()；政治眾議院通過臨時撥款、眾院通過禁中國汽車、Reuters 指中國秘密審訊美籍地震學家、五年規劃督導委員會首次會議、立法會通過基金家辦稅務優惠；中銀香港：警告欺詐網站偽冒網銀登入。",
+  "weekday": "五",
+  "intro": "今日重點：Anthropic Claude Duet 結束研究預覽開放 150 多個國家、Google 推 Gemini Transcribe Live 1 同 Transcribe 1、Meta 個人 AI agent Muse 登陸香港、Reuters 指 DeepSeek 考慮以約 2,500 億美元估值喺上海上市、英國上訴法院駁回 Getty 對 Stability AI 嘅二級侵權上訴；技術 pgAdmin 4 v9.20 修 14 個漏洞、pg_repack_safe 防 PG 19 REPACK (CONCURRENTLY) 讀到空表、CloudNativePG 1.31.0／1.30.3、SAP SQL Anywhere CommonCryptoLib DoS、GEM GPU subgraph matching 論文；技能 Oracle／MySQL：12 月 CSPU 預告、Data Guard FastSync、ezTLS、MySQL replication filter 加返表、長串 OR 改寫做 IN；政治參議院預計表決臨時撥款、眾院否決推進國防授權法案、中美｜特朗普稱延長對華貿易休戰、中央經濟工作會議定 2027 年、立法會通過醫生註冊修訂條例草案；中銀香港：12/14 起上調港元最優惠利率至 5.125 厘。",
   "mustKnow": [
     {
-      "id": "mk-gemini-agent-business-minis",
-      "title": "Google Gemini 企業 agent 全球開放，加「minis」AI 同事",
-      "summary": "12/9 Pichai 宣布 Gemini agent for business 全球推出（web＋手機），新增可自訂嘅「minis」agent，有自己公司電郵、日曆同 Drive，跨 Google Workspace、Microsoft 365、Slack 做重複協調工作；管理員仲可以揀 Anthropic 同 OpenAI 模型。企業 agent 由「答問題」變「做嘢」，而且唔再綁死自家模型；權限同數據存取要由 IT 嚴格設定。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
-      "published": "2026-12-09"
+      "id": "mk-claude-duet-out-of-preview",
+      "title": "Anthropic：Claude Duet 結束研究預覽，150 多個國家開放",
+      "summary": "12/10 Anthropic 宣布主動型工作 agent Claude Duet 唔再係 research preview，冇 waitlist，Pro、Max、Ultra、Team 用戶喺 iOS、Android、Mac 同網頁用得；佢會自己睇電郵、日曆等已連接工具，主動執起任務。英國、歐洲經濟區同瑞士暫時未有，Team 版 12/17 先開。會「自己開工」嘅 agent 由預覽變正式產品；Anthropic 自己都講明佢會喺重要動作（發電郵、付款）前問用戶，但例如執行預設排程任務時唔一定會先問，企業要諗清楚審批設定。",
+      "source": "Anthropic",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "published": "2026-12-10"
     },
     {
-      "id": "mk-openai-violence-interventions",
-      "title": "OpenAI：ChatGPT 加暴力風險早期干預，可暫停帳戶",
-      "summary": "OpenAI 12/9 同網上安全機構 Moonshot 合作，推出對話內自動警告、終止相關對話，嚴重時暫時停用帳戶，配合原有拒答、停帳同轉介執法。之前加拿大校園襲擊案訴訟追問 ChatGPT 責任，大廠開始由「拒答」升級到行為層面干預；私隱同誤判點平衡會受關注。",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
-      "published": "2026-12-09"
+      "id": "mk-gemini-transcribe-1",
+      "title": "Google 推兩款語音轉文字模型：Gemini Transcribe Live 1 同 Transcribe 1",
+      "summary": "12/10 發佈。Live 1 做即時串流，支援 88 種語言，針對語音 agent 同嘈雜電話；Transcribe 1 做批次轉錄，單次最長 8 小時錄音，有逐字時間戳，15 分鐘內錄音可分最多 8 個講者。兩個都可以加最多 1,000 個自訂詞（例如藥名）。今日喺 Google AI Studio 同 Gemini API 用得。醫療、客服等要準確辨認專有名詞嘅場景，轉錄準確度直接影響後面嘅紀錄同分析；語音 agent 成條流程都靠第一步轉錄。",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "published": "2026-12-10"
     },
     {
-      "id": "mk-nist-si-rmf-2-draft",
-      "title": "NIST 出 SI RMF 2.0 草稿，諮詢至 2027 年 2 月 8 日",
-      "summary": "美國 NIST 12/9 發佈更新版風險管理框架初稿，向後兼容 2023 年 AI RMF，保留 GOVERN／MAP／MEASURE／MANAGE 四大功能，新增 agentic 同生成式系統、生命周期同組織角色嘅指引。好多機構（包括醫療、金融）做 AI 管治都參考 NIST RMF；agent 上線前嘅風險評估要預早跟新版。",
-      "source": "NIST",
-      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
-      "published": "2026-12-09"
+      "id": "mk-meta-muse-hong-kong",
+      "title": "Meta 個人 AI agent Muse 登陸香港，夥拍 HKMovie、OpenRice 等 8 個本地平台",
+      "summary": "12/10 Meta 宣布 Muse 正式喺香港推出，首批本地合作有 Agoda、HKMovie、Keeta、KKday、Klook、OpenRice、THE GULU、Trip.com，可以喺對話入面查戲、訂座、叫外賣、規劃旅程；預訂或購物前會先問用戶。部分連接功能會陸續開放。大型 AI agent 開始直接接入香港本地生活平台，AI 由「答問題」變成「代辦事情」；本地平台要處理 agent 代客操作嘅授權同責任。",
+      "source": "unwire",
+      "url": "https://unwire.hk/2026/12/10/muse-hong-kong-launch/ai/",
+      "published": "2026-12-10"
     },
     {
-      "id": "mk-aisi-kimi-k31-pro-cyber",
-      "title": "英國 AISI：月之暗面 Kimi K3.1 Pro 網攻能力追平 Claude Mythos 5",
-      "summary": "英國 AI Security Institute 測試指，Moonshot AI 嘅 Kimi K3.1 Pro 喺模擬網絡攻擊表現同 Anthropic Claude Mythos 5 相若，係首個達到呢個水平嘅開放權重模型。開放權重模型可以自行下載同修改，用途限制好難執行；防守方（包括數據庫同內網系統）要假設攻擊者都有前沿級工具。",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find",
-      "published": "2026-12-09"
+      "id": "mk-deepseek-shanghai-ipo-250b",
+      "title": "Reuters：DeepSeek 考慮以約 2,500 億美元估值喺上海上市，目標 2 月初前遞表",
+      "summary": "Reuters 12/10 引述知情人士，DeepSeek 內部討論以約 2,500 億美元估值 IPO，目標 2 月 6 日前遞交上海科創板上市申請，料 2027 年中上市；10 月融資後估值逾 6,000 億人民幣（約 900 億美元）。消息人士話估值同時間表未定。如果成事，會係中國 AI 公司估值嘅重要參考，亦考驗內地投資者會唔會畀國產 AI 高溢價；但屬匿名消息，DeepSeek 未回應。",
+      "source": "Reuters（Express Tribune）",
+      "url": "https://tribune.com.pk/story/2644934/deepseek-weighs-250b-ipo-valuation-filing-by-early-february-people-say",
+      "published": "2026-12-10"
     },
     {
-      "id": "mk-exa-series-d",
-      "title": "AI agent 搜尋引擎 Exa 融資 5 億美元，估值 70 億",
-      "summary": "Exa Labs 12/9 宣布 Menlo Ventures 領投 Series D，七個月前 C 輪估值只係 22 億；投資方指 Exa ARR 已超過 1 億美元。「專為 agent 而設嘅搜尋」成為新基建賽道，資金正湧向 agent 取數同檢索層。",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "published": "2026-12-09"
+      "id": "mk-getty-v-stability-appeal-rejected",
+      "title": "英國上訴法院駁回 Getty Images 對 Stability AI 嘅二級侵權上訴",
+      "summary": "12/10 英格蘭及威爾斯上訴法院一致駁回 Getty 上訴，維持高等法院判決：Stable Diffusion 嘅模型權重唔儲存、唔重現 Getty 作品，所以唔屬「侵權複製品」；上訴法院亦認為相關條文講嘅「article」要係有形物件，經 Hugging Face 電子發佈唔算英國境內分銷。英國法院再次確認「用受版權作品訓練」同「模型本身係侵權複製品」係兩回事；對開放權重模型嘅法律風險係正面訊號，但只限英國二級侵權呢個爭議點。",
+      "source": "Bristows",
+      "url": "https://inquisitiveminds.bristows.com/post/102oef8/rapid-reaction-court-of-appeal-upholds-high-court-decision-in-getty-images-v-sta",
+      "published": "2026-12-10"
     }
   ],
   "tech": [
     {
-      "id": "tech-sqlserver-cve-2026-124234",
-      "title": "SQL Server 12 月安全更新：replication heap overflow 可遠端執行（CVE-2026-124234）",
-      "summary": "12/8 Patch Tuesday 修咗一大批 SQL Server 漏洞，最受注目係 CVE-2026-124234（CVSS 8.8）：攻擊者如果控制到一個 replication peer，可以經現有 replication 連線送特製資料，喺 SQL Server 進程執行程式。2017 至 2025 版都受影響。有做 transactional／merge replication，或者由 Sybase 遷去 SQL Server 嘅環境要排期打：2025 CU11（KB5133577）、2022 CU28（KB5133578）、2019 GDR（KB5136061）。",
-      "source": "NVD",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-124234",
-      "published": "2026-12-08"
-    },
-    {
-      "id": "tech-mongodb-x509-roles-auth-restrictions",
-      "title": "MongoDB：X.509 憑證內嵌 role 會跳過 clientSource／serverAddress 限制",
-      "summary": "allowRolesFromX509Certificates 預設開啟。用憑證帶 role 登入時，role 設定嘅 authentication restrictions（例如只准某啲 IP 連入）唔會被執行；mongos 喺 8.0 同 7.0 都有同樣問題。靠 IP 限制保護高權限 role 嘅 cluster 要升 7.0.50、8.0.40、8.3.18 或 9.0.9；未升之前，冇用憑證帶 role 嘅話可以考慮關咗 allowRolesFromX509Certificates。",
-      "source": "MongoDB JIRA",
-      "url": "https://jira.mongodb.org/browse/SERVER-136662",
-      "published": "2026-12-09"
-    },
-    {
-      "id": "tech-grafana-security-release-2026-12-08",
-      "title": "Grafana 12/8 安全版：12.4.17／13.0.15／13.1.12／13.2.8／13.3.3／13.4.0",
-      "summary": "今次修 CVE-2026-111006、CVE-2026-88965 同 CVE-2026-89048。Grafana 未公開細節，加拿大網絡安全中心 12/9 已發 advisory 叫用戶更新。Grafana 每兩星期就有一批安全修正，未公開細節唔代表唔急。自建 Grafana 照版本線升，升完再對一對 advisory 頁出咗咩細節。",
-      "source": "Grafana GitHub releases",
-      "url": "https://github.com/grafana/grafana/releases/tag/v13.1.12",
-      "published": "2026-12-08"
-    },
-    {
-      "id": "tech-eck-360-cve-2026-72635",
-      "title": "Elastic Cloud on Kubernetes 3.6.0：Logstash API 密碼以明文落咗非 Secret 物件（CVE-2026-72635）",
-      "summary": "ECK 2.6.0 至 3.5.0 管理 Logstash 並開咗 API basic auth、而密碼引用 Kubernetes Secret 嘅話，operator 會將密碼寫入一個唔受 Secret 權限控制嘅物件。有權讀嗰個物件、但冇權讀 Secret 嘅人，可以攞到明文密碼（CVSS 6.5）。冇 workaround，要升 ECK 3.6.0。升完要換 Logstash API 密碼，並檢查邊啲 role 讀得到相關物件。",
-      "source": "Elastic Discuss",
-      "url": "https://discuss.elastic.co/t/elastic-cloud-on-kubernetes-3-6-0-security-update-esa-2026-82w4-jw7x/392330",
-      "published": "2026-12-09"
-    },
-    {
-      "id": "tech-branched-database-tdd",
-      "title": "arXiv 2612.12223：用 copy-on-write DB branch 做 TDD",
-      "summary": "提出 Branched-Database TDD，每次 red／green／refactor 都喺一個近乎零成本、同 production 形狀一樣嘅 CoW 資料庫分支上跑，唔再靠 mock 或者合成 seed data；文中有每輪 setup 成本 benchmark，同埋一份 mock 捉唔到嘅數據相關缺陷分類。DB migration、schema 改動同複雜 SQL 最常喺假數據下「測試通過、上線出事」。有 snapshot 或 thin clone 能力（例如 PG 分支工具、存儲快照）嘅團隊可以參考呢套做法。",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.12223",
+      "id": "tech-pgadmin4-920-14-cves",
+      "title": "pgAdmin 4 v9.20：一次修 14 個安全漏洞，包括 Kerberos 認證繞過",
+      "summary": "12/10 發布，修 CVE-2026-145782 至 CVE-2026-145795。較嚴重嘅有：Kerberos 認證將非 Negotiate 嘅 Authorization header 當成登入成功，唔使 Kerberos ticket（CVE-2026-145783）；server mode 下用戶名「.」或「..」會攞到其他用戶甚至 pgAdmin 資料目錄嘅檔案（CVE-2026-145782）；plain-format restore 可以令還原檔以 pgAdmin service account 執行 shell 指令（CVE-2026-145791）；Import/Export 喺 multibyte client encoding 下有 OS command injection（CVE-2026-145795）。多人共用嘅 pgAdmin server mode 風險最大，Kerberos／MFA 環境尤其要留意。升 9.20；container image 已移除 PostgreSQL 13 utilities。",
+      "source": "PostgreSQL News",
+      "url": "https://www.postgresql.org/about/news/pgadmin-4-v920-released-3481/",
       "published": "2026-12-10"
+    },
+    {
+      "id": "tech-pg-repack-safe-100",
+      "title": "pg_repack_safe 1.0.0：PostgreSQL 19 REPACK (CONCURRENTLY) 可能令舊 snapshot 靜靜雞讀到空表",
+      "summary": "PG 19 新嘅 REPACK (CONCURRENTLY) 可以唔阻塞讀寫咁重寫張表，但官方寫明唔係 MVCC-safe：repack commit 之後，之前開嘅 snapshot（REPEATABLE READ／SERIALIZABLE 交易、cursor）會讀到空表，UPDATE／DELETE 乜都改唔到，亦冇 error。pg_dump 會 exit 0 但 dump 冇嗰張表嘅數據；logical replication 初次複製，subscriber 都收唔到現有數據。呢個 MIT extension 會將呢種讀取改為報 serialization failure（SQLSTATE 40001），叫你重試。線上重整大表好吸引，但長交易、備份同 logical replication 可能靜靜雞缺數據；extension 要放 shared_preload_libraries，select-only pgbench 量到額外開銷 3% 或以下。",
+      "source": "PostgreSQL News",
+      "url": "https://www.postgresql.org/about/news/pg_repack_safe-100-a-safe-guard-for-repack-concurrently-3467/",
+      "published": "2026-12-11"
+    },
+    {
+      "id": "tech-cloudnativepg-1310-1303",
+      "title": "CloudNativePG 1.31.0／1.30.3：switchover 等新 primary 收齊數據先升；monolith import 會將密碼 verifier 寫入 log",
+      "summary": "12/10 發布，係 CloudNativePG 成為 CNCF Incubating 項目後首個 minor 版。switchover 會等新 primary 收齊舊 primary 喺 Lease 公布嘅數據先升；同 primary timeline 分叉嘅 replica 唔再入讀服務、選舉同 failover quorum。同步複製新增 podFailureDomainKeys／nodeFailureDomainKeys，可以揀同 primary 唔同 failure domain（例如另一個 AZ）嘅 sync standby。安全公告 GHSA-725c-v6f3-3fwv（Low）：bootstrap.initdb.import 用 monolith 而 roles 非空時，會將來源庫所有用戶自建 role 嘅密碼 verifier（SCRAM-SHA-256 或 md5）寫入 import log。如果做過呢類 import 並保留咗 log，要改來源同目標相關 role 嘅密碼，再清走 log。",
+      "source": "PostgreSQL News",
+      "url": "https://www.postgresql.org/about/news/cloudnativepg-1310-and-1303-released-3480/",
+      "published": "2026-12-10"
+    },
+    {
+      "id": "tech-sap-sql-anywhere-commoncryptolib-dos",
+      "title": "SAP SQL Anywhere（SAP 12 月 Patch Day）：CommonCryptoLib 四個 DoS 漏洞，CVSS 7.5",
+      "summary": "SAP Note 3859176（12/8）修 SQL Anywhere 入面 CommonCryptoLib 嘅四個漏洞（CVE-2026-66769、CVE-2026-89132、CVE-2026-109792、CVE-2026-89123）。未認證攻擊者可以送特製內容令資料庫 server 進程崩潰，依賴佢嘅應用會一齊停。修復版係 SQL Anywhere 17.0 SP1 PL25 build 8508，冇 workaround。SAP IQ 有同樣問題，見 Note 3859202。SQL Anywhere 好多時跟其他產品或第三方工具一齊裝，容易漏咗盤點；Sybase 系環境要搵埋呢啲嵌入式 SQL Anywhere，一齊排期更新。",
+      "source": "RedRays",
+      "url": "https://redrays.io/blog/sap-note-3859176-sql-anywhere-commoncryptolib-cve-2026-66769/",
+      "published": "2026-12-08"
+    },
+    {
+      "id": "tech-arxiv-gem-gpu-subgraph-matching",
+      "title": "arXiv 2612.14916 GEM：GPU 上用 edge-centric BFS 做 subgraph matching（ICDE'27）",
+      "summary": "12/9 提交。作者觀察到真實 query graph 通常只有幾個點同邊，記憶體壓力冇想像中大，所以重新用 BFS 路線：用 bitmap 一次過記低 probing 結果，再用 prefix scan 代替 atomic operation 計位置；另有 label-aware injectivity check 同 pruning-prioritized matching order 減低記憶體峰值。論文報告相對現有 GPU baseline，in-memory 最高快 16.9 倍，out-of-core 最高快 29.11 倍。圖查詢（例如關係網絡、路徑分析）放 GPU 跑，瓶頸往往係記憶體存取同 atomic 競爭；呢篇係 ICDE'27 接收論文，講清楚點解 BFS 反而啱 GPU。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.14916",
+      "published": "2026-12-09"
     }
   ],
   "skills": [
     {
-      "id": "sk-autoupgrade-n1-gold-image-critical",
-      "title": "AutoUpgrade 要落 N-1 gold image：加 gold_image.security_patch_level=CRITICAL",
-      "summary": "點解：OUA 預設會包晒 CVSS ≥ 7.0 嘅修正，所以你寫明 19.32，佢都會俾你 19.33 嘅 gold image，RU 同 image 唔夾。Mike Dietrich 提醒：19.32 比 19.33 少咗超過 800 個安全修正，唔好長期留喺舊 RU。點用：真係要 N-1（例如同現有環境對齊）先喺 config 加 db1932.patch=RECOMMENDED:19.32、db1932.gold_image=yes、db1932.gold_image.security_patch_level=CRITICAL，再跑 java -jar autoupgrade.jar -config <cfg> -mode download（AutoUpgrade 26.7.2）。CRITICAL＝只計 CVSS ≥ 9，即係攞返 N-1；HIGH（預設）／MEDIUM／LOW 都會俾你最新 N。官方文檔個對照表暫時有錯，以呢篇 blog 為準。",
-      "source": "Mike Dietrich",
-      "url": "https://mikedietrichde.com/2026/11/30/download-an-older-gold-image-from-oua-with-autoupgrade/",
-      "published": "2026-11-30"
+      "id": "sk-oracle-dec-cspu-pre-release",
+      "title": "Oracle 12 月 CSPU 預告：12/15（二）出，Database Server 有 3 個新補丁",
+      "summary": "點解：預告話今次 CSPU 共 300 個新安全補丁。Database Server 佔 3 個，其中 1 個可以唔使登入、經網絡遠端利用，最高 CVSS 9.9。影響 19.3–19.33、21.3–21.24、23.4.0–23.26.4。預告內容喺正式 advisory 出之前仲可能改。點用：而家盤點 prod／DR 嘅 DB 版本同 RU，預留 12/15 之後嘅 patch window。12/15 正式 advisory 出咗，再對 CVE、平台同 MOS 下載；預告唔等於已經有補丁可以打。",
+      "source": "Oracle Security Alerts",
+      "url": "https://www.oracle.com/security-alerts/cspudec2026.html",
+      "published": "2026-12-11"
     },
     {
-      "id": "sk-heatwave-multi-source-inbound-replication",
-      "title": "MySQL HeatWave（OCI）inbound replication 支援 multi-source",
-      "summary": "點解：以前一個 HeatWave DB system 只可以有一條 inbound channel；而家最多 18 條，每條接一個唔同嘅 source，用嚟合併 shard、集中做報表或者 migration staging。點用：每個 source 開一條 channel，channel 名唔可以重複；GTID auto-position、binlog position、filter、replication delay 照用。要留意 MySQL multi-source 冇衝突偵測或衝突處理，每個 source 要負責唔同嘅 schema／table，或者用 channel filter 分清楚，唔好兩邊寫同一張表。",
-      "source": "MySQL Blog",
-      "url": "https://blogs.oracle.com/mysql/announcing-multi-source-inbound-replication-in-mysql-heatwave-on-oci",
-      "published": "2026-12-10"
+      "id": "sk-dataguard-fastsync-sync-noaffirm",
+      "title": "Data Guard FastSync（SYNC/NOAFFIRM）：縮短應用 commit 等待",
+      "summary": "點解：Maximum Availability 模式下，SYNC/AFFIRM 要等 standby 將 redo 寫入 standby redo log 先確認 commit；FastSync（SYNC/NOAFFIRM）只要 standby 收到 redo 就確認，standby 寫碟慢嘅時候可以減少等待。代價係極少數雙重故障：primary 冇咗，standby 喺寫碟前都斷電，已確認嘅交易可能冇咗。點用：只可以喺 Maximum Availability 用。手動設定：LOG_ARCHIVE_DEST_n='SERVICE=stby1 SYNC NOAFFIRM'；用 Broker：DGMGRL> EDIT DATABASE 'stby1' SET PROPERTY LogXptMode=FASTSYNC;。如果要求已確認嘅交易一定要已經寫入 standby 碟，就繼續用 SYNC/AFFIRM。",
+      "source": "Oracle Data Guard 文檔",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/26/sbydb/oracle-data-guard-protection-modes.html",
+      "published": "2026-12-11"
     },
     {
-      "id": "sk-mysql-json-overlaps",
-      "title": "JSON_OVERLAPS()：JSON array「有任何一個相同」就 match",
-      "summary": "點解：JSON_CONTAINS() 要全部元素都有（AND），JSON_OVERLAPS() 係有一個相同就得（OR）。好多人用 LIKE 或者逐個 OR 去 query tags，又慢又容易漏。點用：SELECT JSON_OVERLAPS('[1,3,5,7]','[2,5,7]'); 會返 1。WHERE 用佢可以配 multi-valued index 加速。注意：只比較完整元素，[1,2] 同 [2,3] 部分相同唔算 match；資料類型都要一致，數字同字串唔好撈埋用。",
-      "source": "MySQL 8.4 Reference Manual",
-      "url": "https://dev.mysql.com/doc/refman/8.4/en/json-search-functions.html",
-      "published": "2026-12-10"
+      "id": "sk-oracle-eztls",
+      "title": "Oracle ezTLS（19.33／26ai 23.26.4）：唔使自己管 wallet 同證書都用到 TLS 加密",
+      "summary": "點解：想由 NNE 轉標準 TLS，但唔想為加密而管證書同 wallet，可以用 ezTLS。注意 ezTLS 唔會用 PKI 驗證對方身份；合規要求驗證身份嘅連線，要用 one-way TLS 或 mTLS。點用：TCP 過渡期，喺 server 同 client 嘅 sqlnet.ora 將 EZTLS 加入加密算法清單，保留 AES256 做 fallback：SQLNET.ENCRYPTION_TYPES_SERVER = (EZTLS, AES256)；SQLNET.ENCRYPTION_TYPES_CLIENT = (EZTLS, AES256)。要強制加密就加 SQLNET.ENCRYPTION_SERVER／CLIENT = REQUIRED。TCPS：兩邊 sqlnet.ora 設 EZTLS = TRUE，server 再加 TLS_CLIENT_AUTHENTICATION = OPTIONAL。client 要夠版本：JDBC 23.26.4、OCI-C 19.33／23.26.4、python-oracledb／node-oracledb 26.1.0。",
+      "source": "Oracle Database Security Guide",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/dbseg/configuring-eztls-for-tcp-connections.html",
+      "published": "2026-12-11"
+    },
+    {
+      "id": "sk-mysql-replication-filter-readd-table",
+      "title": "MySQL replication filter：將之前 ignore 嘅表加返入 replication，唔使重建 replica",
+      "summary": "點解：停止 replicate 某張表好易；但之後要加返，淨係 restore dump 唔夠，位置唔夾就會令 replica 出錯，甚至要重建。點用：停止 replicate 某張表：STOP REPLICA; CHANGE REPLICATION FILTER REPLICATE_IGNORE_TABLE = (db.tbl); START REPLICA;。加返嗰張表：① 多線程 replica 先 STOP REPLICA; START REPLICA UNTIL SQL_AFTER_MTS_GAPS; 再 STOP REPLICA，確保位置一致。② 由另一部 replica 用 mydumper --replica-data 只 dump 嗰張表，metadata 檔會記低 primary 嘅 binlog 位置。③ 目標 replica 行 START REPLICA UNTIL SOURCE_LOG_FILE='...', SOURCE_LOG_POS=...;，停喺 dump 嘅位置。④ restore dump，再用 CHANGE REPLICATION FILTER REPLICATE_IGNORE_TABLE = (); 清走 filter，START REPLICA;。最後用 pt-table-checksum 核對。成個過程唔使掂 primary。",
+      "source": "Percona Blog",
+      "url": "https://www.percona.com/blog/a-practical-guide-to-adding-and-updating-mysql-replication-filters/",
+      "published": "2026-12-11"
+    },
+    {
+      "id": "sk-mysql-rewrite-long-or-as-in",
+      "title": "MySQL：長串 OR 改寫做 IN",
+      "summary": "點解：OR 係逐個條件線性比較（O(N)），IN 用 binary search（O(log N)）。OR 列表一長，如果撞爆 range_optimizer_max_mem_size（預設 8MB），優化器會放棄 range access 改做 index scan；Percona 測試入面，由 34,753 個 OR 條件加到 34,754 個，時間由 37 秒變 2,907 秒。點用：將 WHERE id = 1 OR id = 2 OR ... 改成 WHERE id IN (1, 2, ...)。用 EXPLAIN 睇 type 係咪 range；SHOW WARNINGS 如果見到 3170（range_optimizer_max_mem_size exceeded），即係 range optimization 冇做。",
+      "source": "Percona Blog",
+      "url": "https://www.percona.com/blog/why-mysql-or-is-slower-than-in/",
+      "published": "2026-12-11"
     }
   ],
   "politics": [
     {
-      "id": "pol-us-house-passes-cr-344-74",
+      "id": "pol-us-senate-house-cr-vote-friday",
       "region": "美國",
-      "title": "眾議院 344:74 通過臨時撥款至 3 月 19 日",
-      "what": "12/9 眾議院以兩黨票數通過短期撥款，大部分部門撥款延至 2027 年 3 月 19 日，同時全年撥款畀立法機構、軍事建設同退伍軍人事務；參議院仲要喺 12/11 限期前通過自己版本。",
-      "why": "眾院一關過咗，但兩院方案未統一，停擺風險未完全解除；支持者話短期延長最穩陣，批評者話只係將問題推遲。",
-      "hkImpact": "如果最終避過停擺，美國數據發佈同監管程序照常，減少市場波動。",
-      "published": "2026-12-09",
+      "title": "參議院預計今日（周五）表決眾院版臨時撥款，停擺風險下降",
+      "what": "參議院周三晚以 45 比 50 未能推進一個包括撥款、國防授權法案同農業法案嘅大型包裹方案，多數黨領袖 Thune 其後轉為處理眾院 12/9 通過、將撥款延至 2027 年 3 月 19 日嘅短期法案，預計周五表決；撥款限期係周五午夜。",
+      "why": "短期法案冇限制伊朗軍事行動嘅條款，部分民主黨參議員唔滿意，但有參議員表示唔會為咗呢點冒停擺風險；代價係國防授權同農業法案今年內去向未明。",
+      "hkImpact": "如果避過停擺，美國經濟數據同監管程序照常，減少市場短期波動。",
+      "published": "2026-12-10",
       "sources": [
         {
-          "name": "AP",
-          "url": "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b"
+          "name": "USA Today",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/10/senate-vote-government-funding-shutdown/93174824007/"
+        },
+        {
+          "name": "Roll Call",
+          "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill/"
         }
       ]
     },
     {
-      "id": "pol-us-house-chinese-car-ban-2042",
+      "id": "pol-us-house-ndaa-chip-export-controls-stalled",
+      "region": "美國",
+      "title": "眾議院 197 比 224 否決推進國防授權法案，晶片出口管制前景受阻",
+      "what": "12/10 眾議院未能推進包含 MATCH Act、AI Overwatch Act、Chip Security Act 相關條文嘅 2027 財年國防授權法案，呢啲條文會收緊對 AI 晶片、晶片製造設備同遙距使用算力嘅出口管制。",
+      "why": "CNBC 指今屆國會 1 月 3 日結束，時間緊；眾院可以修改後再表決，參院亦可以推自己版本，但兩院版本唔同。支持收緊管制嘅議員以國家安全為理由；但今次程序表決未過，反映兩院同黨內對包裹內容仍有分歧。",
+      "hkImpact": "晶片管制走向會影響亞太（包括香港）取得先進 AI 晶片同雲端算力嘅成本同合規。",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+        }
+      ]
+    },
+    {
+      "id": "pol-trump-extend-china-trade-truce-mofcom",
       "region": "全球",
-      "title": "中美｜眾議院一致通過禁中國汽車至少到 2042 年",
-      "what": "12/9 眾議院以口頭表決通過法案，禁止中國汽車進入美國市場至少到 2042 年；參議院有兩黨議員想快速通過，但共和黨參議員 Rand Paul 反對，本屆國會休會前未必過到。",
-      "why": "支持者以就業同駕駛數據安全為理由；反對聲音關注市場競爭同立法限制貿易嘅先例。",
-      "hkImpact": "中美科技同貿易限制再收緊，香港相關車企供應鏈同轉口貿易要留意。",
-      "published": "2026-12-09",
+      "title": "中美｜特朗普稱會延長對華貿易休戰；商務部警告若美國科技管制成法將反制",
+      "what": "特朗普周四（美東）表示美國會將 1 月 10 日到期嘅對華貿易休戰延長，但冇講延長幾耐，亦冇講北京有冇同意；習特預計下週會面。另外中國商務部周四表示，如果美國堅持將晶片同算力遙距存取等限制寫入國防授權法案，中方會堅決反制。",
+      "why": "一方面白宮釋出維持休戰嘅訊號，另一方面國會推動新管制令北京表明立場；兩邊訊號並存，峰會結果仲未明朗。",
+      "hkImpact": "貿易休戰同科技管制都會影響香港轉口貿易、科技供應鏈同市場情緒。",
+      "published": "2026-12-10",
       "sources": [
         {
-          "name": "Reuters（StreetInsider）",
-          "url": "https://www.streetinsider.com/Reuters/US+House+approves+Chinese+car+ban+bill+but+fate+is+uncertain+in+Senate/27457548.html"
+          "name": "Reuters（Nikkei Asia）",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting"
+        },
+        {
+          "name": "SCMP",
+          "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls"
         }
       ]
     },
     {
-      "id": "pol-china-us-seismologist-secret-trial",
-      "region": "全球",
-      "title": "中美｜Reuters：中國秘密審訊美籍地震學家陳友林",
-      "what": "兩名美國官員同家屬指，被控間諜罪嘅陳友林 10 月已受閉門審訊，結果未定；美方指特朗普今年兩度要求釋放，習特下週會面預計再提。美方考慮如果北京唔回應，會提升對華旅遊警示。",
-      "why": "屬美方消息來源，中方未有公開回應；個案可能成為峰會前嘅摩擦點，影響雙方互信。",
-      "hkImpact": "中美峰會氣氛會影響關稅、晶片管制前景，同港股情緒。",
-      "published": "2026-12-09",
+      "id": "pol-china-cewc-2027-domestic-demand",
+      "region": "中國",
+      "title": "中央經濟工作會議定 2027 年：擴內需、就業優先，適度寬鬆貨幣政策",
+      "what": "會議周三至周四喺北京舉行，習近平發表講話。2027 年要優先擴內需同就業優先，實施更積極有為嘅宏觀政策；財政政策要更積極，貨幣政策要適度寬鬆，可用降準降息等工具；要穩定房地產市場，有序化解地方政府債務風險，並加強監測 AI 對就業嘅影響。",
+      "why": "延續積極財政同寬鬆貨幣方向；但實際力度（例如赤字率、降準幅度）要睇之後公布。",
+      "hkImpact": "內地擴內需同穩樓市有利香港相關消費、金融同人民幣業務；「六張網」包括算力網，同科技投資相關。",
+      "published": "2026-12-10",
       "sources": [
         {
-          "name": "Reuters（CNBC）",
-          "url": "https://www.cnbc.com/2026/12/09/china-us-seismologist-trump-xi-meeting-.html"
+          "name": "China Daily",
+          "url": "https://www.chinadaily.com.cn/a/202612/10/WS6b1acb52e4b03ebf851a17f7.html"
         }
       ]
     },
     {
-      "id": "pol-hk-five-year-plan-steering-committee",
+      "id": "pol-hk-medical-registration-amendment-bill",
       "region": "香港",
-      "title": "特首主持「五年規劃」督導委員會首次會議",
-      "what": "12/9 李家超主持首次會議，決定喺政制及內地事務局下設「香港五年規劃辦公室」，由局長任主任，統籌監察各局落實《香港首個五年規劃（2026–2030）》。",
-      "why": "政府話要加強跨部門統籌同問責；外界會睇規劃目標點量化、進度點公開。",
-      "hkImpact": "未來幾年政策資源分配（包括科技、醫療、北都）會以五年規劃為框架。",
-      "published": "2026-12-09",
+      "title": "立法會三讀通過《2026年醫生註冊修訂條例草案》",
+      "what": "12/10 通過。醫委會委員由 32 人增至 35 人，業外委員比例升至 31%；「初步偵訊委員會」同「研訊小組」改為「醫務調查組」同「醫務審裁團」，由政府委任獨立審裁員主導；當局預計篩查時間中位數由 12 個月減至 6 個月。亦引入處理涉及國安或嚴重刑事罪行醫生嘅機制。",
+      "why": "政府話要提升申訴處理效率、透明度同問責；專業自主同政府委任之間點平衡，外界會繼續關注。",
+      "hkImpact": "直接影響醫療專業規管，包括醫管局醫生嘅註冊同紀律程序。",
+      "published": "2026-12-10",
       "sources": [
         {
-          "name": "政府新聞公報",
-          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900711.htm"
-        }
-      ]
-    },
-    {
-      "id": "pol-hk-legco-fund-family-office-tax",
-      "region": "香港",
-      "title": "立法會通過基金、家族辦公室、附帶權益稅務優惠修訂",
-      "what": "12/9 立法會通過《稅務（修訂）（基金、家族投資控權工具及附帶權益的優惠稅制）條例草案》，擴大「基金」定義同合資格投資範圍等，由 2025/26 課稅年度起生效。",
-      "why": "政府話有助吸引基金同家辦落戶；亦有聲音關注稅務優惠對稅基嘅影響。",
-      "hkImpact": "鞏固香港資產管理中心定位，帶動金融、法律、會計相關職位。",
-      "published": "2026-12-09",
-      "sources": [
-        {
-          "name": "政府新聞公報",
-          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm"
+          "name": "港台",
+          "url": "https://newsprd.rthk.hk/rthk/ch/component/k2/1880992-20261210.htm"
         }
       ]
     }
@@ -195,25 +219,25 @@
   "boc": {
     "hk": [
       {
-        "id": "boc-phishing-site-warning",
-        "title": "中銀香港警告欺詐網站偽冒網銀登入，金管局 12/9 再提醒",
-        "what": "中銀香港 12/8 發聲明，指有欺詐網站偽冒該行，設客戶聲明、個人資料同網上銀行登入頁，企圖騙取姓名、身份證號碼、出生日期、電話、網銀用戶名同密碼；已向金管局同警方匯報。金管局 12/9 喺騙案通知再提醒公眾。",
-        "why": "偽冒網銀係本港主要詐騙手法之一；客戶應只經 bochk.com 或官方 App 登入，已輸入資料可致電該行熱線 3988 2388。",
-        "hkImpact": "提醒市民同企業加強防騙；銀行業持續加強反詐措施。",
-        "published": "2026-12-09",
+        "id": "boc-prime-rate-up-5-125",
+        "title": "中銀香港下周一（12/14）起上調港元最優惠利率 0.125 厘至 5.125 厘",
+        "what": "中銀香港 12/10 公布，12 月 14 日起港元最優惠利率由年利率 5 厘調至 5.125 厘；個人客戶港元活期儲蓄存款利率由 0.001 厘調至 0.125 厘（每日結餘 5,000 港元以下為 0%）。金管局同日將基本利率上調至 4.5%，跟隨美國聯儲局 12/9 加息 0.25 厘；港台報道，滙豐、中銀、渣打三間發鈔行都已加 P。",
+        "why": "係中銀香港官方新聞稿；最優惠利率影響按揭同部分貸款利率。",
+        "hkImpact": "供樓人士同借款人利息成本上升；儲蓄利率同步上調，對存戶略為有利。",
+        "published": "2026-12-10",
         "sources": [
           {
-            "name": "中銀香港聲明",
-            "url": "https://www.bochk.com/dam/bochk/desktop/top/aboutus/notice/2026/20261208_Statement_EN.pdf"
+            "name": "中銀香港新聞稿",
+            "url": "https://www.bochk.com/dam/bochk/desktop/top/aboutus/pressrelease2/2026/261210087_Press_Release_TC.pdf"
           },
           {
-            "name": "政府新聞公報（金管局）",
-            "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900592.htm"
+            "name": "政府新聞網",
+            "url": "https://www.news.gov.hk/eng/2026/12/20261210/20261210_112924_821.html"
           }
         ]
       }
     ],
     "apac": [],
-    "apacNote": "今日冇重要更新（馬來西亞 1,200 億人民幣融資承諾已喺 12/9 報過）"
+    "apacNote": "今日冇重要更新（馬來西亞 1,200 億人民幣融資承諾已喺 12/9 報過；越南財政部同中銀香港會面係 12/3 舊聞）"
   }
 }
