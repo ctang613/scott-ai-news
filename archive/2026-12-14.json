@@ -1,0 +1,221 @@
+{
+  "edition": "2026-12-14",
+  "asOf": "2026-12-14",
+  "updatedAt": "2026-12-14T07:12:54+08:00",
+  "title": "香港 AI 日報",
+  "weekday": "一",
+  "intro": "今日重點：香港政府要求各部門建立「加密資產清單」準備過渡後量子密碼學、香港防癌會調查指約四成癌症患者及照顧者曾參考 AI 資訊改變治療方案、據報 Google 暫停與 Mercor 合作、前 Anthropic／OpenAI 安全員工推動加州限制 AI 自我改進法案、澳洲總理見 Anthropic CEO 談用 AI 抵禦網絡攻擊；技術 Hibernate 6 升 7 PostgreSQL exception 改動、RLS (SELECT ...) 寫法、replication-manager 4.0.2／4.0.3、OpenShift OLMv0 角色聚合漏洞、LAMT SQL 等價論文；技能 Oracle／MySQL：19c 後量子加密 provider、用 binlog 救返冇 WHERE 嘅 UPDATE、row-lock 爭用分類、慢查詢檢查次序；政治中美｜習近平抵邁阿密出席 G20、據報中美 AI 對話停滯、美國貿易代表談穩定對華關係、路易斯安那補選、香港預算案公眾諮詢；中銀香港：香港區同亞太分區今日冇重要更新。",
+  "mustKnow": [
+    {
+      "id": "mk-hk-crypto-asset-inventory-post-quantum",
+      "title": "香港政府要求各政策局及部門建立「加密資產清單」，並開始準備過渡至後量子密碼學",
+      "summary": "創新科技及工業局局長孫東 12/13 喺電台節目表示，政府已要求各政策局和部門為各自系統逐步建立「加密資產清單」，盤點目前系統所用嘅加密技術依賴關係，並已開始考慮分階段有序將系統過渡至「後量子密碼學」；日後新成立嘅「前沿科技專組」會籌備相關部署，政府亦會考慮就抗量子保安開展專項研究。孫東又指「社區AI保安掃描計劃」截至 12/12 已接獲約 600 間企業申請；香港互聯網註冊管理有限公司未來一兩星期會推出新計劃，偵測到黑客已鎖定目標時及早通知相關企業。政府系統開始盤點加密依賴，係後量子遷移嘅第一步；金融、醫療等處理長期敏感數據嘅機構，之後好可能要跟住做同類盤點。掃描計劃申請由 12/10 嘅超過 500 宗增至約 600 間。",
+      "source": "港台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881318-20261213.htm",
+      "published": "2026-12-13"
+    },
+    {
+      "id": "mk-hk-cancer-fund-ai-consultation-survey",
+      "title": "香港防癌會調查：約四成癌症患者及照顧者曾參考 AI 資訊改變治療方案",
+      "summary": "香港防癌會 10/27 至 11/19 訪問 108 名癌症患者及照顧者，係本港首項針對呢個群體用 AI 查癌症資訊嘅調查，《香港經濟日報》12/13 報道。受訪者每月平均用 AI 問診 11 次；約四成曾直接參考 AI 資訊改變治療方案；41% 曾按 AI 建議延遲開展治療、改變方案或用另類療法；5% 表示未諮詢醫護就完全跟 AI 建議，其後出現病情惡化、延誤診治或用藥劑量不當等情況；88% 唔會每次查證 AI 建議。防癌會另請 9 名臨床腫瘤科醫生評核 3 款常用 AI 聊天機械人：63% 認為回覆有問題，67% 認為答覆可能導致過度治療。樣本細，屬初步調查。病人已經用 AI 做治療決定，但核實習慣不足；醫療機構同 AI 健康工具都要處理「AI 建議點樣同臨床判斷配合」，同埋提醒病人唔好上載可識別身份嘅病歷。",
+      "source": "香港經濟日報",
+      "url": "https://news.hket.com/article/4240331/AI%E5%95%8F%E8%A8%BA%EF%BD%9C%E5%9B%9B%E6%88%90%E7%99%8C%E7%97%87%E6%82%A3%E8%80%85%E5%8F%8A%E7%85%A7%E9%A1%A7%E8%80%85%E5%8F%83%E8%80%83AI%E8%B3%87%E8%A8%8A%E6%94%B9%E8%AE%8A%E6%B2%BB%E7%99%82",
+      "published": "2026-12-13"
+    },
+    {
+      "id": "mk-google-paused-mercor-distillation",
+      "title": "據報 Google 暫停與數據標註公司 Mercor 合作；Mercor 否認協助中國公司蒸餾美國模型",
+      "summary": "TechCrunch 12/12 引述《福布斯》，Google 作為 Mercor 最大客戶之一，已暫停同呢間 AI 訓練及評估數據公司嘅合作；消息人士話決定同 Mercor 喺中國嘅業務無關。事件起因係競爭對手 Micro1 發文，指中國 AI 公司透過蒸餾美國模型、向同一批美國供應商購買專家後訓練數據追趕；其後有匿名帳戶聲稱係 Mercor 員工，指控公司容許中國公司蒸餾。Mercor CEO Brendan Foody 否認，話公司嚴禁蒸餾，對華銷售佔收入少於 1%；Mercor 其後向《經濟學人》表示正逐步結束中國業務。Google 拒絕評論。訓練數據供應鏈成為中美 AI 競爭同客戶風險嘅新焦點；企業採購 AI 數據服務時，供應商嘅客戶同數據來源會被更仔細審查。屬匿名消息，各方說法未有定論。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published": "2026-12-12"
+    },
+    {
+      "id": "mk-ex-safety-staff-encode-california-sb27",
+      "title": "前 Anthropic、OpenAI 安全員工加入倡議組織 Encode，推動加州限制 AI 自我改進嘅法案",
+      "summary": "TechCrunch 12/12 報道，前 Anthropic 安全員工 Gavin Weinberg 辭職後加入倡議負責任 AI 發展嘅非牟利組織 Encode；前 OpenAI 安全員工 Jasmine Wang 亦已加入，兩人會就 AI 政策嘅技術層面提供意見。Encode 正共同推動加州 SB 27（Keeping Human Control of AI Act），法案容許州政府逐步強制放慢前沿 AI 發展，例如限制用於前沿研發（包括遞歸自我改進）嘅算力，並要求開發者喺最後一次更改前沿模型權重後等待一段時間，先可以用該模型推進前沿研發；等待期長短仍在商議。Weinberg 稱 Anthropic「明確、有意地競逐遞歸自我改進」。實驗室內部安全人員轉向外求立法，反映「靠企業自律」同「用法律限制發展速度」之間嘅爭論升溫；如果 SB 27 推進，會影響前沿實驗室嘅研發節奏。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "published": "2026-12-12"
+    },
+    {
+      "id": "mk-albanese-amodei-g20-ai-cyber-defence",
+      "title": "澳洲總理阿爾巴尼斯喺 G20 場邊見 Anthropic CEO Amodei，指要用 AI 抵禦 AI 主導嘅網絡攻擊",
+      "summary": "SBS 12/14 報道，澳洲總理阿爾巴尼斯喺邁阿密 G20 峰會前，同 Anthropic CEO Dario Amodei 會面，強調「人類保持控制」好重要；其後喺有多個美國業界領袖出席嘅商界圓桌會議表示，澳洲過去一周發生一系列網絡攻擊，令人焦慮，但「我們將需要用 AI 去抵禦其中一些問題」，唔可以選擇退縮，而係要考慮點樣有適當控制。Amodei 表示 Anthropic 期望同澳洲合作網絡防禦，包括 AI agent 嘅安全同抵禦對手，以及 AI 監管。阿爾巴尼斯之後亦會同 OpenAI CEO 會談。政府層面開始將 AI 同時視為網攻來源同防禦工具；「用 AI 防 AI」同時要求保留人為控制，會影響各國網絡安全政策方向。",
+      "source": "SBS",
+      "url": "https://www.sbs.com.au/news/article/anthony-albanese-dario-amodei-anthropic-ai-cyber-attacks-g20-miami/2b992zbvu",
+      "published": "2026-12-14"
+    }
+  ],
+  "tech": [
+    {
+      "id": "tech-hibernate-6-to-7-postgresql-exceptions",
+      "title": "Hibernate 6 升 7：34 個 PostgreSQL 錯誤入面有 10 個換咗 exception class，retry 邏輯會靜靜雞變",
+      "summary": "Now-Next 12/14 文章，喺 PostgreSQL 17.11／18.6 上比較 Hibernate 6.6.59 同 7.4.14（pgJDBC 42.7.14）。deadlock（40P01）、serialization failure（40001）同 hot standby 衝突由 OptimisticLockException 變 PessimisticLockException；所有 42501（permission denied、RLS 拒寫等）由 SQLGrammarException 變新嘅 AuthException；statement timeout（57014）由 QueryTimeoutException 變 PersistenceException。SQLSTATE 全部冇變。經 Spring JPA 翻譯，42501 會由 InvalidDataAccessResourceUsageException 變 JpaSystemException。log 格式亦變：7.4 改用 HHH000247、改咗 logger 名，而且全部係 WARN，靠「SQL Error:」或 ERROR level 做嘅 log alert 升級後會唔再響。按 exception class 決定重試嘅程式，升級後唔會 compile 錯，但 deadlock 可能唔再被重試。升級 Hibernate 7／Spring 前，要逐個 check catch 同 log alert。",
+      "source": "Now-Next",
+      "url": "https://now-next.nl/en/insights/hibernate-6-to-7-postgresql-exceptions-changed/",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "tech-rls-select-subquery-initplan",
+      "title": "RLS policy 入面嘅 (SELECT ...)：冇 index 先有用，有 index 反而會令 planner 睇唔到 tenant 大細",
+      "summary": "boringSQL 12/13 文章，喺 PostgreSQL 19.0 用 100 萬行、1,000 個 tenant（其中一個大 tenant 佔 60 萬行）測試。Supabase 同 Neon 文件都建議將 auth.uid()／current_setting() 包入 (SELECT ...)，令佢變 InitPlan，每句只行一次。冇 tenant_id index 而行 seq scan 時，實測由 75.5 ms 跌到 24.2 ms。但 tenant_id 已經喺 index 入面時，search key 本身每個 scan 只計一次，包唔包都係 0.014 ms；而且 InitPlan 令 planner 攞唔到 MCV，估行數一律變 333，大 tenant 實際有 199,999 行，join 由 Hash Join 變 Nested Loop，buffer 讀取多咗約 18 倍。文章亦指出，好多「包咗之後快幾千倍」嘅個案，真正原因係 helper function 冇標 STABLE（預設 VOLATILE），令 tenant_id 跌入 Filter；幫 function 加 STABLE 就解決到，同時保留 MCV 估算。多租戶 RLS 好易照抄呢個寫法。應該用 EXPLAIN 睇 tenant_id 係咪喺 Index Cond，同埋 helper function 有冇標 STABLE，唔好一律加 (SELECT ...)。",
+      "source": "boringSQL",
+      "url": "https://boringsql.com/posts/auth-uid-cargo-cult/",
+      "published": "2026-12-13"
+    },
+    {
+      "id": "tech-replication-manager-402-403",
+      "title": "replication-manager 4.0.2／4.0.3：API 補返 cluster 權限檢查；SSH 主機唔應答會令監控停晒",
+      "summary": "Signal18 嘅 replication-manager（管 MySQL／MariaDB 同 PostgreSQL replication 同 failover）。12/12 出 4.0.2（3.1 線係 3.1.54）安全版：部分 cluster API route（topology、server、proxy、app 讀取、certificates、settings reload 等）之前冇檢查 cluster ACL，而家冇該 cluster 授權嘅用戶會收到 HTTP 403。12/13 出 4.0.3（3.1.55）：on-premise 監控嘅 SSH reachability check 以前會無限等一部接受連線但唔回應嘅主機，令 monitoring tick 停咗，之後乜都唔再監控；而家所有 SSH 連線都有 timeout。另外 restic snapshot 列表超過 64 KB 會令 archive 工作永久卡住，都修咗。用緊 replication-manager 嘅話，4.0.2 之後跨 cluster 讀取要補授權，升級前要檢查 API user 同 token。4.0.3 修嘅監控停頓屬靜默故障，值得盡快升。注意升級後 commercial plugin 要有該 instance 嘅 Cloud18 licence 先會啟動。",
+      "source": "Signal18 GitHub releases",
+      "url": "https://github.com/signal18/replication-manager/releases/tag/v4.0.2",
+      "published": "2026-12-12"
+    },
+    {
+      "id": "tech-openshift-olmv0-eso-cluster-admin",
+      "title": "OpenShift OLMv0 角色聚合漏洞（CVE-2026-133354），External Secrets Operator 可被升級到 cluster-admin（CVE-2026-130877）",
+      "summary": "Red Hat 12/9 發布、12/12 更新安全公告 RHSB-2026-022，評級 Important。OLMv0 會為 operator 擁有嘅 CRD 產生 ClusterRole，再經 RBAC aggregation 併入內建 admin／edit role，而且唔分 cluster admin 同只喺自己 namespace 有 edit／admin 嘅 tenant。tenant 因此可以建立本來無權碰嘅 operator CR。ESO 呢條路徑（CVE-2026-130877，CVSS 9.9）：有權管理 secret 資源嘅已登入用戶，可以設定 provider，令 controller 將自己掛載嘅 service account token 送到攻擊者控制嘅地方，從而攞到 cluster-admin。只經 OLMv1 安裝嘅 operator 唔受影響。ESO 常用嚟將資料庫密碼同步入 cluster。多租戶 OpenShift 要對照公告嘅 operator 清單，睇自己裝咗邊啲經 OLMv0 安裝嘅 operator，再跟對應 KCS 做緩解。",
+      "source": "Red Hat Security",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "tech-arxiv-lamt-sql-equivalence",
+      "title": "arXiv 2612.13742 LAMT：用 mutation score 評估跨資料庫遷移後 SQL 係咪等價",
+      "summary": "12/10 喺 arXiv cs.DB 列出（首次提交 8/25），LMPL 2026 論文。跨 dialect 翻譯 SQL 時，細微語義差異可以令結果錯而冇報錯；形式驗證處理唔晒各 dialect 功能，differential testing 全部通過亦冇信心指標。LAMT 用兩個 LLM 互相對抗：一個生成測試數據，目標係揭穿 query mutant 嘅行為差異；另一個生成盡量避過現有測試嘅 mutant。之後將 mutation score 校準成信心門檻，估計漏檢唔等價 query 嘅風險。喺 1,035 對、三種 dialect 組合上，query-aware 生成測試表令平均 false negative rate 由 58.3% 跌到 20.0%。作者亦承認估算同真實 FNR 仍有差距，較弱嘅模型尤其明顯。Oracle／Sybase 轉 PostgreSQL 之類遷移，最怕 SQL 改寫後結果靜靜雞唔同。呢篇提供一個量化「測試夠唔夠」嘅方法，可以參考，但未係可以直接上生產嘅工具。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.13742",
+      "published": "2026-12-10"
+    }
+  ],
+  "skills": [
+    {
+      "id": "sk-oracle-19c-pqc-crypto-provider",
+      "title": "Oracle 19c 後量子加密（PQC）：先轉 next-generation cryptographic provider",
+      "summary": "點解：NSA 12/2 叫加快轉 PQC。攻擊者可以而家截低加密流量，將來先解密（harvest now, decrypt later）。19c 由 RU 19.32 起有新嘅 cryptographic provider，支援 TLS 1.3 同 ML-KEM 後量子金鑰交換；但打完 19.32／19.33 之後預設仍然係 legacy provider，唔轉就用唔到。26ai 一開始已經支援 TLS 1.3 同 ML-KEM。點用：① 19c 先確認 RU ≥ 19.32。轉之前先盤點舊 client。以 Oracle 軟件擁有者喺 ORACLE_HOME 行切換指令，之後先重啟 DB 同 listener，改動先會生效。19.33 或之後用：python $ORACLE_HOME/bin/crypto_provider.py next-generation。19.32 工具名唔同，要用：python $ORACLE_HOME/bin/set_crypto_provider.py next-generation。RAC 要喺每個 node 嘅 DB home 同 GI home 都做。② 核對：19.33 或之後用 python \"$ORACLE_HOME/bin/crypto_provider.py\" status；19.32 用 set_crypto_provider.py status。③ 後量子金鑰交換只可以配 TLS 1.3。sqlnet.ora／listener.ora 可以設 TLS_KEY_EXCHANGE_GROUPS=(hybrid,ml-kem)，先用 hybrid 過渡。④ 轉之前要知：新 provider 唔再支援 TLS 1.0／1.1、DES、RC4；NNE 只支援 AES，非 FIPS 模式另外仲可以用 3DES168。舊 client 用緊 TLS 1.0／1.1 會連唔到，要先盤點。呢次切換係全 instance 一次過，唔可以逐步轉。",
+      "source": "Oracle Database Security Guide",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/dbseg/switching-crypto-providers.html",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "sk-mysql-undo-update-without-where-binlog",
+      "title": "MySQL：UPDATE 冇 WHERE 而且已經 commit，可以用 binlog 救返，唔使還原昨晚備份",
+      "summary": "點解：commit 咗之後 ROLLBACK 冇用；還原昨晚備份會冇晒今日寫入嘅資料。如果 binlog_format=ROW 同 binlog_row_image=FULL，binlog 會同時記低每行改之前同改之後嘅值。DBTrail 12/11 測試：80 萬行，用 binlog 手動還原 82 秒、冇一行錯；還原昨晚備份雖然快，但有 2,500 行錯。點用：① 記低出事時間。SHOW BINARY LOGS; 睇 log 仲喺唔喺度；SELECT @@binlog_format, @@binlog_row_image; 要係 ROW 同 FULL。唔好用備份蓋過 live 表。② mysqlbinlog --start-position=<出事位置> -v --base64-output=decode-rows <binlog 檔> > mistake.txt ③ UPDATE 事件入面，### WHERE 下面係改之前嘅值，### SET 下面係改之後嘅值。欄位用 @1、@2… 編號，要先對返表結構，加減過欄位編號會變。④ 寫 script 將 WHERE 部分轉做還原 UPDATE，只改錯咗嗰欄，再 mysql < undo.sql。⑤ script 唔識分表，亦唔會喺出事範圍完結時停，繁忙 server 要先將文字剪到只剩出事嗰段。--stop-position 如果已經去咗下一個 binlog 檔，會攞唔到嘢。⑥ RDS 冇檔案權限，要用 mysqlbinlog --read-from-remote-server，而且要預先設 binlog retention hours，否則 log 好快被刪。⑦ 出事之後如果有人改過同一欄，寫返舊值會蓋甩嗰啲改動，要先檢查。",
+      "source": "DBTrail Blog",
+      "url": "https://blog.dbtrail.com/mysql-undo-update-without-where/",
+      "published": "2026-12-11"
+    },
+    {
+      "id": "sk-mysql-84-row-lock-contention",
+      "title": "MySQL 8.4 row-lock 等耐：先分清楚係邊種鎖爭用",
+      "summary": "點解：大量 session 一齊等鎖，個 DB 會好似慢晒，但其實係鎖爭用。hot row、gap lock、長交易、冇 index 嘅 UPDATE／DELETE，處理方法各唔同。點用：① 先用 SELECT wait_started, wait_age, locked_table, waiting_pid, waiting_query, blocking_pid, blocking_query, sql_kill_blocking_connection FROM sys.innodb_lock_waits ORDER BY wait_age_secs DESC; 搵邊個 session 阻住邊個。② 再用 performance_schema.data_lock_waits 連 information_schema.innodb_trx 同 performance_schema.data_locks，睇鎖模式同 LOCK_DATA（爭緊邊一行）。③ 分類處理：hot row（例如搶購扣同一個庫存）可以將計數拆做幾行分散更新；gap lock 可以喺 session 層試 SET SESSION transaction_isolation = 'READ-COMMITTED'; 或者收窄 range；長交易要縮短交易範圍，唔好喺交易入面等外部 API；UPDATE／DELETE 冇用到 index 就要加 index。④ 一次過 DELETE 幾百萬行會累積大量 lock structure，可能食爆 lock memory，亦會令 replica lag。要分批刪。⑤ 所有改動先喺 staging 試。",
+      "source": "ushastry.blogspot.com",
+      "url": "https://ushastry.blogspot.com/2026/12/diagnosing-mysql-at-scale-part-4-row.html",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "sk-mysql-84-slow-checklist",
+      "title": "MySQL 8.4 慢：按次序做七項檢查",
+      "summary": "點解：「個 DB 慢」有幾個常見原因，每個要用唔同方法修。metadata lock 排隊，加大 buffer pool 都冇用。點用：① 先睇而家有冇嘢被阻住：SHOW PROCESSLIST、sys.schema_table_lock_waits、sys.innodb_lock_waits、information_schema.INNODB_TRX。digest 統計要等 statement 完成先會計，所以被阻住緊嘅 query 未會出現。② 睇時間花喺邊：performance_schema.events_statements_summary_by_digest 或 sys.statement_analysis，按總時間 SUM_TIMER_WAIT 排，唔好按平均時間。比較 SUM_ROWS_EXAMINED 同 SUM_ROWS_SENT，比例差好遠多數係 index 問題。時間單位係皮秒，除以 10^12 就係秒。production 唔好 TRUNCATE digest 表，改為隔幾分鐘影兩次 snapshot 比較。③ 用 EXPLAIN ANALYZE 睇嗰條 query 嘅執行計劃。④ 之後先睇設定：buffer pool（Innodb_buffer_pool_reads）、sort 有冇寫落碟（Sort_merge_passes）、長交易拖住 purge（history list length）、連線數（Threads_connected、錯誤 1040）。",
+      "source": "Oreon IT",
+      "url": "https://www.oreonit.com/how-to-investigate-slow-mysql-database/",
+      "published": "2026-12-14"
+    }
+  ],
+  "politics": [
+    {
+      "id": "pol-xi-arrives-miami-g20-trump-meeting",
+      "region": "全球",
+      "title": "中美｜習近平抵邁阿密出席 G20，將同特朗普舉行今年第四次會面",
+      "what": "習近平 12/13（美國東岸時間周日上午）乘專機抵達邁阿密，應特朗普邀請出席 G20 峰會，會留美至周三。隨行包括蔡奇、外長王毅、副總理何立峰。中國駐美大使謝鋒話，今次係習近平今年第四次同特朗普會面，會為中美「建設性戰略穩定關係」增添動力。SCMP 指今次冇 9 月嗰次特朗普親自到停機坪迎接。",
+      "why": "白宮此前已降低期望，話唔預期今次會面有公告；會面能否穩定脆弱嘅貿易休戰，仍要睇結果。",
+      "hkImpact": "中美關係走向影響香港轉口貿易、金融市場情緒同跨境業務。",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881378-20261214.htm"
+        },
+        {
+          "name": "SCMP",
+          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+        }
+      ]
+    },
+    {
+      "id": "pol-us-china-ai-dialogue-impasse",
+      "region": "全球",
+      "title": "中美｜據報中美 AI 對話陷入停滯，原定峰會期間舉行嘅正式 AI 對話受阻",
+      "what": "港台 12/14 引述英國《金融時報》：華盛頓同北京 9 月同意建立雙邊溝通渠道應對 AI 相關事件，但原定上月深圳 APEC 前舉行嘅籌備會談最終冇舉行；美國 11 月公布限制中國遠程使用先進晶片嘅新規定（據報事先冇知會中方），加上 Nvidia CEO 黃仁勳相關爭議，令對話受阻。兩國政府未公開評論。",
+      "why": "AI 同先進晶片係中美戰略競爭核心。美方以國家安全同防止晶片轉運為由收緊管制；報道指北京質疑繼續對話是否有意義。報道屬消息人士說法。",
+      "hkImpact": "晶片遠程使用限制涉及海外數據中心，影響亞洲（包括香港）算力供應同合規；AI 對話停滯亦增加科技政策不確定性。",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881382-20261214.htm"
+        },
+        {
+          "name": "Anadolu",
+          "url": "https://www.aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563"
+        }
+      ]
+    },
+    {
+      "id": "pol-ustr-greer-stable-china-relations-national-security",
+      "region": "全球",
+      "title": "中美｜美國貿易代表格里爾：尋求穩定對華關係，但不會犧牲國家安全",
+      "what": "格里爾 12/14 前接受美國傳媒訪問，話特朗普對華強硬令美中貿易逆差由 4,000 億美元縮減大約一半；又話兩國必須保持良好關係，可以喺農產品等非敏感商品貿易搵合作空間，同時避開較敏感嘅出口商品同對抗性競爭領域。佢淡化北京揚言反制美國晶片管制，強調唔會為穩定關係犧牲國家安全。",
+      "why": "美方峰會前釋放「穩定但有底線」訊號，同中方強調落實元首共識、保持經貿穩定嘅說法並行；敏感科技管制仍係分歧點。",
+      "hkImpact": "非敏感貿易合作空間若擴大，對香港轉口及服務貿易有利；晶片等敏感領域限制則繼續影響科技供應鏈。",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881385-20261214.htm"
+        }
+      ]
+    },
+    {
+      "id": "pol-us-louisiana-special-elections-house-seats",
+      "region": "美國",
+      "title": "路易斯安那兩場補選後，共和黨贏中期選舉最後兩個眾議院席位",
+      "what": "BBC 引述 CBS，共和黨周六（12/12）贏路易斯安那兩場眾議院補選，Gabe Firment 同 Blake Miguez 當選。民主黨早已取得眾議院控制權，結果確定後議席為民主黨 260、共和黨 175。BBC 指民主黨今次係 1992 年以來最大嘅眾議院多數優勢。",
+      "why": "補選確定最終議席分配，冇改變民主黨控制眾議院嘅結果；新國會 1 月 3 日開始，立法議程包括撥款到期前嘅安排會受多數黨主導。",
+      "hkImpact": "美國國會權力格局影響對華貿易、科技管制等立法走向，間接影響香港。",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
+        }
+      ]
+    },
+    {
+      "id": "pol-hk-budget-2027-28-consultation-ai-smes",
+      "region": "香港",
+      "title": "2027-28 年度財政預算案展開公眾諮詢，陳茂波：協助更多中小企用好 AI",
+      "what": "政府 12/13 開始就新年度財政預算案諮詢公眾。財政司司長陳茂波以「創新，令日常生活變得更好」為主題，表示要考慮點樣令更多中小企接觸並用好 AI 及數碼工具，並加強對在職人士及青年嘅技能支援；又指預算案會為香港首個五年規劃同 2026 年施政報告嘅政策措施提供相應財政資源。SCMP 形容呢份係本屆政府最後一份預算案。",
+      "why": "預算案將創新科技同 AI 普及列為諮詢重點，並同五年規劃掛鈎；實際撥款要等預算案公布。",
+      "hkImpact": "直接關係中小企 AI 資助、技能培訓同公共開支分配。",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "政府新聞網",
+          "url": "https://www.news.gov.hk/eng/2026/12/20261213/20261213_120755_057.html"
+        },
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881339-20261213.htm"
+        }
+      ]
+    }
+  ],
+  "boc": {
+    "hk": [],
+    "apac": [],
+    "hkNote": "今日冇重要更新（中銀香港新聞稿最新一則仍係 12/11「轉數快 x 銀聯二維碼支付」，12/12 已報，服務今日 12/14 推出；港元最優惠利率上調今日生效，12/11 已報；聯交所公告最新係 12/4 月報表）",
+    "apacNote": "今日冇重要更新（菲律賓 Globe 貸款 12/12 已報；馬來西亞 1,200 億人民幣融資承諾 12/9 已報）"
+  }
+}
