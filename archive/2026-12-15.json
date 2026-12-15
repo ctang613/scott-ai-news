@@ -1,0 +1,225 @@
+{
+  "edition": "2026-12-15",
+  "asOf": "2026-12-15",
+  "updatedAt": "2026-12-15T07:19:32+08:00",
+  "title": "香港 AI 日報",
+  "weekday": "二",
+  "intro": "今日重點：立法會委員會同意將開設「人工智能專員」編制建議提交人事編制小組委員會、Apple 隨 27.3 推出支援繁體中文嘅 Siri AI、OpenAI 推出語音操控電腦嘅 Skydive、英國 CMA 要求 Meta 容許競爭對手 AI agent 繼續喺 WhatsApp 運作、Perplexity 以 350 億美元估值完成融資；技術 Patroni 4.1.6／4.0.12、PostgreSQL 19 EXPLAIN (IO)、check_pgbackrest 2.5、Grafana Alloy 1.23.0、ReFlex 驗證 Rust 分散式系統；技能 Oracle／MySQL：ODA 升 GI 19.33 舊 Grid home 自動刪、Percona 8.0.46-41 audit log 權限、replica lag 同冇 primary key、RHEL TuneD oracle profile 改 shm、只停一個 PDB 嘅 Resource Manager；政治中美｜美國新增量子及半導體出口管制、特朗普談美國原油到中國煉製、習近平 G20 講話、白宮就 Lisa Cook 閉門聽證、立法會財委會批准 51 個項目；中銀香港：香港區同亞太分區今日冇重要更新。",
+  "mustKnow": [
+    {
+      "id": "mk-hk-ai-commissioner-establishment",
+      "title": "立法會資訊科技及廣播事務委員會同意將開設「人工智能專員」及「前沿科技專組組長」嘅編制建議，提交人事編制小組委員會審議",
+      "summary": "創新科技及工業局 12/14 向立法會資訊科技及廣播事務委員會介紹編制建議：將數字政策辦公室一個首長級薪級第3點常額職位，升格為首長級薪級第4點嘅「人工智能專員」常額職位，領導新成立嘅「AI協調辦公室」，統籌「AI+」產業轉型、政府及公共服務應用 AI、算力及數據基礎設施、AI 人才培訓同風險治理，並接掌數據治理科；另喺創新科技署開設為期三年嘅「前沿科技專組組長」有時限非公務員職位。政府指兩項建議以刪除職位抵銷，唔會增加整體公務員編制。有議員關注專員要兼顧 1823 等日常事務；孫東回應專員既要做戰略部署，亦要統籌繁瑣工作，並透露當局已開始開發人工智能體，以應付 24 小時網絡攻擊。有線新聞報道委員會已同意將建議提交人事編制小組委員會。香港首次設專責高層統籌跨部門 AI 政策，涵蓋產業、政府應用、數據治理同風險治理；之後仲要人事編制小組委員會同財委會審批。",
+      "source": "政府新聞公報",
+      "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400463.htm",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "mk-apple-siri-ai-traditional-chinese",
+      "title": "Apple 隨 27.3 更新推出支援繁體中文嘅 Siri AI；Siri Recap 同 Live Rewind 延遲公開推出",
+      "summary": "Apple 香港新聞稿指，隨 27.3 軟件更新，Siri AI 新增支援繁體中文、挪威文、土耳其文同越南文。新版 Siri 理解個人情境，可以跨 app 完成操作，具備螢幕感知；另有專屬《Siri》app，「視覺智能」擴展至 iPad、Mac 同 Apple Vision Pro。模型由 Apple 與 Google 合作度身訂造，運用 Gemini 系列模型背後技術，可喺裝置端或「私密雲端計算」運行。TechCrunch 報道，可錄製同轉錄即時對話嘅 Siri Recap 同 Live Rewind 暫唔隨今次更新推出；Apple 表示會繼續優化並處理用戶同外界意見，兩項功能會留喺開發者同公開 beta。香港用戶可以直接用繁體中文用新版 Siri；錄音類功能延遲，反映 Apple 對「AI 記錄對話」涉及嘅私隱同體驗仍審慎。",
+      "source": "Apple",
+      "url": "https://www.apple.com/hk/newsroom/2026/12/siri-ai-is-available-today/",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "mk-openai-skydive-voice-computer-use",
+      "title": "OpenAI 推出 Skydive：喺桌面版 ChatGPT 用語音操控電腦，官方稱比現有語音功能快 17 倍",
+      "summary": "TechCrunch 12/14 報道，OpenAI 推出 Skydive，係桌面版 ChatGPT app 入面嘅功能，用戶用講嘢指揮模型操作電腦。OpenAI 稱佢比現有 Voice 功能快 17 倍；「最快」模式下每分鐘可以點擊 300 次。Skydive 開放畀 Pro 用戶，但用量大：每月 100 美元方案每星期可用約 5 小時，每月 500 美元方案約 25 小時。OpenAI 亦為即時互動開發新安全機制：先用 probe 檢查模型內部狀態，標示可能有問題嘅行為，再交第二個推理系統覆核。OpenAI 同時展示 Skydive 協助手部活動受限人士用語音剪片。語音加電腦操作結合，令 AI agent 由「打字落指令」走向即時操控；但成本高，而且模型可以代用戶執行動作（例如付款），即時安全檢查會成為關鍵。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "mk-uk-cma-meta-whatsapp-rival-agents",
+      "title": "英國競爭及市場管理局發出臨時命令，要求 Meta 容許競爭對手嘅 AI agent 繼續喺 WhatsApp 運作",
+      "summary": "Reuters 12/14 報道，英國競爭及市場管理局（CMA）發出臨時命令，要求 Meta 容許競爭對手嘅 AI agent 繼續喺 WhatsApp 運作。CMA 12/9 展開調查，審視 Meta 有冇喺 WhatsApp 偏袒自己嘅 AI 工具，並表示要緊急行動，防止競爭對手嘅 agent 被移走。臨時措施會維持到調查結束，唔代表調查結果。如無合理理由唔遵守，CMA 可以罰款最多全球營業額 5%，或每日最多每日營業額 5%，或兩者並用。個案屬 CMA 較大規模 AI agent 工作計劃一部分。監管機構開始介入「平台會唔會封殺第三方 AI agent」嘅問題；WhatsApp 係香港常用通訊工具，結果可能影響 AI agent 可以喺邊度運作。",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-5085768",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "mk-perplexity-35b-valuation-nvidia",
+      "title": "Perplexity CEO 稱公司以 350 億美元估值完成新一輪融資，Nvidia 大力參與",
+      "summary": "TechCrunch 12/14 報道，Perplexity CEO Aravind Srinivas 周一喺 LinkedIn 發文，指公司最近以 350 億美元估值完成融資，Nvidia「大力支持」，但冇公布融資金額。Perplexity 上一次融資係 2025 年 9 月，以 200 億美元估值籌集 2 億美元。Srinivas 又指企業業務佔收入 48%，財富 100 強企業入面有 52 間係客戶；今年至今處理超過 1 千兆（1 quadrillion）token，其中 74% 係 Computer 或 Teammates 嘅 agent 任務。AI 搜尋同瀏覽器熱度回落之際，企業 agent 業務仍然吸引大額資金；估值較上次大幅上升，反映市場對企業 agent 嘅期望。以上數字屬公司自行披露。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "published": "2026-12-14"
+    }
+  ],
+  "tech": [
+    {
+      "id": "tech-patroni-416-4012-postgresql-19",
+      "title": "Patroni 4.1.6／4.0.12：完全支援 PostgreSQL 19，修 watchdog 誤觸發、SIGTERM 死鎖同 REST API 權限",
+      "summary": "Patroni 12/14 同時出 4.1.6 同 4.0.12。4.1.6 加入 PostgreSQL 19 完整支援，包括 PG 19 GUC 驗證、輔助 backend 處理、CHECKPOINT (FLUSH_UNLOGGED)、新嘅 pg_waldump LSN 解析，同經 pg_stat_get_recovery() 偵測 standby timeline；兩條線都加入 PG 14.25、15.20、16.16、17.12、18.7 新參數 composite_type_mismatch 嘅驗證。Bugfix 包括：watchdog 啟動失敗會關閉裝置，required 模式下未能設定安全 timeout 就拒絕 promotion；收到 shutdown 請求後，如果 HA loop 喺寬限期內未開始停 PostgreSQL，會由 guard 接手，避免 SIGTERM handler 死鎖；POST /mpp 請求而家會執行已設定嘅 REST API 存取控制；卡住嘅 REST API 連線加咗 timeout（restapi.handshake_timeout 預設 2 秒、restapi.request_timeout 預設 5 秒）。另外設定檔改為原子寫入，避免寫到一半被中斷留低殘缺檔案。用 Patroni 管 HA 嘅 PostgreSQL，今次修咗 watchdog、promotion 同 shutdown 呢啲直接影響 failover 安全嘅問題。準備上 PG 19 嘅話要用 4.1.6。注意用 Consul 嘅新部署要改用 patroni[consul] 安裝，因為 packaging 唔再自動裝 py-consul。",
+      "source": "Patroni GitHub releases",
+      "url": "https://github.com/patroni/patroni/releases/tag/v4.1.6",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "tech-postgresql-19-explain-io",
+      "title": "PostgreSQL 19 新 EXPLAIN (IO)：睇到 async I/O prefetch 實際做得好唔好",
+      "summary": "depesz 12/14 喺「Missed in PostgreSQL 19」系列介紹 EXPLAIN (IO)。PG 18 起有 asynchronous I/O 同 read stream，可以預先讀取之後要用嘅 page，但 EXPLAIN (ANALYZE, BUFFERS) 只講讀咗幾多 page，冇講係點樣讀。PG 19 新嘅 IO 選項會喺 Bitmap Heap Scan、Seq Scan、Tid Range Scan 加兩行：Prefetch（prefetch 距離嘅 avg／max 同 queue 容量 capacity）同 I/O（發出請求數 count、要等 I/O 完成嘅次數 waits、平均請求大小 size、平均同時進行嘅 I/O 數 in-progress）。作者用約 1.2 GB 測試表、shared_buffers 128 MB：effective_io_concurrency = 16 時 in-progress 14.53、37,705 個請求只等咗 5 次，讀取時間 3.126 ms；設為 1 時 in-progress 1.00、38,070 個請求要等 36,005 次，讀取時間升到 320.941 ms，成句 query 慢咗差唔多 3 倍。auto_explain 亦新增 auto_explain.log_io。調 io_method 或 effective_io_concurrency 以前好難量度效果，而家可以直接喺 plan 睇 waits 同 in-progress。限制係只適用於用 read stream 嘅 scan，例如 Index Only Scan 唔會顯示。",
+      "source": "depesz",
+      "url": "https://www.depesz.com/2026/12/14/missed-in-postgresql-19-add-explain-io/",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "tech-check-pgbackrest-25",
+      "title": "check_pgbackrest 2.5：偵測 repository 孤兒檔案同 timeline 分叉；只支援 pgBackRest 2.55.0 以上",
+      "summary": "pgBackRest 備份監控 plugin check_pgbackrest 12/14 出 2.5，上一版 2.4 係 2024 年 7 月。新功能：--orphans 會警告 pgBackRest expire 本應刪除但仍留喺 repository 嘅嘢，包括 pgBackRest 已經唔認得嘅 backup 目錄，同埋比最舊 backup 更舊嘅 WAL archive；retention service 會顯示 backup 進行中同已完成百分比（例如 backup in progress (42%)），但唔改變狀態；新增 performance data，包括最近一次 backup 嘅時間同大小、repository 入面所有 backup 同 WAL archive 佔用空間；archives service 會偵測另一個 instance 寫入同一個 repository 造成嘅 timeline 分叉，提早以明確訊息失敗。升級要注意：只支援 pgBackRest 2.55.0 或以上；pgBackRest 指令失敗時，service 會以 UNKNOWN 狀態結束並帶出 pgBackRest 錯誤訊息；retention service 嘅 alert 訊息會寫明觸發嘅選項（例如 backups are too old (--retention-age)），按舊文字配對嘅監控規則要改。pgBackRest 用戶可以用佢追蹤備份保留、WAL archive 一致性同 repository 空間。升級前要確認 pgBackRest 版本，同埋檢查現有 alert 規則會唔會因為訊息文字改變而失效。",
+      "source": "PostgreSQL News",
+      "url": "https://www.postgresql.org/about/news/check_pgbackrest-25-has-been-released-3489/",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "tech-grafana-alloy-1230-breaking",
+      "title": "Grafana Alloy 1.23.0：多項 breaking change，fluentforward 預設最多 100 條連線",
+      "summary": "Grafana Alloy 12/14 出 1.23.0。Breaking changes 包括：otelcol HTTP server 元件（otelcol.receiver.otlp、zipkin、jaeger、splunkhec、faro、influxdb、datadog 同 otelcol.extension.jaeger_remote_sampling）如果設 keep_alives_enabled = false，而家會變成設定錯誤；otelcol.receiver.fluentforward 新增 max_connections，預設 100，舊版冇連線上限，要冇上限就要設 max_connections = 0；prometheus.remote_write 嘅 4 個 metadata metric（prometheus_remote_storage_metadata_*）只會喺 Remote Write 1.0 queue 報告，Remote Write 2.0 queue 唔再報告；--cluster.wait-for-size 而家只喺啟動時生效，cluster 曾經達到最少數量之後，即使之後縮細都繼續處理流量。另外 database_observability.postgres 預設啟用 instance 同 database metrics collector，Postgres DSN 解析錯誤唔再包含 DSN；Go 升到 v1.27.5。用 Alloy 收集 log／metrics 嘅話，升級前要檢查 fluentforward 連線數、keep-alive 設定，同埋用緊 Remote Write 2.0 metadata metric 嘅 alert 同 dashboard。",
+      "source": "Grafana Alloy GitHub releases",
+      "url": "https://github.com/grafana/alloy/releases/tag/v1.23.0",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "tech-arxiv-reflex-rust-distributed",
+      "title": "arXiv 2612.17672 ReFlex：驗證經優化嘅真實 Rust 分散式系統，包括 TiKV 交易層同 raft-rs",
+      "summary": "12/14 喺 arXiv cs.DC 列出（v1 提交 12/10）。傳統 state machine refinement 驗證要求實作結構貼近規格，但 batching、pipelining、async I/O 等優化會令一個規格動作分散到多個程式步驟，或者多個動作合併成一步。ReFlex 用只存在於驗證、編譯時會移除嘅 ghost log 記錄程式嘅狀態更新同訊息，再將記錄按規格動作重新分組，證明佢係規格容許嘅執行；全域證明義務拆成每個程式步驟嘅 contract，方便 AI 輔助證明，同時收窄人手審核範圍。作者基於 Verus，驗證咗 6 個真實 Rust 系統：TiKV 嘅 raft-rs 同交易層、OpenRaft、smoltcp、libp2p Kademlia、Timely；開發者只需審核 0.5–2.2% 嘅證明。驗證過程搵到 48 個 bug，其中 34 個係新發現。效能方面，驗證後嘅 OpenRaft throughput 同原本相差 ±4% 以內，raft-rs 喺 ±6% 以內；TiKV 喺 Sysbench 同 YCSB 下 throughput 同 p99 latency 都喺 ±1% 以內。分散式資料庫同 replication 系統最難測嘅係併發同故障下嘅細微錯誤。呢篇顯示可以形式驗證帶優化嘅真實系統而又唔犧牲效能，但屬研究框架，唔係可以直接用嘅工具。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17672",
+      "published": "2026-12-10"
+    }
+  ],
+  "skills": [
+    {
+      "id": "sk-oda-gi-1933-old-grid-home-deleted",
+      "title": "ODA 升 GI 19.33 或之後：舊 Grid home 會自動刪，自訂 listener 設定會冇埋",
+      "summary": "點解：以前舊 GI home 係之後自己手動刪。由 19.33 開始，odacli update-gihome 成功之後，最後一步「Delete GI Homes with RHP」會自動刪晒所有舊 GI home。如果每個 DB 有自己嘅 listener（唔止 1521），呢啲 listener 嘅設定喺 <GRID_ORACLE_HOME>/network/admin/grid。以前升級後會將呢個目錄抄去新 GI home；而家舊 home 已經冇咗，冇得再抄。點用：① 升 GI 之前，以 grid 身份備份：cd <GRID_ORACLE_HOME>/network/admin && tar cvf ~/grid_backup.tar grid ② 升完 GI，喺新 GI home 嘅 network/admin 解壓返：tar xvf ~/grid_backup.tar，再起返 listener。③ 如果以前用 rm 手動刪過舊 GI home，再行 odacli update-registry -n gihome 更新 ODA 記錄；否則升級時可能報 DCS-10010 Failed to delete GI Homes。只有標準 1521 listener 嘅 ODA 唔受影響。",
+      "source": "dbi services",
+      "url": "https://www.dbi-services.com/blog/oda-old-grid-infrastructure-version-deleted-automatically-from-19-33-onwards/",
+      "published": "2026-12-02"
+    },
+    {
+      "id": "sk-percona-mysql-8046-41-audit-log",
+      "title": "Percona Server for MySQL 8.0.46-41（12/14）：修正 audit log 函數冇查權限",
+      "summary": "點解：8.0 已 EOL，呢版屬 Percona 嘅 8.0 Post-EOL Support。修正之前，任何已登入嘅帳戶都可以叫 audit_log_read()、audit_log_read_bookmark()、audit_log_encryption_password_get() 同 audit_log_encryption_password_set()；修正後要有 AUDIT_ADMIN。另外修正：改 innodb_redo_log_encrypt 可能令之前加密咗嘅 redo 以明文露出；重疊嘅 CIDR host 帳戶可能揀錯帳戶；page reorganization 失敗可能令 crash recovery 出事。點用：仲用緊 Percona 8.0 就要排升級。付費客戶喺 private repository 攞 binary；社群用戶要自己由公開 source build（每季出一次）。Percona 建議長遠升 8.4。",
+      "source": "Percona",
+      "url": "https://docs.percona.com/new/2026/12/14/percona-server-for-mysql-8046-41-has-been-released/",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "sk-mysql-replica-lag-missing-primary-key",
+      "title": "MySQL replica lag 愈拉愈長：先查有冇表冇 primary key",
+      "summary": "點解：binlog_format=ROW 時，replica apply UPDATE／DELETE 要喺本地搵返嗰行。表冇 primary key 或者合適嘅 unique index，每個改動都可能要掃成張表。大交易改幾千行，lag 可以去到幾個鐘，多線程 apply 都幫唔到。點用：① 搵冇 primary key 嘅表：SELECT t.TABLE_SCHEMA, t.TABLE_NAME FROM information_schema.tables t LEFT JOIN information_schema.table_constraints tc ON t.TABLE_SCHEMA = tc.TABLE_SCHEMA AND t.TABLE_NAME = tc.TABLE_NAME AND tc.CONSTRAINT_TYPE = 'PRIMARY KEY' WHERE tc.CONSTRAINT_NAME IS NULL AND t.TABLE_SCHEMA NOT IN ('mysql','information_schema','performance_schema','sys'); ② 睇 worker：SELECT WORKER_ID, SERVICE_STATE, APPLYING_TRANSACTION, LAST_APPLIED_TRANSACTION, LAST_ERROR_NUMBER FROM performance_schema.replication_applier_status_by_worker; 如果得一個 worker 長期忙、其他閒，就係 apply 樽頸。③ 比較 SHOW REPLICA STATUS 嘅 Read_Source_Log_Pos 同 Exec_Source_Log_Pos，分清楚係收唔到，定係 apply 唔切。④ 加 primary key 之前先喺 staging 試，並設 sql_require_primary_key=ON 防止再建冇 PK 嘅表。",
+      "source": "ushastry.blogspot.com",
+      "url": "https://ushastry.blogspot.com/2026/11/diagnosing-mysql-at-scale-part-3.html",
+      "published": "2026-11-24"
+    },
+    {
+      "id": "sk-rhel-tuned-oracle-shm-sga",
+      "title": "RHEL TuneD 嘅 oracle profile：會改 kernel.shmall／shmmax，可能細過你計好嘅 SGA",
+      "summary": "點解：tuned-profiles-oracle 嘅 oracle profile 以 throughput-performance 為基礎，會關 transparent huge pages，亦會改 shm 等 kernel 參數。如果之前已經計好 shmall／shmmax，佢會改返預設嘅記憶體 50%，可能唔夠 SGA 用。點用：① 先備份 /etc/sysctl.conf，再 yum install tuned-profiles-oracle。② 抄一份做自訂 profile：mkdir /etc/tuned/my-oracle && cp /usr/lib/tuned/oracle/tuned.conf /etc/tuned/my-oracle/，喺入面改返自己計好嘅 kernel.shmall 同 kernel.shmmax。文章入面嘅數值只係例子，要按自己 RAM 同 SGA 計。③ systemctl restart tuned，然後 tuned-adm profile my-oracle。④ 用 tuned-adm verify、tuned-adm active 同 sysctl -a | grep shm 核對。THP 設定會寫入 grub，建議之後重啟主機先生效。",
+      "source": "dbi services",
+      "url": "https://www.dbi-services.com/blog/redhat-custom-tuned-profiles-for-oracle-databases/",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "sk-oracle-19c-disable-pdb-resource-manager",
+      "title": "Oracle 19c multitenant：只停一個 PDB 嘅 Resource Manager plan",
+      "summary": "點解：想解除某個 PDB 嘅應用 CPU 限制，但唔想影響 CDB 層或者其他 PDB。呢個係動態改動，唔使重啟。點用：① ALTER SESSION SET CONTAINER = <PDB>; 用 SHOW CON_NAME; 確認入咗啱嘅 PDB，唔好喺 CDB$ROOT 做。② 記低現有 plan：SELECT name, value FROM v$parameter WHERE name = 'resource_manager_plan'; 留返做 rollback。③ ALTER SYSTEM SET RESOURCE_MANAGER_PLAN = '' SCOPE = BOTH; ④ 用 SHOW PARAMETER resource_manager_plan; 同 SELECT name, is_top_plan, cpu_managed FROM v$rsrc_plan; 確認。再返 CDB$ROOT 確認 CDB 層 plan 冇變。⑤ 留意：停咗之後，原本受限嘅應用可能食多好多 CPU，影響同一個 PDB 入面其他工作。要還原就返去該 PDB，行 ALTER SYSTEM SET RESOURCE_MANAGER_PLAN = '<原 plan>' SCOPE = BOTH;",
+      "source": "anuragkumarjoy.blogspot.com",
+      "url": "https://anuragkumarjoy.blogspot.com/2026/12/how-to-disable-only-pdb-level-resource.html",
+      "published": "2026-12-09"
+    }
+  ],
+  "politics": [
+    {
+      "id": "pol-us-quantum-semiconductor-export-controls",
+      "region": "全球",
+      "title": "中美｜美國新增量子及半導體出口管制，中國商務部敦促美方糾正，稱會採取必要措施",
+      "what": "港台 12/15 報道，美國商務部日前發布新規定，對量子及半導體領域 4 類物項新增出口管制。中國商務部表示會深入評估新措施影響，敦促美方糾正錯誤做法，並會採取必要措施維護自身正當權益。發言人指美方泛化國家安全概念、濫用出口管制，將科技經貿問題政治化。",
+      "why": "雙方喺習特會面之前仍就科技管制互相施壓。美方以國家安全同防止技術流向為理由收緊管制；中方則視之為將經貿問題政治化。雙方立場對立。",
+      "hkImpact": "半導體同量子相關管制影響亞洲科技供應鏈同轉口貿易，香港企業要留意合規要求會否再收緊。",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881522-20261215.htm"
+        }
+      ]
+    },
+    {
+      "id": "pol-trump-g20-us-crude-china-refining",
+      "region": "全球",
+      "title": "中美｜特朗普喺 G20 表示正尋求與中國達成協議，由美國將原油輸送到中國煉製",
+      "what": "港台引述，G20 峰會第一階段會議圍繞「增長和去監管」，特朗普主持並致辭時表示，美國正尋求與中國達成協議，由美國將原油輸送到中國煉製；佢稱中國興建了一些非常厲害的煉油廠，認為對兩國都係一筆好交易。",
+      "why": "美方喺峰會釋放經貿合作訊號，但具體安排未有公布；習特周二（美國時間）晚宴會否涉及貿易休戰延長，仍要睇結果。",
+      "hkImpact": "中美經貿氣氛影響香港轉口、航運同金融市場情緒。",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881524-20261215.htm"
+        }
+      ]
+    },
+    {
+      "id": "pol-xi-g20-speech-open-world-economy",
+      "region": "中國",
+      "title": "中國｜習近平喺 G20 峰會發表講話，強調政策協調、開放型世界經濟，避免經濟問題政治化",
+      "what": "習近平 12/14（美國當地）喺邁阿密出席 G20 峰會，喺「增長和去監管」環節發表題為《建設合作夥伴關係 促進世界經濟增長》嘅講話。佢提出三點：加強財政、貨幣、監管等政策協調；支持多邊貿易體制，促進貿易和投資自由化便利化；各國把別國發展視為機遇，避免經濟問題政治化和泛安全化。港台 12/15 另報道，習近平喺峰會期間先後會晤英國首相及法國總統馬克龍。",
+      "why": "中方喺美國主辦嘅 G20 強調開放同反對「泛安全化」，同美方以國家安全為由收緊科技管制嘅取向形成對照。",
+      "hkImpact": "中方推動貿易投資便利化同互聯互通，同香港作為國際金融同貿易中心嘅角色相關。",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881518-20261215.htm"
+        },
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881539-20261215.htm"
+        }
+      ]
+    },
+    {
+      "id": "pol-white-house-hearing-fed-lisa-cook",
+      "region": "美國",
+      "title": "美國｜白宮就特朗普擬解僱聯儲局理事 Lisa Cook 舉行閉門聽證",
+      "what": "ABC News 12/14 報道，三名白宮官員當日閉門聽證，審視 Cook 加入聯儲局前申請第二間屋貸款時是否涉及「嚴重疏忽」；政府指她將喬治亞州同密歇根州兩間屋都列作主要居所，涉按揭欺詐。Cook 否認不當行為，並指事件係因為她拒絕政治壓力、堅持按經濟需要設定利率。最高法院 6 月裁定，特朗普以「有因」解僱 Cook 時，冇給予她足夠通知同答辯機會。白宮指今次提供親身聽證，已超出最高法院要求。負責聽證嘅官員預計會向特朗普提交書面建議。",
+      "why": "事件涉及總統能否解僱聯儲局理事，牽涉聯儲局獨立性。政府指屬按揭文件問題；Cook 一方認為係政治施壓。聽證會結論未公布。",
+      "hkImpact": "聯儲局人事同獨立性影響美元利率預期；香港聯繫匯率下，港元利率會跟隨美元利率走向。",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359"
+        }
+      ]
+    },
+    {
+      "id": "pol-hk-legco-finance-committee-51-projects",
+      "region": "香港",
+      "title": "香港｜立法會財委會今年批准 51 個項目、涉款 1,688 億元，主席指平均每項討論一小時多不代表審議較寬鬆",
+      "what": "SCMP 12/14 報道，立法會財務委員會今年批准 51 個項目，涉款 1,688 億港元，其中 600 億元用於北部都會區相關開支。財委會主席吳永嘉喺年結記者會表示，財委會運作順暢，議員以嚴謹、理性、務實態度審議，履行把關角色，確保公帑用得其所；平均每項討論一小時多，不代表審議程度較低。",
+      "why": "財委會審批效率同把關角色一直有討論；主席強調審議質素，外界關注嘅係審議時間縮短會否影響監督。",
+      "hkImpact": "撥款包括北都基建，關係公共開支分配同大型發展項目進度。",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/politics/article/3378032/hong-kong-lawmaker-defends-shorter-scrutiny-time-over-hk168b-funds-51-projects"
+        },
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881484-20261214.htm"
+        }
+      ]
+    }
+  ],
+  "boc": {
+    "hk": [],
+    "apac": [],
+    "hkNote": "今日冇重要更新（中銀香港新聞稿最新一則仍係 12/11「轉數快 x 銀聯二維碼支付」，12/12 已報；聯交所公告最新係 12/4 月報表）",
+    "apacNote": "今日冇重要更新（菲律賓 Globe 貸款 12/12 已報；馬來西亞 1,200 億人民幣融資承諾 12/9 已報；泰國呵叻分行關閉 12/9 已報）"
+  }
+}
