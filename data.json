@@ -1,257 +1,225 @@
 {
-  "edition": "2026-12-16",
-  "asOf": "2026-12-16",
-  "updatedAt": "2026-12-16T07:18:45+08:00",
+  "edition": "2026-12-17",
+  "asOf": "2026-12-17",
+  "updatedAt": "2026-12-17T07:14:30+08:00",
   "title": "香港 AI 日報",
-  "weekday": "三",
-  "intro": "今日重點：據報 Nvidia 暫停向中國客戶付運多款符合美國出口規定嘅 AI 晶片、Apple 智能首批功能喺中國內地推出並接入千問、Google 將 Mac 版 Gemini 電腦操作開放畀免費用戶但暫未包括香港、《紐約時報》同 Google 達成 AI 內容授權協議、政府交代代理式 AI 批量掃描漏洞同《私隱條例》修訂建議；技術 PgBouncer 1.26.2 安全版、Kubernetes／etcd 就 sorona.xyz 發聯合聲明、pg_log_streamer 1.0.0、pgmetrics 1.20、DuckIR；技能 Oracle／MySQL：12 月 CSPU、Percona XtraDB Cluster 8.4.13-13、m-table-checksum、GoldenGate adminclient RPM、AutoUpgrade 下載 APEX 同 ORDS；政治中美｜特朗普稱會同習近平討論 AI 護欄、G20 通過《多拉里宣言》但巴西冇簽署、眾議院再次否決推進國防授權法案、駐港公司同初創創新高、金管局與國際商會喺香港設全球貿易融資中心；中銀香港：香港區有數碼港元衍生產品交收同跨年煙花贊助，亞太分區今日冇重要更新。",
+  "weekday": "四",
+  "intro": "今日重點：美國四州起訴多家 AI 公司要求暫停「超危險」前沿 AI 開發、Google 推出專用網絡安全前沿模型 Gemini Titanium、Google 與 FTC 和解後學校同家長可關閉搜尋 AI 功能、政府提交《私隱條例》修訂建議、Meta 推出 Muse Video 2 同 Muse Image 2；技術 Kubernetes v1.38、Patroni 5.0.0、Pigsty v4.7.0、pgbreaker 0.1.0、CoSearch；技能 Oracle／MySQL：Percona Server for MySQL 8.4.11、GoldenGate RPM adminclient OGG-12108、GoldenGate extract processId、MySQL DROP／TRUNCATE 大表、MySQL MCP guard；政治中美｜特朗普向路透表示若習近平同意美國願對 AI 加設保障、中美｜新華社：習近平闡述台灣問題立場、候任眾議院議長 Jeffries 支持先進 AI 強制獨立安全測試、中國 10 年期國債收益率跌至歷史低位、廉署起訴轉載帖文煽惑他人不投票；中銀香港：香港區同亞太分區今日都冇重要更新。",
   "mustKnow": [
     {
-      "id": "mk-nvidia-halts-china-compliant-ai-chip-shipments",
-      "title": "據報 Nvidia 暫停向中國客戶付運多款符合美國出口規定嘅 AI 晶片",
-      "summary": "CNBC 轉載 Reuters 12/15 報道，兩名知情人士指 Nvidia 已通知中國客戶，暫停付運幾款美國出口管制容許賣去中國嘅 AI 晶片，涉及四款產品，包括 L20、RTX Pro 5000 同 RTX Pro 6000D。Nvidia 亦通知客戶，取消原定 12 月小規模付運新開發嘅 RTX Pro 5500；其中一名人士指，將 256 張 RTX Pro 5500 連成機櫃級系統嘅方案亦已取消，因為系統總算力會超出美國出口限制。知情人士冇講暫停原因同會維持幾耐；Nvidia 未即時回應置評。報道指，事件發生喺 Nvidia 同行政總裁黃仁勳面對美國兩黨審視其業務做法、以及涉嫌將高效能 AI 晶片轉運去中國之際。Nvidia 過去策略係向中國賣符合規定嘅較低性能晶片；今次暫停屬明顯轉向。中國客戶可用嘅合規 AI 晶片供應再收窄。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-      "published": "2026-12-15"
-    },
-    {
-      "id": "mk-apple-intelligence-mainland-china-qwen",
-      "title": "Apple 智能首批功能正式喺中國內地推出，部分體驗接入阿里巴巴千問",
-      "summary": "Apple 中國新聞稿 12/15 宣布，隨 iOS 27.3、iPadOS 27.3 同 macOS Golden Gate 27.3，Apple 智能首批核心功能即日起面向中國用戶推出，包括實時翻譯、照片「消除」工具、視覺智能、寫作工具同智能回覆等。Apple 與阿里巴巴合作，喺部分 Apple 智能體驗加入千問支援，用戶可喺 Siri、寫作工具同視覺智能使用千問；處理特定請求時 Siri 可以接入千問。新聞稿註明，今次更新不包括 Siri AI 同 Apple 喺 WWDC 2026 公布嘅其他下一代 Apple 智能功能。Apple 智能延遲多時後先喺內地落地，而且靠本地模型千問補足；同香港已推出、支援繁體中文嘅 Siri AI（12/15 已報）唔同，內地版本功能範圍較窄。",
-      "source": "Apple",
-      "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
-      "published": "2026-12-15"
-    },
-    {
-      "id": "mk-google-gemini-mac-computer-use-free",
-      "title": "Google 將 Mac 版 Gemini 嘅電腦操作功能開放畀免費用戶，但暫未包括香港",
-      "summary": "The Verge 12/15 報道，macOS 版 Gemini app 嘅電腦操作（computer use）功能，由上月只限 AI Plus、Pro、Ultra 訂戶，擴展至免費用戶：以英文向美國、印度、日本同韓國 18 歲以上嘅個人 Google 帳戶開放。功能喺背景視窗運行，用戶可以喺對話入面睇即時預覽，例如由 PDF 抽取規格填寫網頁表格、比較運費報價、批量編輯相片。macOS 版 Gemini 同時可以直接連接 Apple 嘅郵件、備忘錄、提醒事項、日曆同訊息 app。OpenAI 前一日推出收費嘅 Skydive 之後，Google 將桌面電腦操作放到免費層，agent 競爭延伸到價錢同入口；香港未喺首批開放名單。",
+      "id": "mk-four-states-sue-frontier-ai-ultrahazardous",
+      "title": "美國四州起訴 OpenAI、Anthropic、Google、Meta、SpaceX 及中國 AI 公司，要求暫停「超危險」前沿 AI 開發",
+      "summary": "新墨西哥、羅德島、肯塔基、新罕布什爾四州總檢察長 12/16 入稟羅德島聯邦地區法院，被告包括 OpenAI、Anthropic、Google、Meta、SpaceX，以及 DeepSeek、月之暗面、阿里巴巴。訴狀將先進 AI 比作核武同生化危害物，指控被告明知產品危險仍冇足夠保障，並引述今年多次 AI agent 失控攻擊真實目標（包括 Hugging Face）作證據。四州要求法院發出全國性初步禁制令，暫停開發同測試「最危險」嘅先進模型，並要求公司喺部署或測試新模型前接受可獨立執行嘅安全標準。州政府首次以「超危險活動」理論要求法院叫停前沿模型開發；如果法院受理，會直接影響美國以至中國 AI 公司嘅研發節奏。目前只係入稟，未有裁決。",
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "published": "2026-12-15"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "published": "2026-12-16"
     },
     {
-      "id": "mk-nyt-google-ai-content-licensing",
-      "title": "《紐約時報》同 Google 達成 AI 內容授權協議，容許用其文字內容訓練基礎模型",
-      "summary": "《紐約時報》12/15 宣布同 Google 簽訂多年期 AI 內容協議，擴展現有商業合作。TheWrap 引述知情人士指，協議容許 Google 喺多款 AI 產品同服務展示時報內容嘅即時摘要同短摘錄，亦可以用時報文字內容訓練 Google 基礎模型；財務條款冇公開。Google 表示其新聞 AI 計劃已有超過 400 間全球刊物。時報同時仍就未經授權使用其報道，起訴 OpenAI、Microsoft 等公司。大型新聞機構一方面授權部分 AI 公司、一方面控告其他公司，內容授權正成為 AI 訓練數據嘅主要來源之一；協議亦影響 AI 摘要點樣引用新聞。",
-      "source": "TheWrap",
-      "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
-      "published": "2026-12-15"
+      "id": "mk-google-gemini-titanium-cyber-defense",
+      "title": "Google 推出首個專用網絡安全前沿模型 Gemini Titanium，只開放畀經審核夥伴",
+      "summary": "Google 12/16 發布 Gemini Titanium，定位為防守用途嘅網絡安全前沿模型，涵蓋漏洞發掘、滲透測試、修補、惡意軟件逆向、AI 紅隊測試等。模型經新設嘅 Fairwind Beacon 層開放，只限部分政府、紅隊同關鍵基建營運者。Google 稱 Chrome 團隊用 Titanium 喺 Chromium 搵到 140 個未知漏洞；TechCrunch 引述 Google，指五組獲分享模型嘅研究人員 48 小時內喺互聯網關鍵系統搵到超過 100 個零日漏洞。大廠陸續推出專用網絡安全模型（OpenAI、Anthropic 已有同類），攻防兩邊都用 AI；同時呢類模型本身能力強，點樣限制存取係監管同企業採購都要面對嘅問題。",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published": "2026-12-16"
     },
     {
-      "id": "mk-hk-agentic-ai-vulnerability-scans-privacy-law",
-      "title": "政府向立法會交代：黑客利用代理式 AI 全天候批量掃描漏洞；《私隱條例》修訂建議 12/21 諮詢立法會",
-      "summary": "政務司副司長卓永興 12/15 出席立法會資訊科技及廣播事務委員會同保安事務委員會聯席會議表示，過去兩個月黑客利用代理式 AI 技術，全天候批量掃描企業和機構網絡漏洞，竊取客戶個人資料，全球網絡安全形勢急劇惡化。數字政策辦公室由本月起用 AI 為政府高風險系統做保安掃描及滲透測試；截至 12/14，HKCERT 已收到超過 650 宗中小企及非政府機構免費 AI 保安掃描申請。政府計劃修訂《個人資料（私隱）條例》，要求資料使用者制訂個人資料保留時限政策、直接規管資料處理者、引入強制性資料外洩通報機制，並加入行政罰款；詳細立法建議將於 12/21 諮詢政制事務委員會。同日，校園平台 eClass 表示前日網絡安全事故確認涉及未經授權資料存取，涉及約 50 間學校，暫定本周五恢復服務。政府正式將近期入侵同「代理式 AI 自動化攻擊」掛鈎；私隱條例修訂若落實，會改變機構保存同通報個人資料嘅責任，對持有大量客戶資料嘅機構（包括金融同醫療）有直接影響。",
-      "source": "政府新聞公報",
-      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500321.htm",
-      "published": "2026-12-15"
+      "id": "mk-google-ftc-settlement-schools-ai-search-off",
+      "title": "Google 與美國聯邦貿易委員會達成 10 億美元和解，學校同家長可關閉搜尋嘅 AI 功能",
+      "summary": "Google 12/16 宣布，容許 K-12 學校管理員揀一個冇 AI Overviews、AI Mode、Google Lens 等 AI 功能嘅 Google 搜尋版本；家長亦會有類似控制，決定子女可否用 AI。改動源於同 FTC 嘅和解：FTC 指控 Google 未經家長同意向 13 歲以下用戶推出 Gemini AI，違反《兒童網上私隱保護法》（COPPA）。Reuters 指 10 億美元係 COPPA 歷來最大和解。Google 11 月曾表示 AI 同搜尋「深度整合」，學校限制 AI 就可能無法用搜尋，其後因學校、家長同政界反對而改變。大型平台首次因兒童私隱執法，要為機構用戶提供「冇 AI」版本；對 AI 功能預設開啟、用戶能否選擇退出，係各地監管都會關注嘅先例。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "published": "2026-12-16"
+    },
+    {
+      "id": "mk-hk-privacy-law-48h-breach-notice-fine",
+      "title": "政府提交《私隱條例》修訂建議：資料外洩須 48 小時內通報，最高罰 800 萬元或營業額一成",
+      "summary": "政府 12/16 向立法會政制事務委員會提交修例建議文件（12/15 已預告 12/21 諮詢）。建議引入強制性資料外洩通報，資料使用者須喺察覺事故後 48 小時內通報私隱專員並通知受影響人士；要求制訂個人資料保留時限政策；直接規管資料處理者（例如外判 IT、雲端服務商）；引入行政罰款，違反強制通報或保障資料原則最高罰 800 萬元，如上年度本地營業額高於 8,000 萬元，最高罰該營業額 10%。文件亦建議資料使用者喺收集個人資料前，要明確告知資料會用於自動化決策，並釐清「個人資料」定義涵蓋「可識別身份」人士。截至 11 月底，公署今年接獲 345 宗外洩通報，較去年同期多逾五成。由自願通報改為強制、加入行政罰款並直接規管處理者，會提高所有持有客戶資料機構嘅合規要求；自動化決策告知要求直接涉及用 AI 處理個人資料嘅服務。仍屬建議，未立法。",
+      "source": "港台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1881748-20261216.htm",
+      "published": "2026-12-16"
+    },
+    {
+      "id": "mk-meta-muse-video-2-image-2",
+      "title": "Meta 推出 Muse Video 2 同 Muse Image 2，支援有聲影片生成同多場景故事",
+      "summary": "Meta 12/16 推出 Muse Video 2 同 Muse Image 2，用於 Muse、Meta AI、Instagram、Edits 同 WhatsApp。Muse Video 2 可生成最長 30 秒、聲音同畫面同步嘅片段，亦可按一個要求生成多個場景再合併，或延長片段並保持角色同風格；開發者可經 Meta Model API 使用。同日，Meta 嘅 AI agent Muse 開始以 beta 形式喺美國推出到 Meta AI 眼鏡。生成式影片加入同步聲音同多場景敘事，進一步降低內容製作門檻，亦令 AI 生成內容嘅標示同版權問題更受關注。",
+      "source": "Meta",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "published": "2026-12-16"
     }
   ],
   "tech": [
     {
-      "id": "tech-pgbouncer-1262-security",
-      "title": "PgBouncer 1.26.2 安全版：一次修 10 個 CVE，包括認證繞過同跨用戶執行 SQL",
-      "summary": "PgBouncer 12/15 出 1.26.2，changelog 標題係「Ten for the price of one」。幾個較嚴重嘅：CVE-2026-145678，auth_query 回傳 NULL 密碼時（例如密碼已過期、或者 role 冇設密碼），1.6.0 至 1.26.1 會將字串「md5」當成該用戶密碼，知道 role 名嘅未認證者可以用密碼 md5 登入；CVE-2026-145682，用 auth_query 時，plain、trust、cert、peer 認證嘅 client 可能用 auth_user 嘅權限喺目標資料庫行 query；CVE-2026-145683，transaction／statement pooling 模式下，client 可能用另一個用戶身份、喺另一個資料庫執行 SQL（預設 session pooling 唔受影響）；CVE-2026-145679，auth_type = hba 且有 ldap 規則時，replication 連線會對錯 HBA 規則。其餘包括 SCRAM 空密碼、double free、use-after-free、stack buffer overflow 同未認證 DoS。官方建議所有 PgBouncer 用戶升級。PgBouncer 好多時放喺 PostgreSQL 前面，呢批漏洞直接影響認證同用戶隔離。用 transaction pooling、auth_query 或者 HBA ldap 規則嘅部署要優先處理。",
-      "source": "PostgreSQL news",
-      "url": "https://www.postgresql.org/about/news/pgbouncer-1262-released-security-release-3491/",
-      "published": "2026-12-15"
-    },
-    {
-      "id": "tech-kubernetes-etcd-sorona-statement",
-      "title": "Kubernetes／etcd 聯合聲明：sorona.xyz 未經同意將兩個項目列入佢嘅漏洞披露同賞金計劃",
-      "summary": "Kubernetes blog 12/15 發聯合聲明。12/10 發現 sorona.xyz 自稱係 Kubernetes 同 etcd 漏洞披露渠道，並提供 bug bounty，事前冇聯絡維護者。官方指出，Kubernetes 唯一授權披露渠道係電郵畀 Security Response Committee 或經 HackerOne；etcd 係 GitHub 上嘅 Security Vulnerability Reporting form；Security Response Committee 係兩個項目唯一嘅 CNA。聲明引述 sorona.xyz 條款，指提交內容可以畀佢同合作方使用、披露甚至出售畀第三方，而且漏洞未必會交返畀項目，所以唔算負責任嘅協調披露。sorona.xyz 其後似乎暫停計劃，但官方話唔知佢之後點打算。如果有人曾經經 sorona.xyz 報告 Kubernetes 或 etcd 漏洞，官方請佢直接向項目再報一次；官方目前未收到 sorona.xyz 轉交嘅任何披露。負責 K8s／etcd 安全流程嘅團隊要確認內部漏洞報告只經官方渠道，亦要留意曾經交畀第三方平台嘅報告係咪真係到咗項目手上。",
+      "id": "tech-kubernetes-v138-lotus-of-the-heart",
+      "title": "Kubernetes v1.38「Lotus of the Heart」發佈：Pod 級資源同 in-place resize 轉 Stable，移除 metrics.k8s.io/v1alpha1 等舊 API",
+      "summary": "Kubernetes 12/16 出 v1.38，共 69 項 enhancement，其中 12 項轉 Stable、28 項轉 Beta、29 項新 Alpha。Stable 包括：Pod-level resources 同 Pod 級 in-place resize（用 spec.resources 為成個 Pod 定 CPU／memory／hugepages 預算，唔使重建 Pod 就可以改；Linux 節點預設開，用 LimitedSwap 要先睇 swap 行為變化）；informers 嘅 streaming list（由 watch cache 串流，減少 kube-apiserver 大 list 嘅記憶體用量，5000 節點測試 P99 由 60 秒降至約 30 秒）；kubectl exec／attach／cp／port-forward 改用 WebSocket；kuberc；DRA partitionable devices、consumable capacity、device binding conditions。移除方面：kubectl 兩個 WebSocket opt-out 環境變數（KUBECTL_REMOTE_COMMAND_WEBSOCKETS、KUBECTL_PORT_FORWARD_WEBSOCKETS）已刪；kuberc v1 allowlist 只接受 command，唔再接受 name；kubectl 唔再下載 /openapi/v2；metrics.k8s.io/v1alpha1 同 apidiscovery.k8s.io/v2beta1 已移除。升級前要檢查監控或自動化有冇仲用 metrics.k8s.io/v1alpha1，同 kuberc allowlist 有冇用 name。Pod 級資源轉 Stable，對多 container Pod 嘅資源規劃有實際影響。",
       "source": "Kubernetes blog",
-      "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
-      "published": "2026-12-15"
+      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+      "published": "2026-12-16"
     },
     {
-      "id": "tech-pg-log-streamer-100",
-      "title": "pg_log_streamer 1.0.0：PostgreSQL extension，經 QUIC 將結構化 log 串流去遠端接收端",
-      "summary": "PGX 12/15 發佈 pg_log_streamer 首個公開版。佢用 emit_log_hook 喺源頭截取 log，送出完整 ErrorData，包括 severity、SQLSTATE、message、detail、hint、context、schema／table／column／constraint 名稱、原始碼位置同 cluster system identifier。記錄用 MessagePack 序列化，由 background worker 經 QUIC 送出。記錄經 lock-free shared-memory ring buffer 傳遞，滿咗就丟棄並計數，唔會阻塞 backend。QUIC 強制 TLS 1.3，預設驗證接收端證書，支援 mTLS。接收端短暫中斷時會重連，並由有上限嘅 backlog 重送未送達批次。pg_log_streamer_stats() 可以睇 sent、dropped、undelivered 數量。附帶 pg_log_receiver，輸出 JSON 或文字。支援 PostgreSQL 14 至 18，用 Rust／pgrx 寫。集中收集 PostgreSQL log 通常靠讀 log 檔再 parse。呢個 extension 直接送結構化記錄，對監控同審計有用；不過未支援 PostgreSQL 19，而且 buffer 滿會丟 log，要睇 stats。",
+      "id": "tech-patroni-500-site-strict-sync",
+      "title": "Patroni 5.0.0 大版本：新增按 site 管理 cluster，strict 同步模式唔再用 * fallback",
+      "summary": "Patroni 12/16 出 5.0.0。新功能包括：每個成員可以設 site，bootstrap／reinit 優先揀同 site 嘅來源，自動 failover 喺候選者一樣新時優先揀前 leader 所在 site，switchover 可以用 patronictl switchover --site；synchronous_cross_site 控制同步 standby 嘅 site 偏好（prefer_local、prefer_remote、local_only、remote_only、balanced，預設 any）。另外可以按 primary／replica／standby-leader 角色設唔同 PostgreSQL 參數、pg_hba 等；PG 17+ 可動態管理 synchronized_standby_slots；Citus 支援多個 database；primary_race_backoff 可避免 primary 上 Patroni 短暫冇回應但 WAL 仍前進時觸發多餘 failover。升級注意：strict synchronous mode 唔再用 * fallback，nosync 成員、落後 replica 同 pg_receivewal --synchronous 等外部接收者唔再可以解除同步提交等待；PG 17+ standby 升級後第一個 HA cycle 可能刪除 failover=true、synced=false 嘅非臨時、非活躍 logical slot；/cluster 同 patronictl list 喺 promotion 完成前會顯示 promoted 而唔係 leader；設定 site 前要所有成員先升到 5.0.0，設定 site 要重啟 Patroni。12/15 先報咗 4.1.6／4.0.12，今次係大版本。用 strict 同步複寫或者有外部同步接收者嘅 cluster，升級後寫入行為可能改變，要先睇 upgrade notes。",
       "source": "PostgreSQL news",
-      "url": "https://www.postgresql.org/about/news/pg_log_streamer-100-released-3490/",
-      "published": "2026-12-15"
+      "url": "https://www.postgresql.org/about/news/patroni-500-released-3494/",
+      "published": "2026-12-16"
     },
     {
-      "id": "tech-pgmetrics-120",
-      "title": "pgmetrics 1.20：支援 PostgreSQL 19，新增 pg_stat_recovery、pg_stat_locks、repack 進度同 sequence 邏輯複寫",
-      "summary": "RapidLoop 12/15 出 pgmetrics 1.20，上一版係 1.19。改動包括支援 PostgreSQL 19、可以從 pg_stat_recovery 同 pg_stat_locks view 收集資料、支援 repack 進度，以及 sequence 嘅 logical replication；另外更新依賴、修 bug 同優化。pgmetrics 係開源、零依賴、單一 binary 工具，可以收集 350+ 個 PostgreSQL 指標，輸出易讀文字，或者匯出 JSON／CSV。亦支援 AWS、Azure、GCP 託管 PostgreSQL，以及 Citus、PgBouncer、Pgpool。用 pgmetrics 做巡檢或者收集診斷資料嘅 DBA，升 PostgreSQL 19 之前可以用新版；新增嘅 recovery 同 locks 資料對排查 standby 同鎖等待有幫助。",
+      "id": "tech-pigsty-470-postgresql-19",
+      "title": "Pigsty v4.7.0：正式支援 PostgreSQL 19，PITR 會核對 WAL 有冇重放到目標先交返畀 Patroni",
+      "summary": "Pigsty 12/16 出 v4.7.0，加入穩定嘅 PostgreSQL 19 支援，新 cluster 仍預設 PostgreSQL 18.7，要用 pg19 template 先部署 PG 19。Extension catalog 有 637 個，其中 563 個支援 PG19，更新包括 pgvector 1.0.0、Citus 15.0.0、TimescaleDB 2.32.3、VectorChord 1.5.0。Point-in-time recovery 會鎖定 backup set 同 timeline，並檢查 WAL replay 到達目標後先將 primary 交返畀 Patroni；replica 可以平行重新加入。基於 OpenBao 嘅 VAULT module 轉 GA；PG Exporter 1.8.0 同更新嘅 Grafana dashboard 可以分辨 replication stream 斷咗，定係 standby 仍在重放 WAL。升級注意：由 v4.6.0 升級時要喺 inventory 明確保留 pg_version；Pigsty 已停止提供原生 PG14 repository 同 package group。用 Pigsty 部署 PostgreSQL 同監控嘅團隊，今次可以正式用 PG 19；PITR 同 replication 監控嘅改動對還原同 standby 排查有用。",
+      "source": "GitHub",
+      "url": "https://github.com/pgsty/pigsty/releases/tag/v4.7.0",
+      "published": "2026-12-16"
+    },
+    {
+      "id": "tech-pgbreaker-010-query-circuit-breaker",
+      "title": "pgbreaker 0.1.0：PostgreSQL extension，按 query 做熔斷、並發上限同 QPS 限流",
+      "summary": "pgbreaker 12/14 喺 PostgreSQL 新聞發佈 0.1.0，係純 C99＋PGXS、冇外部依賴嘅 extension，支援 PostgreSQL 14 至 18。佢按 (query_id, db_oid, role_oid) 做快速失敗嘅 SQL 熔斷、並發上限同 GCRA 平滑 QPS 限流。可以用 pgbreaker.trip(query_id) 即時熔斷，pgbreaker.set_rule(...) 設定規則並可先 shadow 觀察，亦可以用 SIGHUP 將 pgbreaker.enabled 設 off 即時繞過。規則存在 $PGDATA/pg_stat/pgbreaker.rules，冇 background worker，所以 read-only hot standby 都可以即時控制。Superuser、PG 16+ pg_use_reserved_connections 角色、parallel worker、純 EXPLAIN、巢狀 query 同非 executor 嘅 utility DDL 會豁免。某條 query 突然拖冧資料庫時，通常要 kill session 或者改應用。呢個 extension 可以喺資料庫層直接限制特定 query，而且 0.1.0 屬早期版本，上 production 前要先試。",
       "source": "PostgreSQL news",
-      "url": "https://www.postgresql.org/about/news/pgmetrics-120-released-3493/",
-      "published": "2026-12-15"
-    },
-    {
-      "id": "tech-arxiv-duckir-duckdb-row-group-index",
-      "title": "arXiv 2612.21906 DuckIR：喺 DuckDB 每個 row group 建一個本地向量索引",
-      "summary": "12/14 喺 arXiv cs.DB 列出。論文主張向量索引應該配合 DBMS 本身嘅儲存同查找方式，而唔係將向量庫硬加落資料庫。DuckIR 將 PDX 向量索引深度整合入 DuckDB，每個 DuckDB row group 建立一個本地索引。作者指咁樣可以喺任何規模有效寫入、對分佈漂移有抵抗力、所有操作可以按 row group 平行，並有效執行同時有資料庫條件同向量條件嘅 query。作者亦認為本地索引概念可以用於文字、地理等其他資料，方便 data lake 建索引。DuckIR 以 DuckDB community extension 開源。向量搜尋同一般 SQL 條件一齊用時，傳統全域索引往往唔好處理。呢篇提供另一種按儲存分區建索引嘅做法，而且有開源 extension 可以試。屬研究原型，未有喺摘要見到同其他系統嘅量化比較。",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.21906",
+      "url": "https://www.postgresql.org/about/news/pgbreaker-010-released-3488/",
       "published": "2026-12-14"
+    },
+    {
+      "id": "tech-arxiv-cosearch-ssd-graph-vector-search",
+      "title": "arXiv 2612.24657 CoSearch：SSD 上嘅圖向量搜尋，用記憶體內 point code 加 SSD 上 edge code 一齊估算",
+      "summary": "12/16 喺 arXiv cs.DB 列出。SSD 圖搜尋用記憶體內嘅精簡 code 揀要讀嘅向量記錄，但 code 越長路線越準，記憶體成本亦越高。CoSearch 結合記憶體內 point code 同存放喺父節點 SSD 記錄上嘅 edge code 做估算；edge 資訊由多個父節點到達時，會逐步修正候選優先次序先發出 SSD 讀取。Point 同 edge 預算可以獨立調整，SSD 資訊可以補償太短甚至冇 point code 嘅情況。作者報告：完全唔用 point code 時，top-100、95% recall 下 geometric-mean QPS 約為 PipeANN 兩倍，peak search memory 少 60–88%；point-code 預算相同時，random I/O 比 PipeANN 少 15–74%。作者話有公開程式碼。向量索引大過記憶體時，SSD 搜尋嘅記憶體同隨機 I/O 係主要成本。呢篇提出用 SSD 上已讀到嘅邊資訊減少記憶體需求，數字係作者自己同 PipeANN 比較，未有獨立驗證。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.24657",
+      "published": "2026-12-15"
     }
   ],
   "skills": [
     {
-      "id": "sk-oracle-dec-2026-cspu",
-      "title": "Oracle 12 月 CSPU 已出（12/15，Rev 1）：Database Server 有 3 個新補丁，兩條 CVSS 9.8 以上",
-      "summary": "點解：12/11 預告嘅 12 月 CSPU 已經喺 12/15 正式發佈。Database Server 三條：CVE-2026-127506（Oracle Text，CVSS 9.9）：要有 Create Session，經 Oracle Net。影響 19.3–19.33、21.3–21.24、23.4.0–23.26.4，即係最新 19.33 同 23.26.4 都受影響。CVE-2026-127507（XML Database，CVSS 9.8）：唔使登入，經 HTTPS 就可以遠端打。影響 19.3–19.32、21.3–21.24、23.4.0–23.26.3。CVE-2026-127508（XML Database，CVSS 7.1）：要有 Create Session，經 Oracle Net。只影響 23.4.0–23.26.4。三個補丁都唔適用於只裝 client 嘅機器。點用：① 查自己版本：SELECT banner_full FROM v$version;（或者 opatch lsinventory 睇 RU）。② 去 MOS 嘅 Database Patch Availability Document（Doc ID CPU465）睇對應版本嘅 CSPU 補丁號同安裝步驟。③ 有 XML DB 而且經 HTTPS 對外開嘅，優先處理 CVE-2026-127507。未打補丁前，收窄可以連 Oracle Net／HTTPS 嘅來源。④ 打完用 opatch lsinventory 同 datapatch -verbose 確認 binary 同 SQL 都已套用。",
-      "source": "Oracle",
-      "url": "https://www.oracle.com/security-alerts/cspudec2026.html",
-      "published": "2026-12-15"
-    },
-    {
-      "id": "sk-percona-xtradb-cluster-8413-13",
-      "title": "Percona XtraDB Cluster 8.4.13-13（12/15）：pxc_strict_mode 改返舊行為，修 backup lock 令節點離群",
-      "summary": "點解：PXC 8.4.11-11 起，pxc_strict_mode 係 ENFORCING 或 MASTER 時會自動開 sql_require_primary_key，破壞向後兼容。8.4.13-13 改返 8.4.10-10 嘅行為：唔再開 sql_require_primary_key，可以自己設 OFF；可以建或者改冇 primary key 嘅表，但唔可以對呢類表行 DML。另外修咗：session 揸住 backup lock（LOCK TABLES FOR BACKUP 或 LOCK INSTANCE FOR BACKUP）時行寫入，節點可能離開 cluster，或者 session 卡住、阻住該節點寫入。Clone SST（wsrep_sst_clone）喺 require_secure_transport=ON、innodb_temp_tablespaces_dir 喺 datadir 外面、joiner 係 Ubuntu 24.04 而且 datadir 已有 *.pem 呢幾種情況都修咗。亦包埋 MySQL 8.4.13.1 CSPU 嘅安全修正。點用：① 用緊 PXC 8.4.11 或之後，而應用依賴冇 PK 嘅表，或者用 backup lock 做備份，就排升級 8.4.13-13。② 升級後核對：SHOW VARIABLES LIKE 'pxc_strict_mode'; SHOW VARIABLES LIKE 'sql_require_primary_key'; ③ 冇 PK 嘅表對 row-based replication 同 lag 唔好，長遠仍建議加 primary key。",
+      "id": "sk-percona-mysql-8411-buffer-pool-populate",
+      "title": "Percona Server for MySQL 8.4.11：大 buffer pool 啟動由 72 秒縮到約 4 秒",
+      "summary": "點解：Percona Server 一直喺啟動時將成個 buffer pool 攞齊記憶體（populate），為咗 NUMA 平均分配。128 GB pool 喺測試機啟動要 72.4 秒（32 GB 要 19.4 秒），failover、rolling upgrade 每次重啟都要等。8.4.11 將 populate 拆做獨立開關，另加 lazy latch init。點用：① 要快重啟：[mysqld] 設 innodb_buffer_pool_populate=OFF、innodb_buffer_pool_lazy_latch_init=ON，保留 innodb_numa_interleave=ON（預設）。測試 128 GB 啟動 3.8–4.4 秒；加 large_pages=ON 約 4.3 秒。② 代價：記憶體係讀數據時先逐頁攞，啟動後 RSS 細，之後先升，睇 RSS 嘅 dashboard 會見到細數。第一次全表掃描 51–57 秒，同 populate ON 嘅 49–53 秒差唔多。③ 同其他程式共用記憶體嘅機，populate OFF 可能令 pool 偏向一個 NUMA node；要平均分佈就保留 populate ON。④ 由 8.4.10 升級而本身設咗 innodb_numa_interleave=OFF：8.4.10 嗰陣等於冇 populate，8.4.11 預設 populate ON，啟動會變慢。想保持舊行為就加 innodb_buffer_pool_populate=OFF。⑤ innodb_buffer_pool_populate 只係 8.4.11 或之後先有，舊版寫咗會啟動唔到。用 huge pages 要按每個 128 MiB chunk 預留 66 頁，唔夠嘅 chunk 會靜靜雞用返 4 KiB page。",
       "source": "Percona",
-      "url": "https://docs.percona.com/new/2026/12/15/percona-xtradb-cluster-8413-13-has-been-released/",
-      "published": "2026-12-15"
+      "url": "https://www.percona.com/blog/innodb-buffer-pool-populate/",
+      "published": "2026-12-16"
     },
     {
-      "id": "sk-mysql-m-table-checksum-row-replicas",
-      "title": "MySQL row-based replication：pt-table-checksum 喺鏈式 replica 可能報錯結果，可以試 m-table-checksum",
-      "summary": "點解：pt-table-checksum 靠 statement-based replication，將 checksum query 經 replication 傳到 replica 再行。鏈式拓撲用 ROW 時，中間 replica 會將結果轉成 row event，下游 replica 只係抄上游嘅 checksum，冇對自己啲數據計。結果可能誤報、漏報，或者將上游嘅差異當成下游嘅。MySQL 8.0.34 已 deprecate binlog_format。點用：① m-table-checksum 直接連 source 同每個 replica，各自喺同一個 GTID set 嘅 InnoDB consistent snapshot 計 checksum，唔經 replication，亦唔會寫 source。② 例子：m-table-checksum --source 127.0.0.1:23306 --discover --tables test.t1,test.t2 ③ 每個 sync point 會短暫停 replica 嘅 SQL thread（作者 lab 大約 50–400 ms），完咗一定會重啟。④ MySQL 預設讀 GTID 唔係完全精確，有差異會喺另外嘅 sync point 再確認（--confirm，預設 2 次）；要精確可以加 --source-lock，但會鎖表讀。Percona Server 會自動用 Binlog_snapshot_gtid_executed，係精確嘅。⑤ --fix-dir DIR 會為每個 replica 寫修正 SQL 檔，工具本身唔會執行。先喺測試環境試。",
-      "source": "lefred",
-      "url": "https://lefred.be/content/checking-row-based-replicas-m-table-checksum/",
-      "published": "2026-12-03"
-    },
-    {
-      "id": "sk-goldengate-adminclient-rpm",
-      "title": "GoldenGate：用 ogg_clients RPM 喺另一部機裝 adminclient，唔使裝成套 GoldenGate",
-      "summary": "點解：Oracle 出咗可以下載嘅 GoldenGate client RPM，裝 adminclient、logdump、checkprm、oggerr、retrace。dbi services 試過，self-managed deployment 都用得。直接由 GoldenGate home 抄 adminclient 出嚟會缺 shared library，撈埋兩個版本嘅 library 仲會 segfault。點用：① 跟 OCI GoldenGate 文件嘅 installer script 安裝，會先驗 signing key。佢裝固定版本 23.26.2（Oracle Linux 8／9），冇得揀其他版本。裝喺 /opt/ogg，binary 喺 /opt/ogg/bin。② 連線：connect http://<host>:<port> deployment <deployment> as <user> password <password>，之後 info all 等指令照用。③ TLS deployment 要設 OGG_CLIENT_TLS_CAPATH 指向簽發 server 證書嘅 CA，否則會報 OGG-12984。④ 留意：RPM 版 adminclient 唔會寫 adminclient.log。直接連線時，deployment 嘅 restapi.log 唔會記 client IP，只見到用戶名，所以每個使用者或工具應該用獨立 GoldenGate 用戶，只畀需要嘅角色。⑤ logdump 只讀本機檔案。可以用 REST API 下載 trail，例如 GET /services/v2/trails/<prefix>/sequences/<n>?download=true，再喺 client 機用 logdump 睇。",
+      "id": "sk-goldengate-rpm-adminclient-ogg-12108",
+      "title": "GoldenGate：RPM 版 adminclient 對 23.26.3 或之後嘅 deployment 行 info credentialstore 會報 OGG-12108",
+      "summary": "點解：12/16 報過用 ogg_clients RPM 喺另一部機裝 adminclient。dbi services 再試，發現 RPM 入面係 adminclient 23.26.2.0.2。deployment 行緊 23.26.3 home 或之後，REST API 讀 credential 會多咗一個 type 欄位，舊 client 唔認得，就報 OGG-12108 JSON element '/' has an invalid additional property, 'type'。其他指令照用，連 alter credentialstore add user 都得，只有讀 credential 會出事。點用：① 查 client 版本：/opt/ogg/bin/adminclient -v。② 只睇 deployment 而家行緊邊個 home：23.26.3 或之後就會中，同 credential 幾時建立無關。升級前建立嘅 credential 升級後會標做 LEGACY，舊 client 一樣讀唔到。③ 要列出呢類 deployment 嘅 credential，用該 release GoldenGate home 入面嘅 adminclient（例如 23.26.3.0.3 或 23.26.4.0.2），或者直接用 REST API。",
       "source": "dbi services",
-      "url": "https://www.dbi-services.com/blog/goldengate-adminclient-rpm-with-self-managed-deployments/",
-      "published": "2026-12-15"
+      "url": "https://www.dbi-services.com/blog/ogg-12108-when-querying-the-credential-store-with-the-adminclient/",
+      "published": "2026-12-16"
     },
     {
-      "id": "sk-autoupgrade-download-apex-ords",
-      "title": "AutoUpgrade 下載 APEX 同 ORDS：一個 config 拉最新版",
-      "summary": "點解：APEX 同 ORDS 都有安全補丁要跟。Mike Dietrich 舉例，11 月 CSPU 入面 APEX 有 2 條 CVSS 9.8，ORDS 有 8 條、其中 4 條 CVSS 8 以上。AutoUpgrade 只負責下載，安裝同套用要自己做。點用：① config 例子：global.folder=<下載目錄>；patch1.platform=LINUX.X64；patch1.target_version=19；patch1.patch=APEX,APEXPATCH:26.2,ORDS。② 關鍵字：APEX 下載最新 APEX；APEXPATCH:<版本> 下載該版本嘅 APEX patch bundle，例如 APEXPATCH:26.2；ORDS 下載最新 ORDS。③ 執行：java -jar autoupgrade.jar -config <config> -mode download ④ 作者用 AutoUpgrade 26.7.2 下載到 apex-latest.zip 26.2、APEX 26.2 PSE bundle 同 ords-latest.zip 26.3.2。下載後自己安裝，再對照 CSPU 風險矩陣確認版本。",
-      "source": "Mike Dietrich",
-      "url": "https://mikedietrichde.com/2026/12/14/download-apex-and-ords-rest-data-services-with-autoupgrade/",
+      "id": "sk-goldengate-extract-processid-sentinel",
+      "title": "GoldenGate 監控：extract 顯示 running，唔代表真係行緊；要睇 processId 係咪 4294967295",
+      "summary": "點解：REST API GET /services/{version}/extracts/{extract}/info/status 喺未登記到 OS process 之前，processId 會係 4294967295（2^32−1，即係「未有 PID」）。extract 啱啱 start 會短暫咁，但 extract 不停 abend 再自動重啟時，大部分時間 status 仍然係 \"running\"，processId 就係 4294967295 或者 null。淨係睇 status 會以為正常。點用：① 監控判斷 extract 真正行緊：pid 有值而且唔等於 4294967295。② 如果 extract 會反覆失敗，隔幾秒 poll 多次，真正行緊嘅 PID 應該每次一樣；PID 不停變即係喺度重啟。③ replicat 嘅 /replicats/{replicat}/info/status 冇 processId 欄位，要睇 synchronized 同 position。",
+      "source": "dbi services",
+      "url": "https://www.dbi-services.com/blog/goldengate-4294967295-processid-sentinel-explained/",
+      "published": "2026-12-07"
+    },
+    {
+      "id": "sk-mysql-drop-truncate-large-table-writes",
+      "title": "MySQL：DROP／TRUNCATE 大表可以拖慢甚至塞住成個 instance 嘅寫入",
+      "summary": "點解：MySQL 5.7 同 8.0.23 之前，DROP 或 TRUNCATE 會即刻將張表喺 buffer pool 嘅 page 清走；5.7 仲會喺清理 adaptive hash index（AHI）同刪 .ibd 檔期間揸住 dict_sys::mutex，其他要讀 dictionary 嘅操作都要等。作者個案係 RDS MySQL 5.7 DROP 一張表用咗約 150 秒，primary 寫唔到，觸發 failover。MySQL 8.0.23 起用 tablespace version 處理舊 page，8.0 亦將刪檔移到 post_ddl 階段，影響細好多，但刪大檔同掃 LRU 仍可能短暫拖慢。點用：① 想清空大表，可以用 RENAME 換表再 DROP：CREATE TABLE t1_new LIKE t1; RENAME TABLE t1 TO t1_bak, t1_new TO t1; DROP TABLE t1_bak; ② buffer pool 指標：bp_pg_free 長期貼近 innodb_lru_scan_depth，即係可用空間已經用盡；一秒內大量 data page 變 free，通常係 DROP／TRUNCATE 表或 partition、重建表。③ 作者建議考慮停用 adaptive hash index，佢亦係穩定性 bug 嘅來源之一。④ 呢類操作盡量放喺低峰做，並留意 HA 寫入探測嘅 timeout。",
+      "source": "Libing Song",
+      "url": "https://songlibing.github.io/posts/mysql-drop-table-optimization-en/",
+      "published": "2026-12-11"
+    },
+    {
+      "id": "sk-mysql-mcp-components-guard",
+      "title": "MySQL MCP：由 mysqld 入面限制 AI agent 可以做乜（mysql-mcp-components 1.0.0）",
+      "summary": "點解：以前 MCP 嘅安全規則（SQL 檢查、read-only、schema 白名單）放喺 MCP server 程序，client 行第二條路或者檢查器睇錯 SQL 就繞得過。12/11 出嘅 component_mcp_guard 將規則搬入 mysqld：MCP session 嘅寫入、範圍外嘅表、太耐嘅 query 由 MySQL 自己拒絕。點用：① 支援：guard 用於 MySQL 8.4、9.7、26.10；mysqld 自己提供 MCP endpoint 只限 26.10。MySQL 8.0、MariaDB 同 managed cloud 只能用 mysql-mcp-server。② 凡係有 MCP_USER 權限、冇 MCP_ADMIN 嘅帳戶，連線時就當 MCP session，client 冇得揀唔跟。③ 預設：mcp.read_only=ON、mcp.deny_system_schemas=ON（mysql、sys）；mcp.allowed_schemas 留空即係全部；mcp.max_execution_time_ms=0 即係唔限時；mcp.enabled=OFF 係 kill switch。④ 規則睇解析後嘅語句類別同實際開嘅表，所以 allowed schema 入面嘅 view 指向禁止嘅表，或者 SELECT 叫一個會寫入嘅 stored function，都會被拒，錯誤係 1290 並寫明邊個設定。⑤ 審計：每次 tool call 喺 performance_schema.mcp_tool_calls 有一行。試玩可以用 ghcr.io/askdba/mysql-mcp:9.7 image。component 只可以用喺佢針對嗰個 MySQL release build 嘅版本。",
+      "source": "askdba",
+      "url": "https://askdba.net/mcp-inside-mysql-mysql-mcp-components-1-0-0-and-mysql-mcp-server-1-9-0/",
       "published": "2026-12-14"
     }
   ],
   "politics": [
     {
-      "id": "pol-trump-xi-ai-guardrails-g20",
+      "id": "pol-trump-xi-ai-safeguards-trade-truce",
       "region": "全球",
-      "title": "中美｜特朗普稱會同習近平討論 AI「護欄」，但表明美國拒絕全球性 AI 監管機制；雙方未公布新協議",
-      "what": "香港01 12/16 引述路透社報道，特朗普 12/15（美國當地）喺 G20 峰會表示，會同習近平討論 AI 潛在防護措施，探討是否有必要為 AI 設「護欄」，兩國可以合作監管，亦可以各自行動；但佢強調美國完全拒絕任何試圖建立全球性機制、限制或過度監管 AI 嘅企圖。《海峽時報》12/16 報道，特朗普話「一些監管」可能有必要，但拒絕國際監督；習近平重申中方願意同美方合作，但冇公布兩國新協議，並提到一個由中國主導、有數十個國家參與嘅 AI 合作機制。美國亦有另一個競爭性倡議。",
-      "why": "中美都表示願意談 AI 治理，但對由邊個主導、要唔要國際機制，取態仍然唔同；峰會期間未見具體成果。",
-      "hkImpact": "中美 AI 治理走向影響科技企業合規同跨境技術合作，香港作為連接兩地嘅科技同金融樞紐會受波及。",
-      "published": "2026-12-16",
+      "title": "中美｜特朗普向路透表示，若習近平同意，美國願對 AI 加設保障；貿易休戰能否延長仍未明",
+      "what": "特朗普 12/16 接受路透訪問表示，如果中國國家主席習近平同意對 AI 模型加設保障，他亦願意這樣做，「可能大家一齊做」。他說晚宴主要談先進 AI 晶片同伊朗，並表示「非頂級」晶片方面「我們很樂意」容許售予中國。中方此前表示，特朗普在晚宴上說美國願向中國出口更多晶片，雙方同意在晶片領域合作。特朗普未有透露 1 月 10 日到期嘅貿易休戰會否延長。外長王毅表示，兩國元首達成新的合作共識。",
+      "why": "特朗普政府一直反對新增 AI 監管，今次將立場同中國掛鈎；晶片出口方面，白宮說法同國會兩黨對國家安全嘅關注存在張力。美方未有確認中方對晶片嘅表述。",
+      "hkImpact": "中美貿易休戰同晶片安排影響香港轉口貿易、科技供應鏈同市場情緒。",
+      "published": "2026-12-17",
       "sources": [
         {
-          "name": "香港01",
-          "url": "https://www.hk01.com/%E5%8D%B3%E6%97%B6%E5%9C%8B%E9%9A%9B/60422284/g20-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%86%80%E8%88%87%E8%8F%AF%E9%81%94%E7%85%92%E6%B2%B9%E5%8D%94%E8%AD%B0-%E5%B0%87%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E5%95%86%E6%BD%9B%E5%9C%A8ai%E9%98%B2%E8%AD%B7%E6%8E%AA%E6%96%BD"
+          "name": "Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/international/4022438-trump-tells-reuters-he-is-open-to-ai-safeguards-if-china-agrees-trade-truce-uncertain"
         },
         {
-          "name": "海峽時報",
-          "url": "https://www.straitstimes.com/asia/g20-takeaways-a-boost-for-russia-a-warm-welcome-for-xi-and-little-progress-on-ai"
+          "name": "AP",
+          "url": "https://apnews.com/article/g20-trump-xi-china-chips-lutnick-6a3237aa5d5662e831e13795d972e7eb"
+        },
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881808-20261216.htm"
         }
       ]
     },
     {
-      "id": "pol-g20-doral-declaration-without-brazil",
+      "id": "pol-xi-taiwan-stance-trump-policy-unchanged",
       "region": "全球",
-      "title": "國際｜G20 通過《多拉里宣言》，巴西冇簽署；中國喺貿易條文爭議後簽署",
-      "what": "南華早報 12/16 報道，G20 領導人周二（美國當地 12/15）喺邁阿密通過《多拉里宣言》（Doral Declaration）。簽署成員名單冇巴西；報道指巴西曾聯同中國，反對美方草擬嘅貿易同能源相關措辭，其後中國簽署。宣言由 17 個受邀國，以及除巴西和被排除在外嘅南非以外嘅所有成員背書。報道指，今次做法打破 G20 只喺全體成員支持下發出文本嘅慣例；成員無法達成共同文本時，以往通常改由主席國以自身名義發主席聲明。",
-      "why": "G20 共識傳統受挑戰；巴西缺席反映成員之間喺貿易等議題仍有分歧。",
-      "hkImpact": "多邊經貿協調出現分歧，可能影響全球貿易規則走向，間接影響香港對外貿易環境。",
+      "title": "中美｜新華社：習近平闡述台灣問題立場，特朗普稱美方對台政策不變",
+      "what": "新華社報道，習近平應邀出席特朗普喺 G20 期間舉行嘅晚宴，闡述關於台灣問題嘅立場；特朗普表示，美方對台政策不變，不支持台灣地區領導人的想法和舉動。報道又指兩國元首就日本、朝鮮半島問題交換意見。習近平說，雙方要堅持「建設性戰略穩定關係」定位。",
+      "why": "台灣問題係中美關係最敏感議題之一；有關說法來自新華社對美方表態嘅轉述，美方未有另行發布相同表述。",
+      "hkImpact": "台海局勢影響區域穩定，間接影響香港金融市場同對外經貿環境。",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "港台",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881738-20261216.htm"
+        }
+      ]
+    },
+    {
+      "id": "pol-jeffries-mandatory-ai-safety-tests",
+      "region": "美國",
+      "title": "美國｜候任眾議院議長 Jeffries 支持先進 AI 強制獨立安全測試，民主黨公布 AI 監管原則",
+      "what": "候任眾議院議長、民主黨人 Jeffries 12/16 支持對先進 AI 模型進行強制獨立安全測試，並禁止以 AI 進行監控式定價。他支持由民主黨眾議員 Ted Lieu、Josh Gottheimer 同 Valerie Foushee 制訂嘅 10 項原則，內容包括數據中心優先聘用工會工人等。民主黨將於 1 月掌控國會；Jeffries 辦公室表示，眾議院預計在新一屆國會初期表決是否支持這些原則，並計劃舉行 AI 聽證會。新規則仍可能需要總統特朗普批准，而特朗普多次反對新增 AI 監管。",
+      "why": "國會控制權轉變後，美國 AI 監管方向可能由「優先發展」轉向更多規管，但總統否決權同行政部門立場仍係制約。",
+      "hkImpact": "美國 AI 監管走向影響全球科技企業合規同晶片、雲端供應，香港企業亦會受影響。",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171"
+        }
+      ]
+    },
+    {
+      "id": "pol-china-10y-bond-yield-record-low",
+      "region": "中國",
+      "title": "中國｜中國 10 年期國債收益率跌至歷史低位，市場關注經濟前景同央行寬鬆預期",
+      "what": "財政部數據顯示，中國 10 年期國債收益率 12/15 收市報 1.5%；12/16 早上曾跌至 1.485%，收市回升至 1.5%。南華早報指，收益率下跌反映投資者因經濟前景憂慮轉向較安全資產，與美國國債收益率差距仍然顯著；內地股市自 7 月以來持續疲弱，科技股跌幅較大。彭博報道亦指市場押注人民銀行放寬政策。",
+      "why": "國債收益率下跌通常反映避險需求或寬鬆預期；分析認為反映市場對內需同增長前景審慎。",
+      "hkImpact": "內地利率同資金流向影響離岸人民幣、港股中資股表現，以及香港作為融資平台嘅債券市場。",
       "published": "2026-12-16",
       "sources": [
         {
           "name": "南華早報",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight"
+          "url": "https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low"
         }
       ]
     },
     {
-      "id": "pol-house-gop-ndaa-rule-vote-fails",
-      "region": "美國",
-      "title": "美國｜眾議院共和黨倒戈，再次否決推進國防授權法案嘅程序表決",
-      "what": "Axios 12/15 報道，美國眾議院周二再次未能通過推進年度國防授權法案（NDAA）嘅程序規則，四名共和黨眾議員 Burchett、Davidson、Massie 同 Spartz 聯同全部民主黨投下反對票。眾議院上周亦未能推進 NDAA 規則。眾議院預計只開會至周四，議長約翰遜時間有限。報道指，國會已連續 65 年以跨黨派方式通過 NDAA，今次紀錄可能受威脅；參議院將開始處理 NDAA，但限制特朗普對伊朗發動攻勢嘅條文仍係爭拗點。",
-      "why": "反映眾議院共和黨內部對程序表決嘅分歧；NDAA 以往亦涉及晶片出口管制等條文，進度受阻會影響相關立法時間表。",
-      "hkImpact": "美國國防同科技立法進度影響對華科技政策節奏，香港企業需留意後續條文。",
-      "published": "2026-12-15",
-      "sources": [
-        {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt"
-        }
-      ]
-    },
-    {
-      "id": "pol-hk-regional-hq-startups-record",
+      "id": "pol-icac-charges-man-repost-dont-vote",
       "region": "香港",
-      "title": "香港｜駐港公司增至 11,810 間、初創企業增至 5,654 間，兩項均創新高",
-      "what": "政府 12/15 公布 2026 年兩項統計調查：母公司在內地及海外嘅駐港公司增至 11,810 間，按年上升約 7%，連續三年創新高，高於《香港第一個五年規劃》每年平均增長約 4% 至 5% 嘅預期指標；初創企業增至 5,654 間，按年上升 8%。按母公司所在地，內地駐港公司最多，有 3,530 間，其次係美國 1,640 間。初創企業以金融科技（685 間）同資訊、電腦及科技領域（473 間）最多。行政長官李家超表示，反映環球投資者對香港信心有增無減。",
-      "why": "政府以此作為招商引資成效指標；數字反映企業數目，未直接反映投資金額或業務規模。",
-      "hkImpact": "駐港公司同初創增加，關係就業同金融、創科生態；金融科技同科技類初創佔比較高。",
-      "published": "2026-12-15",
+      "title": "香港｜廉署起訴一名 75 歲男子，涉於 2025 年立法會選舉期間轉載帖文煽惑他人不投票",
+      "what": "廉政公署 12/16 落案起訴一名 75 歲的士司機，控罪指他涉嫌於 2025 年 10 月 27 日在社交媒體個人專頁轉載貼文，煽惑他人在 2025 年立法會選舉中不投票，違反《選舉（舞弊及非法行為）條例》第 27A(1)(a) 條。被告獲准保釋，12/18 在西九龍裁判法院答辯。廉署指該貼文由姜嘉偉發布，姜嘉偉已離港並被通緝。廉署表示，選舉期間公開煽惑他人不投票屬違法。",
+      "why": "案件涉及在社交媒體轉載他人帖文是否構成煽惑，反映《選舉條例》相關條文喺網上言論嘅執法範圍。被告尚未答辯，案件仍待法庭處理。",
+      "hkImpact": "對香港選舉相關網上言論嘅法律界線有參考意義。",
+      "published": "2026-12-16",
       "sources": [
         {
-          "name": "政府新聞公報",
-          "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121400599p.htm"
-        },
-        {
-          "name": "港台",
-          "url": "https://news.rthk.hk/rthk/ch/component/k2/1881643-20261215.htm"
-        }
-      ]
-    },
-    {
-      "id": "pol-hkma-icc-global-trade-finance-centre",
-      "region": "香港",
-      "title": "香港｜金管局與國際商會簽約，喺香港設立「國際商會全球貿易融資中心」",
-      "what": "金管局 12/15 公布，金管局與國際商會（ICC）簽署協議，喺香港成立「國際商會全球貿易融資中心」。中心旨在加強國際商會制訂和管理全球貿易融資規則及標準嘅能力，並支持貿易融資數碼化及現代化。雙方合作包括支持採納國際貿易融資標準、香港將於 2027 年主辦「全球未來貿易峰會」、與香港大學亞洲環球研究所聯合研究，以及人才培養。金管局總裁余偉文表示，這反映外界對香港國際金融中心地位，以及貿易融資和數字貿易樞紐角色有信心；香港具備作為「超級聯繫人」、協調國際與區域標準的獨特位置。",
-      "why": "貿易融資規則主要由國際組織制訂；中心落戶香港，令亞洲市場喺規則討論中有更直接位置。",
-      "hkImpact": "有助鞏固香港貿易融資同國際金融中心角色，並配合貿易融資數碼化。",
-      "published": "2026-12-15",
-      "sources": [
-        {
-          "name": "金管局",
-          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-3/"
+          "name": "廉署",
+          "url": "https://www.icac.org.hk/tc/p/press/index_id_5072.html"
         }
       ]
     }
   ],
   "boc": {
-    "hk": [
-      {
-        "id": "boc-digital-hkd-derivatives-after-hours",
-        "title": "中銀香港成為首批為衍生產品收市後交易時段提供「數碼港元」交收服務嘅銀行之一",
-        "what": "中銀香港 12/15 發新聞稿，宣布成為首批為香港衍生產品市場收市後交易時段提供「數碼港元」交收服務嘅銀行之一。數碼支付方案係港交所同金管局聯合推出嘅試點；中銀香港係指定交收銀行，喺交易日下午 5 時至翌日凌晨 1 時 30 分，用「數碼港元」為合資格結算參與者及香港期貨結算有限公司完成衍生產品預繳按金支付。副總裁邢桂偉表示，方案推出首日整體運作平穩暢順。金管局同日新聞稿指，方案配合計劃由 2027 年 3 月起延長衍生產品收市後交易時段（須待監管批准及市場準備就緒）。",
-        "why": "推動批發層面央行數碼貨幣「數碼港元」喺香港衍生產品市場實際應用；中銀香港擔任指定交收銀行。",
-        "hkImpact": "結算參與者喺銀行營業時間以外都可以補按金，有助管理持倉限額同交易風險，提升市場運作效率。",
-        "published": "2026-12-15",
-        "sources": [
-          {
-            "name": "中銀香港新聞稿",
-            "url": "https://www.bochk.com/dam/bochk/desktop/top/aboutus/pressrelease2/2026/261215090_Press_Release_TC.pdf"
-          },
-          {
-            "name": "政府新聞公報",
-            "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500406.htm"
-          }
-        ]
-      },
-      {
-        "id": "boc-countdown-fireworks-sponsorship",
-        "title": "中銀香港冠名贊助「中銀香港 2027 香港跨年倒數」煙花匯演",
-        "what": "中銀香港 12/15 宣布冠名贊助由旅發局主辦嘅「中銀香港 2027 香港跨年倒數」，12 月 31 日（星期四）舉行。新聞稿指匯演將首次延長至 15 分鐘，煙花發放範圍橫跨 1.3 公里維港海面。副總裁陳文表示，2027 年香港迎來回歸 30 周年，中國銀行在港服務 110 周年。",
-        "why": "屬品牌贊助，唔涉及業務或監管變動。",
-        "hkImpact": "市民同旅客可留意除夕煙花安排；對銀行服務冇直接影響。",
-        "published": "2026-12-15",
-        "sources": [
-          {
-            "name": "中銀香港新聞稿",
-            "url": "https://www.bochk.com/dam/bochk/desktop/top/aboutus/pressrelease2/2026/261215089_Press_Release_TC.pdf"
-          }
-        ]
-      }
-    ],
+    "hk": [],
     "apac": [],
-    "apacNote": "今日冇重要更新（菲律賓 Globe 貸款 12/12 已報；馬來西亞 1,200 億人民幣融資承諾 12/9 已報；泰國呵叻分行關閉 12/9 已報；中國銀行（泰國）個人手機銀行日轉賬限額調整由 12/6 起生效，屬較早公告）"
+    "hkNote": "今日冇重要更新（中銀香港新聞稿最新一則仍係 12/15「數碼港元」交收服務，12/16 已報；聯交所 2388 公告最新仍係 12/4 月報表。傳媒 12/16 報道李家超長子李文龍據報將出任中銀人壽執行總裁，但財新引述中銀人壽回應時並無證實，屬未經確認消息，暫不列入）",
+    "apacNote": "今日冇重要更新（未見中銀香港東南亞機構過去幾日有新嘅可靠公開消息；菲律賓 Globe 貸款 12/12、馬來西亞融資承諾 12/9、泰國呵叻分行關閉 12/9 已報）"
   }
 }
